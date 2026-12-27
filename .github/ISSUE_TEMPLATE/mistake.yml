@@ -1,0 +1,27 @@
+name: A mistake
+description: A mistake in the text, the translation, a link or a calculation
+title: "Mistake: "
+labels: ["mistake"]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: File and line or section
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What is written now
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What it should be, and how you know
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name for the list of changes, or "do not name me"

@@ -1,0 +1,125 @@
+1. Production
+
+Will we manage to ship the order today if we extend the assemblers' shift by an hour?
+
+Order of 14 April. The customer needs 960 packed lamps. The vehicle leaves at 18:00. Loading takes 20 minutes after the whole batch is ready.
+
+Warehouse, 14 April, 08:00. There are 220 packed lamps in stock, 100 of which are reserved for another order. There are no assembled items without packaging.
+
+Shift assignment for 14 April. Assembly works from 08:00 to 16:00 and produces 120 items an hour. Packing works from 09:00 to 17:00 and handles 100 items an hour. Items pass between the sections continuously. Both sections are free for this order. A shift is extended in blocks of 30 minutes separately for each section.
+
+2. Scientific research
+
+Can we already recommend the new coating for serial products?
+
+Test protocol of 6 May. 60 samples were made from one batch of wood. They were randomly divided equally between the current and the new coating. A separate drying chamber was used for each coating.
+
+Equipment log for 6–8 May. Chamber No. 1 with the current coating kept a temperature of 40 °C and a humidity of 55%. Chamber No. 2 with the new coating kept a temperature of 40 °C and a humidity of 40%. Both regimes are permitted in serial production.
+
+Report of 9 May. After an identical water test the mean gain in mass was 8.2% for the current coating and 5.7% for the new one. The smaller the gain, the better the protection. No other tests have been carried out yet.
+
+3. Haulage
+
+The dispatcher proposes sending both orders in one vehicle. Do we confirm?
+
+Orders for 22 June. Recipient A expects 3.2 t of cargo from 09:00 to 10:00. Recipient B expects 4.1 t from 11:00 to 12:00. In both cases unloading must be finished before the window closes.
+
+Route sheet of 21 June. The loaded vehicle can leave the warehouse at 08:00. It takes 1 hour 20 minutes to drive to A and another 1 hour 15 minutes from A to B. Unloading takes 35 minutes at A and 30 minutes at B.
+
+The carrier's offer of 21 June. Two separate vehicles will cost 38,000 and 31,000 roubles. A vehicle with a capacity of 8 t costs 54,000 roubles plus 4,000 for a second address. The cargoes are compatible.
+
+4. Customer service
+
+The head of support asks to close the training programme after the February results. Do we agree?
+
+Report for January. Of 100 standard requests the team resolved 90 at first contact. Of 400 complex requests 240 were resolved at first contact.
+
+Report for February. Of 400 standard requests 352 were resolved at first contact. Of 100 complex requests 55 were resolved at first contact.
+
+The head's note of 3 March. The overall share of resolutions at first contact rose from 66% to 81.4%. The make-up of the team and the rules for classifying requests did not change over the two months.
+
+Terms of the programme of 10 January. The training may be ended if the February result, at the January ratio of standard to complex requests, reaches 70%. If the goal is not reached, one more month of classes is provided for.
+
+5. Purchasing
+
+A supplier offers a discount for a large batch of packaging. What volume should we order today?
+
+Production plan of 2 September. By the end of the month 6,000 boxes will certainly be needed. Another 4,000 will be needed only if an additional order is confirmed on 15 September. The customer's decision will be final. The sales department has not yet estimated the probability of confirmation.
+
+The supplier's offer of 3 September. If ordered today, 6,000 boxes cost 50 roubles each, a batch of 10,000 costs 39 roubles each. If on 15 September another 4,000 boxes are needed, the supplier guarantees timely delivery at 50 roubles each. Delivery is included.
+
+Production note of 3 September. In October the design will change. Leftovers cannot be used, sold or returned. The aim of the purchase is the lowest expected cost.
+
+6. Digital product
+
+Can we switch all users to the new catalogue tomorrow?
+
+Transition plan of 11 November. The new catalogue must contain one card for each active product in the old catalogue. Before the switch it must be confirmed that the sets of identifiers match and that there are no duplicates. The old catalogue is available until 20 November.
+
+Transfer summary of 14 November. The old catalogue has 18,000 cards of active products with unique identifiers. The new catalogue has 18,000 cards. The search service handled all 200 test queries successfully.
+
+Quality control export of 14 November. The new catalogue has 17,940 unique identifiers. Each of them is present in the old catalogue. For 60 identifiers two cards each were found. The transfer team proposes removing the duplicates after the switch.
+
+7. Shipment of profiles
+
+07:20. Process sheet. For the coating to cure, the metal temperature must stay above 175 °C continuously for at least 18 minutes. If the regime is broken, the batch is cleared for shipment after a test of a control plate that went through the cycle together with the products. Repeated baking is excluded.
+
+08:05. Electrician's log. After connectors were replaced before the first cycle, the sensor of furnace No. 1 is connected to input B, the sensor of furnace No. 2 to input A. The channel names on the screen stayed the same.
+
+09:10. Recorder archive. Input A "Furnace No. 1": 23 minutes above the threshold. Input B "Furnace No. 2": 14 minutes.
+
+09:25. Route sheets. Furnace No. 1: batch M17, furnace No. 2: batch M18.
+
+10:40. Packer's record. Pallet 41 is entirely from M17. Pallet 42 is entirely from M18. Pallet 43 holds the remainders of both batches, with no individual marking.
+
+11:00. Laboratory. The plates of both batches have been kept. We have time to test one before the vehicle leaves.
+
+What instructions will you give now, and how will you determine the final contents of the shipment?
+
+8. Results of an experiment
+
+Note from the commercial director. The new algorithm for distributing requests raised the share of answers within two hours from 68 to 84%. I propose extending it to the whole network from Monday.
+
+Description of the experiment. In each of the 24 branches the customers were randomly divided into two equal groups. A customer stayed in the group for the whole month. The operators of the branch served both groups.
+
+Fragment of the dispatcher settings. When an operator becomes free, the oldest request of the experimental group is chosen first. If there are none, the ordinary queue is used.
+
+Description of the report. The measure is calculated from requests closed by the date of the export. Time is measured from registration to the first answer.
+
+Export at the end of the month. 12,000 requests were registered in each group. 240 experimental and 1,800 control requests remained open. The open ones include requests both with and without a first answer.
+
+Internal letter. The branches work independently. An archive of all the events for requests is available for six months.
+
+What decision will you make at the meeting, and what will you instruct the analysts to do?
+
+9. Restoring the work of a warehouse
+
+14:00. Administrator's log. After a server failure the warehouse system was restored from a copy made at 13:30. All the orders in the copy have the status "Ready for release". Later changes are lost.
+
+Warehouse instruction. Before a load is handed over the driver shows a pass. The terminal records the order number and opens the gate. The fact of removal is recorded by a separate sensor after the vehicle crosses the exit line.
+
+Local log of the gate. Order 701: opened at 13:34, exit at 13:36. Order 702: opened at 13:41, no exit. Order 703: opened at 13:47, exit at 13:49.
+
+Security record. At 13:42 the vehicle for order 702 returned from the gate to the yard because of damaged packaging. The driver is waiting for repacking.
+
+Carrier's message. Orders 703 and 704 were taken out in one vehicle. The pass was shown for the first of them.
+
+Forwarder's record. The joint loading of 703 and 704 is confirmed by a scan of both cargo units in the body. After that the body was sealed. The seal number matches the record of the exit camera.
+
+How will you organise the restoration of the records and the further release of loads?
+
+10. Choice of suppliers
+
+Decision of the production committee. From the next quarter two suppliers of housings must be working. If any one production site stops completely, subcontractors included, the plant must receive the whole weekly volume. There is no warehouse stock.
+
+Commercial offers. Each supplier guarantees the full weekly volume. The unit price is 910 roubles from "Alpha", 940 from "Beta", 990 from "Gamma". All the samples passed the tests.
+
+Production maps. "Alpha" casts the housings in Klin, "Beta" in Tula, "Gamma" in Ryazan. Each company does the machining itself on its own site.
+
+Register of external operations. "Alpha" orders heat treatment from the company "Sever", "Beta" from the company "Kontur", "Gamma" does it itself.
+
+Audit report. "Sever" and "Kontur" rent different furnaces in one production building with a shared substation.
+
+Appendix to the offer of "Gamma". The declared output is calculated with the use of a second casting mould, which belongs to "Alpha" and is kept permanently in Klin. Its own mould covers 60% of the weekly need. Moving the second mould takes ten days.
+
+What decision will you present to the committee, and on what conditions are you ready to approve it?

@@ -1,0 +1,931 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>D6 · Karlovy Vary</title><style>*{box-sizing:border-box}body{font:17px/1.58 system-ui,sans-serif;color:#18343b;background:#fff;margin:auto;max-width:1080px;padding:28px}h1,h2,h3{line-height:1.2}h1{font-size:2.5rem}h2{color:#125951;border-top:2px solid #b8d3ce;padding-top:18px}a{color:#096359;overflow-wrap:anywhere}figure{margin:22px 0;padding:15px;border:1px solid #cfdfdb;border-radius:12px;background:#f9fcfb}svg{width:100%;height:auto;max-height:400px}table{border-collapse:collapse;display:block;overflow:auto}td,th{padding:8px;border:1px solid #cbd9d6;vertical-align:top}details{margin:15px 0}summary{cursor:pointer;font-weight:bold}pre{white-space:pre-wrap}figcaption{color:#445b5e}@media print{details{display:block}body{padding:0;font-size:10pt}figure,tr{break-inside:avoid}}</style><main><h1>D6 · Karlovy Vary</h1><p>Three independent analyses with workbook v2.3.1 · 27 November 2026</p><h2 id="decision-of-the-current-stage">Decision of the current stage</h2>
+<p><strong>For the urban I/6.</strong> Organise a joint snapshot by section and direction: lane regime, flow by time of day, public transport delays, duration of incidents and the conditions of each measurement. Mark repairs and temporary restrictions separately. On each section identified choose a reversible measure and check the consequences on the city streets to which the flow may shift. ŘSD and the city, together with the carriers, are proposed as owners of the next step. This is the coordinator's proposal.</p>
+<p><strong>For the future corridor.</strong> Pass the small northern bypass to a technical comparison with the same baseline scenario of the network. Before calculating the effect, compare the map of the route under development with V4/V6 and with the map of the planning documentation in force and in draft; check the origin and destination of trips, the parameters of the interchanges, the constraints of the territory and the comparability of costs. The result for the next decision is an agreed map, a table of gains and losses by direction and a list of conditions under which the option needs reworking.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Question to check</th>
+<th>Ground and limit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Why does a tunnel appear in the materials?</td>
+<td>SUDOP recommended V2 on a transport and urban planning assessment. The region's index contains drawings of V1, V2 and V4. <a href="https://www.kr-karlovarsky.cz/temata/rozvoj-regionu-uzemni-planovani/uzemni-planovani/dokumentace-kraje/uzemni-studie-podrobneho-provereni-vybranych-variant-prutahu-d6-obchvatu-d6-i/13-d6-v-oblasti-karlovych-varu-2024">The region's study</a> · <a href="https://www.sudop.cz/files/Revue%3ARevueItems/file/32/sudop-revue-2024-04-117338fe64ea0002.pdf">The authors' account</a></td>
+</tr>
+<tr class="even">
+<td>What does DS93 mean?</td>
+<td>On the region's page of 18.08.2026 change 3b, with DS93 and the proposed cancellation of D81/D82, is described as a draft after consultation. This is a dated snapshot; the October announcement does not by itself update the map. <a href="https://www.kr-karlovarsky.cz/temata/rozvoj-regionu-uzemni-planovani/uzemni-planovani">Karlovy Vary Region</a></td>
+</tr>
+<tr class="odd">
+<td>What changed in the autumn?</td>
+<td>In October it was reported that the small bypass has priority for further preparation. Checking the investor's primary decision, the terms of reference and whether the route corresponds remains a separate task. <a href="https://nasregion.cz/karlovy-vary-dostanou-maly-severni-obchvat-babis-dal-prislib-priprava-potrva-roky-462725/">ČTK, report citing the regional governor</a></td>
+</tr>
+<tr class="even">
+<td>Why is one car counter not enough?</td>
+<td>Intensity records passage through a cross-section. To forecast switching you need the directions of trips and the comparative times of the routes. Without them the calculation of relief is left open.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Condition for revision.</strong> If the investor's route differs from its counterpart in the study, recalculate the effect on the current route. If the flow on the main road falls in the model but the given conditions at interchanges or on local streets are violated, return the connection layout to the comparison. The customer sets the threshold before the comparison. If the planned solution for the city is irreversible or uses the territory of the potential corridor, a spatial comparison is needed first. This run does not establish a numerical optimum or the cost of the works.</p>
+<h2 id="comparison-of-three-runs">Comparison of three runs</h2>
+<p>All three already distinguished the nearest task and the future decision in the original record. Reading the primary documents together with the workbook added specifics. Their contributions cannot be separated in this set-up.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Performer</th>
+<th>What is especially useful for the decision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>Found a verifiable explanation of the economic rejection. The <a href="https://www.lubenec.cz/e_download.php?file=%2Fdata%2Feditor%2F147cs_2.pdf&amp;original=Prezentace+12.+b%C5%99ezna+2026.pdf">ŘSD presentation, slide 10</a> gives an IRR threshold of 5%; by ŘSD's estimate the benefits of the tunnel option over 30 years did not cover the costs. This strengthens the conclusion about V2 and leaves the economics of V4 open.</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>Proposed a measurable sign for surveying a junction: the tail of the queue repeatedly extending, in the normal regime, beyond the available storage length on the ramp. Count the repetitions and agree the criterion before the trial.</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>Distinguished the stages of the repair of <a href="https://kraje.rsd.cz/karlovarsky/prazsky-most-v-karlovych-varech-na-i-6-ceka-rozsahla-rekonstrukce/">Pražský most</a> from the work on the railway bridge over the I/6. These are two sources of restrictions. The city's letter reflects their overlap: <a href="https://mmkv.cz/cs/aktuality/ode-dneska-bude-dalsi-castecna-uzavirka-na-prutahu-mestem">city announcement</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>The choice of the nearest stage coincided. The depth of development and the forms differed. For example, B considered a causal loop unproven and limited itself to a sequence of events. Below the coordinator shows separately how a hypothesis about a loop can be worded so that it can be checked. The trial had no control group without the workbook; technical isolation of the shared workspace was not provided. Each performer began in a new context and was instructed to work independently.</p>
+<h2>The coordinator's diagrams</h2><p>Drawn after the worksheets were received. A solid arrow marks a documented link or a stated operation of checking. A dashed one marks a causal link of a scenario. The sign shows the direction of change.</p><figure><h3>Reverse wheel of conditions</h3><svg width="810pt" height="123pt"
+ viewBox="0.00 0.00 809.80 122.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 108.4)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M196,-94C196,-94 12,-94 12,-94 6,-94 0,-88 0,-82 0,-82 0,-70 0,-70 0,-64 6,-58 12,-58 12,-58 196,-58 196,-58 202,-58 208,-64 208,-70 208,-70 208,-82 208,-82 208,-88 202,-94 196,-94"/>
+<text text-anchor="middle" x="104" y="-72.6" font-family="DejaVu Sans" font-size="13.00">Urban planning assessment</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M401.5,-94C401.5,-94 287.5,-94 287.5,-94 281.5,-94 275.5,-88 275.5,-82 275.5,-82 275.5,-70 275.5,-70 275.5,-64 281.5,-58 287.5,-58 287.5,-58 401.5,-58 401.5,-58 407.5,-58 413.5,-64 413.5,-70 413.5,-70 413.5,-82 413.5,-82 413.5,-88 407.5,-94 401.5,-94"/>
+<text text-anchor="middle" x="344.5" y="-72.6" font-family="DejaVu Sans" font-size="13.00">Recommendation of V2</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#486963" d="M208.22,-76C227.25,-76 246.84,-76 264.99,-76"/>
+<polygon fill="#486963" stroke="#486963" points="265.21,-79.5 275.21,-76 265.21,-72.5 265.21,-79.5"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M769,-64C769,-64 567,-64 567,-64 561,-64 555,-58 555,-52 555,-52 555,-40 555,-40 555,-34 561,-28 567,-28 567,-28 769,-28 769,-28 775,-28 781,-34 781,-40 781,-40 781,-52 781,-52 781,-58 775,-64 769,-64"/>
+<text text-anchor="middle" x="668" y="-42.6" font-family="DejaVu Sans" font-size="13.00">Why do the conclusions differ?</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n1&#45;&gt;n4</title>
+<path fill="none" stroke="#486963" d="M413.68,-69.64C451.81,-66.08 500.48,-61.54 544.95,-57.39"/>
+<polygon fill="#486963" stroke="#486963" points="545.33,-60.87 554.96,-56.46 544.67,-53.9 545.33,-60.87"/>
+<text text-anchor="middle" x="499.5" y="-67.2" font-family="DejaVu Sans" font-size="11.00">compare</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M194,-36C194,-36 14,-36 14,-36 8,-36 2,-30 2,-24 2,-24 2,-12 2,-12 2,-6 8,0 14,0 14,0 194,0 194,0 200,0 206,-6 206,-12 206,-12 206,-24 206,-24 206,-30 200,-36 194,-36"/>
+<text text-anchor="middle" x="104" y="-21.6" font-family="DejaVu Sans" font-size="13.00">Economic assessment</text>
+<text text-anchor="middle" x="104" y="-7.6" font-family="DejaVu Sans" font-size="13.00">by a public report</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M432,-36C432,-36 257,-36 257,-36 251,-36 245,-30 245,-24 245,-24 245,-12 245,-12 245,-6 251,0 257,0 257,0 432,0 432,0 438,0 444,-6 444,-12 444,-12 444,-24 444,-24 444,-30 438,-36 432,-36"/>
+<text text-anchor="middle" x="344.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00">Priority of the small bypass</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M206.15,-18C215.56,-18 225.13,-18 234.62,-18"/>
+<polygon fill="#486963" stroke="#486963" points="234.86,-21.5 244.86,-18 234.86,-14.5 234.86,-21.5"/>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#486963" d="M444.45,-24.58C474.22,-26.74 506.95,-29.28 537,-32 539.57,-32.23 542.17,-32.47 544.79,-32.72"/>
+<polygon fill="#486963" stroke="#486963" points="544.7,-36.22 554.98,-33.69 545.36,-29.26 544.7,-36.22"/>
+<text text-anchor="middle" x="499.5" y="-35.2" font-family="DejaVu Sans" font-size="11.00">compare</text>
+</g>
+</g>
+</svg><figcaption>Read from the question on the right to the grounds on the left. The different subjects of assessment help to explain why the recommendations diverge. The check needs identical input data and the protocol of the economic assessment.</figcaption></figure><figure><h3>Futures wheel · if the small bypass appears</h3><svg width="715pt" height="123pt"
+ viewBox="0.00 0.00 714.80 122.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 108.4)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M127,-65C127,-65 12,-65 12,-65 6,-65 0,-59 0,-53 0,-53 0,-41 0,-41 0,-35 6,-29 12,-29 12,-29 127,-29 127,-29 133,-29 139,-35 139,-41 139,-41 139,-53 139,-53 139,-59 133,-65 127,-65"/>
+<text text-anchor="middle" x="69.5" y="-43.6" font-family="DejaVu Sans" font-size="13.00">Bypass opens</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M295,-65C295,-65 187,-65 187,-65 181,-65 175,-59 175,-53 175,-53 175,-41 175,-41 175,-35 181,-29 187,-29 187,-29 295,-29 295,-29 301,-29 307,-35 307,-41 307,-41 307,-53 307,-53 307,-59 301,-65 295,-65"/>
+<text text-anchor="middle" x="241" y="-50.6" font-family="DejaVu Sans" font-size="13.00">Some of the trips</text>
+<text text-anchor="middle" x="241" y="-36.6" font-family="DejaVu Sans" font-size="13.00">change route</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M139.44,-47C147.78,-47 156.33,-47 164.76,-47"/>
+<polygon fill="#486963" stroke="#486963" points="164.95,-50.5 174.95,-47 164.95,-43.5 164.95,-50.5"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M480,-94C480,-94 355,-94 355,-94 349,-94 343,-88 343,-82 343,-82 343,-70 343,-70 343,-64 349,-58 355,-58 355,-58 480,-58 480,-58 486,-58 492,-64 492,-70 492,-70 492,-82 492,-82 492,-88 486,-94 480,-94"/>
+<text text-anchor="middle" x="417.5" y="-79.6" font-family="DejaVu Sans" font-size="13.00">Load changes</text>
+<text text-anchor="middle" x="417.5" y="-65.6" font-family="DejaVu Sans" font-size="13.00">on the urban I/6</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M307.47,-57.88C315.75,-59.26 324.3,-60.68 332.8,-62.09"/>
+<polygon fill="#486963" stroke="#486963" points="332.31,-65.56 342.75,-63.74 333.46,-58.65 332.31,-65.56"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M480,-36C480,-36 355,-36 355,-36 349,-36 343,-30 343,-24 343,-24 343,-12 343,-12 343,-6 349,0 355,0 355,0 480,0 480,0 486,0 492,-6 492,-12 492,-12 492,-24 492,-24 492,-30 486,-36 480,-36"/>
+<text text-anchor="middle" x="417.5" y="-21.6" font-family="DejaVu Sans" font-size="13.00">Load changes</text>
+<text text-anchor="middle" x="417.5" y="-7.6" font-family="DejaVu Sans" font-size="13.00">on the approaches</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n1&#45;&gt;n3</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M307.47,-36.12C315.75,-34.74 324.3,-33.32 332.8,-31.91"/>
+<polygon fill="#486963" stroke="#486963" points="333.46,-35.35 342.75,-30.26 332.31,-28.44 333.46,-35.35"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M674,-36C674,-36 540,-36 540,-36 534,-36 528,-30 528,-24 528,-24 528,-12 528,-12 528,-6 534,0 540,0 540,0 674,0 674,0 680,0 686,-6 686,-12 686,-12 686,-24 686,-24 686,-30 680,-36 674,-36"/>
+<text text-anchor="middle" x="607" y="-21.6" font-family="DejaVu Sans" font-size="13.00">Delays change</text>
+<text text-anchor="middle" x="607" y="-7.6" font-family="DejaVu Sans" font-size="13.00">at interchanges</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M492.07,-18C500.47,-18 509.11,-18 517.68,-18"/>
+<polygon fill="#486963" stroke="#486963" points="517.7,-21.5 527.7,-18 517.7,-14.5 517.7,-21.5"/>
+</g>
+</g>
+</svg><figcaption>The effect is possible only for trips for which the entry and the exit are convenient. Data on origins and destinations are needed.</figcaption></figure><figure><h3>Route choice loop · hypothesis B</h3><svg width="494pt" height="98pt"
+ viewBox="0.00 0.00 493.80 97.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 83.4)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M95,-36C95,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 95,0 95,0 101,0 107,-6 107,-12 107,-12 107,-24 107,-24 107,-30 101,-36 95,-36"/>
+<text text-anchor="middle" x="53.5" y="-21.6" font-family="DejaVu Sans" font-size="13.00">Flow</text>
+<text text-anchor="middle" x="53.5" y="-7.6" font-family="DejaVu Sans" font-size="13.00">on the route</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M261,-69C261,-69 165,-69 165,-69 159,-69 153,-63 153,-57 153,-57 153,-45 153,-45 153,-39 159,-33 165,-33 165,-33 261,-33 261,-33 267,-33 273,-39 273,-45 273,-45 273,-57 273,-57 273,-63 267,-69 261,-69"/>
+<text text-anchor="middle" x="213" y="-47.6" font-family="DejaVu Sans" font-size="13.00">Travel time</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M107.38,-29.08C118.76,-31.46 130.95,-34.02 142.85,-36.51"/>
+<polygon fill="#486963" stroke="#486963" points="142.24,-39.96 152.75,-38.58 143.68,-33.11 142.24,-39.96"/>
+<text text-anchor="middle" x="130" y="-37.2" font-family="DejaVu Sans" font-size="11.00">+</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M453,-36C453,-36 331,-36 331,-36 325,-36 319,-30 319,-24 319,-24 319,-12 319,-12 319,-6 325,0 331,0 331,0 453,0 453,0 459,0 465,-6 465,-12 465,-12 465,-24 465,-24 465,-30 459,-36 453,-36"/>
+<text text-anchor="middle" x="392" y="-21.6" font-family="DejaVu Sans" font-size="13.00">Share choosing</text>
+<text text-anchor="middle" x="392" y="-7.6" font-family="DejaVu Sans" font-size="13.00">the route</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M273.43,-39.92C284.81,-37.8 296.91,-35.54 308.85,-33.32"/>
+<polygon fill="#486963" stroke="#486963" points="309.64,-36.73 318.82,-31.46 308.35,-29.85 309.64,-36.73"/>
+<text text-anchor="middle" x="296" y="-39.2" font-family="DejaVu Sans" font-size="11.00">−</text>
+</g>
+<!-- n2&#45;&gt;n0 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n0</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M318.96,-12.34C303.79,-11.36 287.88,-10.5 273,-10 219.7,-8.2 206.29,-7.84 153,-10 141.46,-10.47 129.19,-11.24 117.36,-12.13"/>
+<polygon fill="#486963" stroke="#486963" points="116.8,-8.66 107.1,-12.93 117.35,-15.64 116.8,-8.66"/>
+<text text-anchor="middle" x="213" y="-13.2" font-family="DejaVu Sans" font-size="11.00">+</text>
+</g>
+</g>
+</svg><figcaption>A growing flow may increase travel time and so weaken the inflow to this route. The check needs parallel series of time and flows that account for restrictions and overall demand. These worksheets have not measured whether the loop exists in Karlovy Vary.</figcaption></figure><figure><h3>"Bow-tie" · temporary loss of capacity</h3><svg width="1151pt" height="123pt"
+ viewBox="0.00 0.00 1150.80 122.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 108.4)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M133,-94C133,-94 12,-94 12,-94 6,-94 0,-88 0,-82 0,-82 0,-70 0,-70 0,-64 6,-58 12,-58 12,-58 133,-58 133,-58 139,-58 145,-64 145,-70 145,-70 145,-82 145,-82 145,-88 139,-94 133,-94"/>
+<text text-anchor="middle" x="72.5" y="-72.6" font-family="DejaVu Sans" font-size="13.00">Works coincide</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M352,-94C352,-94 194,-94 194,-94 188,-94 182,-88 182,-82 182,-82 182,-70 182,-70 182,-64 188,-58 194,-58 194,-58 352,-58 352,-58 358,-58 364,-64 364,-70 364,-70 364,-82 364,-82 364,-88 358,-94 352,-94"/>
+<text text-anchor="middle" x="273" y="-72.6" font-family="DejaVu Sans" font-size="13.00">Agree the calendar</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M145.16,-76C153.8,-76 162.73,-76 171.68,-76"/>
+<polygon fill="#486963" stroke="#486963" points="171.77,-79.5 181.77,-76 171.77,-72.5 171.77,-79.5"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M612,-55C612,-55 494,-55 494,-55 488,-55 482,-49 482,-43 482,-43 482,-31 482,-31 482,-25 488,-19 494,-19 494,-19 612,-19 612,-19 618,-19 624,-25 624,-31 624,-31 624,-43 624,-43 624,-49 618,-55 612,-55"/>
+<text text-anchor="middle" x="553" y="-40.6" font-family="DejaVu Sans" font-size="13.00">Part of the urban</text>
+<text text-anchor="middle" x="553" y="-26.6" font-family="DejaVu Sans" font-size="13.00">road unavailable</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n3</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M364.26,-63.34C398.74,-58.5 437.81,-53.02 471.34,-48.32"/>
+<polygon fill="#486963" stroke="#486963" points="472.14,-51.74 481.56,-46.88 471.17,-44.81 472.14,-51.74"/>
+<text text-anchor="middle" x="423" y="-63.2" font-family="DejaVu Sans" font-size="11.00">lowers the risk</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M350,-36C350,-36 196,-36 196,-36 190,-36 184,-30 184,-24 184,-24 184,-12 184,-12 184,-6 190,0 196,0 196,0 350,0 350,0 356,0 362,-6 362,-12 362,-12 362,-24 362,-24 362,-30 356,-36 350,-36"/>
+<text text-anchor="middle" x="273" y="-14.6" font-family="DejaVu Sans" font-size="13.00">Incident in the work zone</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M362.34,-24.04C397.36,-26.43 437.34,-29.16 471.53,-31.5"/>
+<polygon fill="#486963" stroke="#486963" points="471.73,-35.02 481.95,-32.21 472.21,-28.04 471.73,-35.02"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M858,-88C858,-88 706,-88 706,-88 700,-88 694,-82 694,-76 694,-76 694,-64 694,-64 694,-58 700,-52 706,-52 706,-52 858,-52 858,-52 864,-52 870,-58 870,-64 870,-64 870,-76 870,-76 870,-82 864,-88 858,-88"/>
+<text text-anchor="middle" x="782" y="-73.6" font-family="DejaVu Sans" font-size="13.00">Warning and</text>
+<text text-anchor="middle" x="782" y="-59.6" font-family="DejaVu Sans" font-size="13.00">an agreed detour</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M624.27,-47.22C643.09,-49.95 663.79,-52.96 683.79,-55.87"/>
+<polygon fill="#486963" stroke="#486963" points="683.45,-59.36 693.85,-57.33 684.46,-52.43 683.45,-59.36"/>
+<text text-anchor="middle" x="659" y="-58.2" font-family="DejaVu Sans" font-size="11.00">response</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e9f3f1" stroke="#38746f" d="M1110,-55C1110,-55 973,-55 973,-55 967,-55 961,-49 961,-43 961,-43 961,-31 961,-31 961,-25 967,-19 973,-19 973,-19 1110,-19 1110,-19 1116,-19 1122,-25 1122,-31 1122,-31 1122,-43 1122,-43 1122,-49 1116,-55 1110,-55"/>
+<text text-anchor="middle" x="1041.5" y="-40.6" font-family="DejaVu Sans" font-size="13.00">Delays and flow</text>
+<text text-anchor="middle" x="1041.5" y="-26.6" font-family="DejaVu Sans" font-size="13.00">shifted to streets</text>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n3&#45;&gt;n5</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M624.22,-37C710.29,-37 856.28,-37 950.5,-37"/>
+<polygon fill="#486963" stroke="#486963" points="950.59,-40.5 960.59,-37 950.59,-33.5 950.59,-40.5"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#486963" stroke-dasharray="5,2" d="M870.18,-58.83C896.07,-55.51 924.47,-51.87 950.53,-48.53"/>
+<polygon fill="#486963" stroke="#486963" points="951.3,-51.96 960.78,-47.22 950.41,-45.02 951.3,-51.96"/>
+<text text-anchor="middle" x="915.5" y="-60.2" font-family="DejaVu Sans" font-size="11.00">softens</text>
+</g>
+</g>
+</svg><figcaption>A scenario for the city and the road operator to check. To the left of the central event are causes and warning, to the right consequences and response measures.</figcaption></figure><h2 id="map-w-p-a">Map W / P / A</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Link</th>
+<th>W · environment</th>
+<th>P · participants</th>
+<th>A · action</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Temporary works and measurements</td>
+<td>Lanes and routes available on the day of measurement</td>
+<td>Road operator, carrier</td>
+<td>Compare the measurement with the calendar of restrictions</td>
+</tr>
+<tr class="even">
+<td>Share of trips that switch</td>
+<td>Location of entries and destinations</td>
+<td>Local and through drivers</td>
+<td>Match the trip matrix with the times on the alternatives</td>
+</tr>
+<tr class="odd">
+<td>Choice of the corridor</td>
+<td>Urban environment, railway and water sources</td>
+<td>The region, the investor, the affected municipalities</td>
+<td>Lay one edition of the route over the constraints and check the conditions for revision</td>
+</tr>
+</tbody>
+</table>
+<details><summary>Performer A · original record and full worksheet</summary><p>Original hypothesis: keep the urban road and remove bottlenecks; for a future bypass keep the territory and compare options. I assume that the route has not been finally determined; the status and the specific objects need checking.</p>
+<h1 id="d6-at-karlovy-vary-worksheet-as-of-27-november-2026">The D6 at Karlovy Vary. Worksheet as of 27 November 2026</h1>
+<p><strong>Stage and addressee.</strong> An analytical recommendation for the city, the region and the state road investor ŘSD. The nearest decision is how to operate the I/6 and what to commission for the future corridor before an investment decision. There are no field measurements in this analysis.</p>
+<p><strong>1. First answer, verbatim, before reading the workbook and the sources.</strong> "Original hypothesis: keep the urban road and remove bottlenecks; for a future bypass keep the territory and compare options. I assume that the route has not been finally determined; the status and the specific objects need checking." I set no deadline in the original record.</p>
+<p><strong>Conclusion.</strong> On the existing four-lane urban I/6, reliability has to be ensured during repairs, accidents and the connection of the eastern approach. For the distant horizon ŘSD has agreed to check technically and economically precisely the short northern bypass. The available documents give grounds for commissioning such a check and agreeing the connections. They are not yet enough to approve construction, buy out specific plots or promise a date. <a href="https://mzp.gov.cz/system/files/2025-06/OVSSII-JES-D6%20_%20Karlovy_Vary_-_Ol%C5%A1ov%C3%A1_Vrata_II_-_3-20250506.pdf">ŘSD on two horizons in the materials of MŽP</a>, <a href="https://zdopravy.cz/karlovy-vary-budou-mit-dalnicni-obchvat-rsd-proveruje-uz-jen-jedinou-variantu-tunel-je-passe-304921/">direct answer of the ŘSD director, 29.10.2026</a>.</p>
+<h2 id="i.-causes-and-evidence">I. Causes and evidence</h2>
+<p><strong>1a. Whom to ask, and about what.</strong> ŘSD operations and the dispatcher: which lanes, junctions and bridges lose capacity first? Police and rescuers: where are the serious accidents, what are the actual access and the time to clear a lane? The city and the carrier: how much of the delay is passed on to residential quarters and buses? The transport modeller: what share of trips is through traffic for each pair of directions, and what traffic will stay on the old road? The region's planner: which drawing is in force and what changes have been made since October? The ŘSD economist: the full discounted costs and benefits of the short bypass? The railway administration, a hydrogeologist, nature protection bodies and municipalities: which crossings of tracks, undermined land, springs and settlements constrain the route? From each, a local record, map or series of measurements is needed first. All these fields affect the decision; the answers below are partial.</p>
+<p><strong>2 and 4. The sequence of decisions and their limits.</strong> We decide what already has documentary status. The main thing is to match the object, the body and the stage. First read the ground, then the later report of its fate.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Object, document</th>
+<th>Which decision is confirmed</th>
+<th>Practical consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>National corridor SD6</td>
+<td>Under article 103 of PÚR the region was instructed to check, together with the ministries of transport and culture, a corridor to relieve the I/6 and I/13. <a href="https://mmr.gov.cz/getmedia/f1bca3db-d676-4e7d-bd8f-d56398f32e34/FINAL_Prehled_o_stavu_plneni_ukolu_pro_uzemni_planovani_2024_unor.pdf.aspx?ext=.pdf">MMR, row SD6 in the report on fulfilment</a></td>
+<td>Checking the territory does not by itself approve the axis of a road.</td>
+</tr>
+<tr class="even">
+<td>SUDOP territorial study, final version 06/2024</td>
+<td>V1 is a rebuilding of the existing road, V2 a modified tunnel, V4 a short northern bypass with a section by the railway in Rybáře. By transport and urban planning criteria V2 is recommended; the authors left economic efficiency to the next stage. <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/Manazerske_shrnuti.pdf">Summary, pp. 5–10, 17–18, §§8.1.3–8.2</a></td>
+<td>We keep the study as a comparison of alternatives and as input data, not as an investment approval.</td>
+</tr>
+<tr class="odd">
+<td>State check of V2</td>
+<td>On 03.04.2025 the minister ordered an assessment of V2; on 28.08 ŘSD handed over its conclusion, and on 31.10.2025 the relevant section of MD reported in writing that it does not meet the funding criteria. The minimum IRR of 5% was not reached, and over 30 years the benefits do not cover the costs; construction CZK 17.8 billion, operation about CZK 100 million a year. <a href="https://www.lubenec.cz/e_download.php?file=%2Fdata%2Feditor%2F147cs_2.pdf&amp;original=Prezentace+12.+b%C5%99ezna+2026.pdf">ŘSD presentation 12.03.2026, slides 8–9</a></td>
+<td>The tunnel project submitted was rejected economically. The source of the decision is a dated letter in the investor's report. The result for V2 does not prove that V4 pays back.</td>
+</tr>
+<tr class="even">
+<td>Regional ZÚR</td>
+<td>Joint consultation on the draft, 06.10.2025. Decision ZK 82/04/26 of 20.04.2026 split change No. 3. No. 3a includes DS4 along the I/13 east of Ostrov, No. 3b DS93 along the I/6 with a <em>proposed</em> cancellation of the old D81 and D82. In the justification DS93 is a tunnel. The stage of No. 3b stated by the region is a draft; in the SEA register MZP010D of 08.10.2026 the fields for final approval are empty. <a href="https://www.kr-karlovarsky.cz/temata/rozvoj-regionu-uzemni-planovani/uzemni-planovani">Decision and split on the region's site</a>, <a href="https://www.kr-karlovarsky.cz/system/files/2025-09/Textov%C3%A1%20%C4%8D%C3%A1st%20od%C5%AFvodn%C4%9Bn%C3%AD.pdf">justification, fig. 3 and section DS93</a>, <a href="https://portal.cenia.cz/eiasea/detail/SEA_MZP010D?lang=cs">CENIA card</a></td>
+<td>Cancelling the old corridors by a draft and protecting precisely the V4 axis are different legal claims. Compare the edition in force on the cadastral map.</td>
+</tr>
+<tr class="odd">
+<td>October 2026, short northern bypass</td>
+<td>The prime minister and the regional governor agreed on the direction of preparation. The ŘSD director confirmed that only the short northern option from the region's study is being worked on, first technically and economically. The governor sought a written position of MD or a government resolution. <a href="https://www.idnes.cz/karlovy-vary/zpravy/doprava-obchvat-karlovy-vary-slib-andrej-babis-doprava.A261026_122928_vary-zpravy_pkz">Direct statements of the governor, 26.10</a>, <a href="https://zdopravy.cz/karlovy-vary-budou-mit-dalnicni-obchvat-rsd-proveruje-uz-jen-jedinou-variantu-tunel-je-passe-304921/">of the ŘSD director, 29.10</a></td>
+<td>A real narrowing of the assignment to a short bypass of the V4 family; the exact connection at Drahovice is still to be established. The materials checked revealed no public final act on this bypass with funding, a permit and an opening date. Ten years is an estimate that was voiced, without an approved calendar.</td>
+</tr>
+<tr class="even">
+<td>Eastern approach Karlovy Vary–Olšová Vrata, ≈8 km</td>
+<td>Part is the new D6, the rest a widening of the I/6 to four lanes, interchanges Drahovice/Stará Kysibelská and Olšová Vrata. The permit was issued in August, there were appeals; ŘSD has chosen a contractor. In the November export the object is still "in preparation". <a href="https://www.dalnice-d6.cz/novinky/z-tisku/usek-d6-karlovy-vary-az-olsova-vrata-ma-povoleni-i-zhotovitele">Decision and choice of contractor</a>, <a href="https://veciobecni.cz/obec/a89bwi8_karlovy-vary/uredni_deska?obdobi=rok&amp;strana=4">notice of appeals in the list</a>, <a href="https://statnifinance.cz/doprava/stavby/96">card No. 96, export of 21.11</a></td>
+<td>The plan to open around 2029 concerns the approach from Prague. The section joins the urban road; its permit does not extend to the city bypass.</td>
+</tr>
+<tr class="odd">
+<td>Olšová Vrata–Žalmanov, the neighbouring 7.3 km</td>
+<td>The construction contract was signed in November; the start was planned for December, completion in 2029. <a href="https://zdopravy.cz/podepsano-dalsi-usek-dalnice-d6-je-zasmluvnen-stavba-muze-zacit-jeste-letos-306686/">Statement of the ŘSD director, 12.11</a>, <a href="https://statnifinance.cz/doprava/stavby/97">card No. 97</a></td>
+<td>The signed contract here cannot be carried over to the eastern section No. 96 or to the future bypass.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reliability of the evidence.</strong> The final version, the letter in the ŘSD report, the ZK decision and the road orders confirm different actions. Two reprints of ČTK do not make two independent observations. The director's direct remark establishes the chosen direction of work, but the sources examined contain no published set of technical and economic justification of the bypass. An absence from the register is checked by asking the region or MD for the details of the act in force.</p>
+<p><strong>2a. Map of interests.</strong> We decide which consequences to check beyond the carriageway. The main thing is the transfer of harm between the centre and the outskirts. First compare the affected quarters and plots with the current map.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Party</th>
+<th>Keeping the urban road</th>
+<th>Tunnel</th>
+<th>Short bypass</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Residents near Pobřežní and passengers</td>
+<td>Noise, the barrier and delays during lane closures remain</td>
+<td>The largest modelled reduction of surface flow, complex works at the portals</td>
+<td>Relief, but part of the local traffic remains</td>
+</tr>
+<tr class="even">
+<td>Otovice, Dalovice, Sadov, land users</td>
+<td>No new cutting up of the periphery</td>
+<td>Less surface land taken, geological risks remain</td>
+<td>Access improves, but there are new noise, land taking and pressure to build</td>
+</tr>
+<tr class="odd">
+<td>State investor and payer</td>
+<td>Regular repairs and clearing of incidents</td>
+<td>Capital and annual operation under item 2</td>
+<td>Land, bridges, protection of housing and upkeep of a second corridor will be needed</td>
+</tr>
+</tbody>
+</table>
+<p>The ground for the distribution of effects is <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/Manazerske_shrnuti.pdf">SUDOP, §§3.1–3.3, chapters 4–5</a>. A possible interest of developers near the new interchanges follows from the development forecast; the involvement of a specific owner in the choice has not been established. Verifiable traces of such involvement would be a dated submission, a change of the map after it and a record of its consideration. The economic rejection and the different goals of the region and the state already explain the change of preference.</p>
+<p><strong>3. Links and the criterion of the result.</strong> When a lane is lost on a road without a hard shoulder, the queue may block the previous interchange, and then exit and access for emergency services are hampered. ŘSD, the police and the bus operator check this from the times of the event, the lane closure and the restoration. Trips for which V4 is faster once access to the interchanges is counted may move to the bypass; local trips will often stay. A long route may lower the load on the centre while total vehicle-kilometres grow. In the 2040 model V4 adds 46,103 vehicle-km to the baseline and saves 79 vehicle-hours over the modelled network; the authors consider the small change of time close to the resolution limit of the model. On Pobřežní about 9–11.5 thousand vehicles a day remain in the calculated scenario; the model assumes, among other things, a restriction on heavy transit with an exception for local service. This is a scenario; the actual value after construction cannot be measured yet. <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/Manazerske_shrnuti.pdf">Summary, pp. 9–10</a>, <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/A_Pruvodni_zprava.pdf">report, p. 26, section on the V4 transport model</a>.</p>
+<p><strong>Historical check of the initial load.</strong> The city mobility plan gives in §9.2 a maximum on the I/6 of up to 33.1 thousand vehicles/day and, separately, about 15% transit in the surveyed system. These values cannot be multiplied unless the cross-section, the period and the definition of transit coincide. Among the local junctions with brief difficulties it names Západní–Chebský most and Sokolovská–Dolní Kamenná. Measure them together with the road, to tell relief from a mere shift of the queue. <a href="https://www.kamkv.cz/wp-content/uploads/2021/12/Plan-udrzitelne-mestske-mobility-Karlovy-Vary.pdf">PUMM Karlovy Vary, analytical part, §9.2, pp. 137–138</a>.</p>
+<p><strong>5. Competing explanations of the queue.</strong> A: a lasting shortage in the peak hour at a specific merging of flows. Expected: repetition at the same hours without works and accidents. B ("nobody"): a temporary narrowing because of a bridge repair or a breakdown, or gaps in the detector. Expected: coincidence with the time of the lane loss or disagreement of independent counters. One check is to compare 15-minute profiles of flow, travel time and the tail of the queue on comparable weekdays with the restriction and after it is lifted, marking incidents, holidays and the season. The first stage is inexpensive if ŘSD archives exist; if there are gaps, a temporary counter and a manual control sample are needed, the price is requested. Do not count a missing record for an hour as zero traffic. The reality of the restriction is confirmed by <a href="https://mmkv.cz/cs/aktuality/ode-dneska-bude-dalsi-castecna-uzavirka-na-prutahu-mestem">the city's announcement about two different bridges</a>.</p>
+<h2 id="ii.-choice-and-fork">II. Choice and fork</h2>
+<p><strong>6. The nearest programme: recommendations, except for work expressly named as already done.</strong></p>
+<ol type="1">
+<li>ŘSD and the city draw up a single calendar of repairs with the railway. On Pražský most ŘSD is already carrying out a staged reconstruction, while the railway viaduct over the I/6 is a different object with a different contractor. The works at OC Sedmička on the merging lane and the exit are already done; what is needed is a check of the effect and of how readable the route is. <a href="https://kraje.rsd.cz/karlovarsky/rsd-zprovozni-na-zimu-prazsky-most-v-karlovych-varech/">Plan and progress of the Pražský most repair</a>, <a href="https://kraje.rsd.cz/karlovarsky/zlepsujeme-bezpecnost-a-technicky-stav-silnic-v-karlovarskem-kraji/">ŘSD report on Sedmička</a>.</li>
+<li>Before the approach opens, record the initial intensities by direction of I/6–I/13, freight shares, queue length by junction, the 95th percentile of travel time, bus delays, injury accidents by type of manoeuvre and noise at the nearest housing. Check the interchanges Bohatice, Rybáře, Chebský most, the changes between lanes, the merging lengths and the places where broken-down vehicles stop. An operational audit is cheaper than an irreversible widening. Engineering changes are acceptable after a check of geometry and safety and after approval. <a href="https://www.kr-karlovarsky.cz/temata/rozvoj-regionu-uzemni-planovani/uzemni-planovani/dokumentace-kraje/uzemni-studie-podrobneho-provereni-vybranych-variant-prutahu-d6-obchvatu-d6-i/13-d6-v-oblasti-karlovych-varu-2024">Comparison drawings and junctions B.2.1, B.5.2.1–2</a>.</li>
+<li>For incidents, rehearse detection, calling a tow truck, the routes of rescuers and detours agreed in advance; the dispatcher checks whether they worsen traffic in residential quarters. First a reversible scheme of information and coordination of temporary restrictions, then a targeted rebuilding of a junction if a lasting conflict is confirmed. The budget includes dispatching, upkeep of signs, monitoring and a return to the original scheme. The competent body formalises a temporary traffic regime. <a href="https://www.kr-karlovarsky.cz/krajsky-urad/uredni-deska/opatreni-obecne-povahy-stanoveni-prechodne-upravy-provozu-na-silnici-i/6-v-obci-karlovy-vary-prutah-v-okrese-karlovy-vary-prodlouzeni-terminu-stavby-oprava-zeleznicniho-mostu-nad-silnici-i/6">Example of a local order, KK/3074/DS/26-6 of 25.11.2026</a>.</li>
+</ol>
+<p><strong>6–7. Decision sheet with a flow.</strong> We decide what the next funds should be spent on. The main thing is separate criteria for operation and construction. First agree the initial scenario with the existing road and the construction already approved.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>If the check shows…</th>
+<th>Next move</th>
+<th>Condition for stopping</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The queue is mainly linked to individual closures</td>
+<td>Try coordinating repairs, warning drivers and clearing the lane faster</td>
+<td>If bus delays have grown or access for emergency services has worsened, stop the pilot and correct the routes</td>
+</tr>
+<tr class="even">
+<td>The queue repeats without closures too</td>
+<td>Count turning flows and conflicting manoeuvres, compare a targeted reconstruction with flow management, including the cost of dismantling if V4 is built</td>
+<td>If the queue has only moved down the network, do not replicate the solution</td>
+</tr>
+<tr class="odd">
+<td>The technical and economic check of V4 confirms a stable net benefit, feasible connections and acceptable impacts</td>
+<td>Pass the written conclusion to MD and the region for a decision on correcting the corridor, then the subsequent assessments, permits and funding</td>
+<td>Unacceptable consequences, incompatibility with the approach or a negative discounted net benefit: return for reworking</td>
+</tr>
+<tr class="even">
+<td>The benefit of V4 is unstable, or mostly local traffic keeps up the overload</td>
+<td>Keep maintaining the I/6 and the improvements with a measured effect; recalculate the constraints of V4, update the options on the owner's assignment</td>
+<td>Reopen the discussion of V2 only if demand, costs or technology change substantially or the value of urban reconstruction is documented</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Form of calculation, item 7.</strong> Number and threshold: for the V2 submitted ŘSD applied a minimum IRR of 5%; V4 needs its own assessment under the conditions of MD in force. With a common horizon and rate, the boundary of a positive net benefit is where discounted benefits equal discounted costs. Data and code: the published assessment of V2 and the SUDOP forecast; there is no IRR calculation of our own, and the annual flows of costs and benefits of V4 are not published in the documents read. Cross-check: the sign of the decision on V2 is confirmed by the presentation and by a report on the city's reaction; there is no independent replication of the model. Sensitivity: vary the share of transit, the opening of the I/13 and sections of the D6, the cost of land and structures, operation, the consequences of accidents and the value of urban land; without the model the most influential variable is unknown. A full CBA cannot be calculated without inputs. <a href="https://www.lubenec.cz/e_download.php?file=%2Fdata%2Feditor%2F147cs_2.pdf&amp;original=Prezentace+12.+b%C5%99ezna+2026.pdf">ŘSD slides 8–10</a>.</p>
+<p><strong>What to include in the assignment for V4.</strong> Tie together geometrically the approach from Olšová Vrata/Drahovice, the I/13 connection and the western D6 at Rybáře. Check the railway crossings, the access roads to settlements and the preservation of access to businesses; compare noise, springs and undermined land, buy-out, operation of both roads, risks of delays and staging. The V4 study gives an order of permanent land take of 51.3 ha of farmland and 8.5 ha of forest plots; assess it for a specific refined route and count the compensation. The aim of reducing the impact on residents of the centre has to be checked together with the new impacts in Otovice, Dalovice and Sadov. <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/Manazerske_shrnuti.pdf">SUDOP, §3.3 and p. 14</a>. The baseline option for the comparison is the maintained existing road with the approved measures; V1 in the study is a separate capital alternative with its own price tag. The large northern bypass and V4 are also different objects.</p>
+<p><strong>7a. One question to the owner.</strong> What are the details of the last written decision of MD/ŘSD on the short northern bypass, including the terms of reference, the control option, the criteria and the date for presenting the result? An answer from the ŘSD director or the relevant department of MD will separate the announced work from an approved investment step.</p>
+<p><strong>8 and 8a.</strong> The author's outcome is to <strong>act</strong> at the stage of measurements, limited operational experience and a technical check of V4. Compared with the first record the assignment has changed: the state investor has already narrowed the next check to the short northern bypass; a repeated equal competition of routes from scratch is not justified now. The city can present requirements for the urban environment and the local network. ŘSD handles the preparation and operation of the state road; MD and the state investor decide whether the project passes the economic stage; the region and its assembly are responsible for ZÚR, the permitting bodies for their own decisions. The payers are the state road budget for the state road and the city for its measures; specific funding for the bypass has not been confirmed. The consequences are seen by residents, road users, rescuers and nearby municipalities. The city and the residents take part in planning; no automatic right of veto is attributed to them.</p>
+<h2 id="iii.-execution-and-feedback">III. Execution and feedback</h2>
+<p><strong>9. A person's action.</strong> We decide how to prevent dangerous late lane changes during a closure. The main thing is the moment when the driver receives a clear message. First check the sign on the actual approach and with the bus dispatcher. A known local case: after installing the agreed temporary scheme at Sedmička, ŘSD acknowledged that the information was insufficient and ordered additional signs. <a href="https://mmkv.cz/cs/zavady-nedostatky?field_zavada_nedostatek_value=&amp;page=28">Answer of the city and ŘSD to request No. 752/2025</a>. Pilot: an engineer inspects visibility from a permitted place and compares late manoeuvres at the split before and after early information. Another explanation: the habitual route is unavailable, and density rules out an earlier lane change. Check the same hours and the same density of flow, and hear the drivers separately; the direction of a look cannot be derived from the path of a car. If a queue is dangerous, the police and the road operator initiate an immediate correction within their powers and the scheme in force.</p>
+<p><strong>10. Result of the cycle.</strong> We decide which part of the work can be closed. The main thing: the desk check is finished, there is no effect of a pilot yet. First set a repeat comparison.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Expectation / deadline</th>
+<th>What has been established</th>
+<th>What remains and who will check it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Find the status of the route by 27.11.2026</td>
+<td>The urban planning choice of V2, the economic rejection and the direction of work on V4 are separated by documents, the stage of the regional draft is established</td>
+<td>The region compares the map in force and the new acts, ŘSD confirms the written assignment</td>
+</tr>
+<tr class="even">
+<td>Proposed control date 31.03.2027</td>
+<td>No initial operational data were obtained here</td>
+<td>ŘSD and the city compare the archives of works and accidents and determine comparable days. If there is no clean period, move the comparison to the first month without restrictions</td>
+</tr>
+<tr class="odd">
+<td>4 weeks after the pilot starts and after a seasonal repeat check</td>
+<td>Forecast: the recovery time after an incident will fall without shifting a significant delay to local streets</td>
+<td>Compare the measures of item 6 and their spread with the baseline; if there is no stable effect, return to I if the cause was wrong, to III if the scheme was broken. After the approach opens, measure the trip matrix again and return to II</td>
+</tr>
+</tbody>
+</table>
+<p>Decision on the cycle: continue, starting with the collection of an operational baseline and a written assignment for V4. The final criterion for the city and the investor is to confirm a stable improvement of reliability and the urban environment without unacceptable losses in another district, by comparable measurements and a budget accepted by the owner. The result of this cycle is interim. A change of the recommendation has been established; an improvement of traffic has not been checked yet. At this stage a chronology, a decision sheet with a fork, a map of interests, a person's action and the result of the cycle were used. A separate wheel of recurrence, a futures wheel, causal loops and a "bow-tie" do not resolve the remaining documentary uncertainty; a map of links as a separate diagram and the "participant × participant" matrix are superfluous after items 3 and 8a. A finding of fault, a check for hidden influence and a calculation of the actual effect do not apply without the corresponding observations.</p>
+</details><details><summary>Performer B · original record and full worksheet</summary><p>First hypothesis. Building the D6 on the approach from Prague and choosing a bypass of the urban area are different decisions. Until the bypass project is specified, the urban section needs a safety diagnosis, removal of local risks and operational upkeep. The bypass corridor is worth protecting in planning, but the choice of route, the demand figures and the calendar have to be checked.</p>
+<h1 id="d6-at-karlovy-vary-worksheet-b-as-of-27-november-2026">The D6 at Karlovy Vary. Worksheet B as of 27 November 2026</h1>
+<p><strong>The fork.</strong> It has to be decided what the owner of the road should do now and what preparation to pay for with the future in mind. We assess an infrastructure project and the work of an existing road. The urban I/6 is in operation, the Prague approach is going through its own permitting and construction preparation, the through corridor across the urban area is at the stage of choice and checking. The deadline of this analytical recommendation is 27 November. ŘSD, the city and the region can agree the next operational step before the new repair stage in spring 2027. The documents found do not set a date for the state's approval of the corridor.</p>
+<p><strong>1. First answer, written down before reading the workbook.</strong> First hypothesis. Building the D6 on the approach from Prague and choosing a bypass of the urban area are different decisions. Until the bypass project is specified, the urban section needs a safety diagnosis, removal of local risks and operational upkeep. The bypass corridor is worth protecting in planning, but the choice of route, the demand figures and the calendar have to be checked.</p>
+<p><strong>Result of the cycle.</strong> Interim. By 27.11 separate the acts in force from a historical recommendation and a promise, and name a verifiable first step for the I/6. What changes of the decision are possible after permitting documents and measurements are received is recorded below.</p>
+<h2 id="i.-causes-and-decisions-taken">I. Causes and decisions taken</h2>
+<p><strong>1a. Fields and the first question to each party.</strong> ŘSD and the author of the transport model: exactly which pairs of origin and destination does V4 remove from Pobřežní at peak hours? The ŘSD dispatcher and the police: at what hours and for what reason were lanes closed? The bridge engineer and Správa železnic: where do the works above the road and on the road itself overlap in time? The road auditor: where do visibility and lane length still limit safe merging? The city carrier: on which detours has the regularity of buses changed? The region's spatial planner: what has come into force under 3b? MD and the ŘSD cost estimator: on what demand, prices and operating costs does the rejection of the tunnel rest? The hydrogeologist, the bodies protecting nature and the spa springs: what constraints are set on the plan of the route? Cadastral specialists and municipalities: which access roads does V4 cross? These are requests of the next stage. The published answers and the gaps are given below.</p>
+<p><strong>2 and 4. Register of grounds and the limits of each decision.</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Object and time</th>
+<th>Established</th>
+<th>What it allows us to conclude</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The state's task, SD6</td>
+<td>Article 103 of PÚR instructs that the bypass corridor be checked together with MD and the Ministry of Culture and the results taken into account in later plans. <a href="https://mmr.gov.cz/getmedia/debb09f5-6158-49c7-9380-2b73ca1c312e/uplne_zneni_pur_cr_zavazne_od_01-03-2025-final_1.pdf.aspx?ext=.pdf">PÚR ČR, art. 103</a></td>
+<td>A planning assignment does not set the axis of a road or an opening date.</td>
+</tr>
+<tr class="even">
+<td>The region's studies of 2021 and 2024</td>
+<td>After a selection of options SUDOP compared V1, V2 and V4. The result of the final version of 07/2024 is V2, primarily on urban planning grounds. In the DETR table the scores of V1/V2/V4 were 0/8.5/0. The author himself left the economic assessment of the network to the next stage. <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/A_Pruvodni_zprava.pdf#page=52">SUDOP, table 9.2 and §§10.1–10.2.2, printed pp. 52–57</a></td>
+<td>Confirms the benefits of the tunnel for the embankment and the cross links. The points do not express crowns or profitability.</td>
+</tr>
+<tr class="odd">
+<td>2024–2025, position of the region and the investor</td>
+<td>The region reports the choice of V2 in August 2024 and the hearing of the draft Z3 on 06.10.2025. By 04.11.2025 the mayor had reported a negative letter from MD on economic grounds. The press mentions CZK 17.4–17.8 billion of capital costs and about CZK 100 million a year of operation. <a href="https://www.kr-karlovarsky.cz/aktuality/po-dokonceni-d6-nebude-prutah-karlovych-varu-stacit-kraj-mesto-tlaci-na-stat-neprodlene-resi">The region, 08.10.2025</a>, <a href="https://vary.rozhlas.cz/ministerstvo-dopravy-zamitlo-tunel-v-karlovych-varech-mesto-hleda-nove-reseni-9573812">ČRo/ČTK, 04.11.2025</a>, <a href="https://www.idnes.cz/karlovy-vary/zpravy/doprava-obchvat-karlovy-vary-slib-andrej-babis-doprava.A261026_122928_vary-zpravy_pkz">ČTK, 26.10.2026</a></td>
+<td>The position of the investor and the region's earlier choice differ. The sums are estimates; the primary CBA with the original series was not obtained.</td>
+</tr>
+<tr class="even">
+<td>ZÚR in force and the draft change to them</td>
+<td>A2 has been in force since 22.05.2026; for the urban corridor the changes belonged to a different procedure. Decision ZK 82/04/26 of 20.04 split Z3: 3a includes the I/13 Ostrov–regional border, 3b covers DS93 and the proposal to remove D81/D82. In the published description 3b is still a draft after consultation. In the original draft DS93 is a <strong>tunnel</strong>; D81/D82 are the old <strong>large</strong> northern bypass V6. <a href="https://www.kr-karlovarsky.cz/system/files/2026-04/II_textova_cast_oduvodneni.pdf#page=120">A2, justification p. 120</a>, <a href="https://www.kr-karlovarsky.cz/temata/rozvoj-regionu-uzemni-planovani/uzemni-planovani/dokumentace-kraje/aktualizace-c-2-zasad-uzemniho-rozvoje-karlovarskeho-kraje-2026">announcement of A2</a>, <a href="https://www.kr-karlovarsky.cz/temata/rozvoj-regionu-uzemni-planovani/uzemni-planovani">Z3a/3b, status</a>, <a href="https://www.kr-karlovarsky.cz/system/files/2025-09/Vyhodnocen%C3%AD%20p%C5%99edpokl%C3%A1dan%C3%BDch%20vliv%C5%AF%20na%20%C5%BEivotn%C3%AD%20prost%C5%99ed%C3%AD.pdf">SEA, §1.1</a></td>
+<td>The old corridors keep their planning significance until a proper change comes into force. The name DS93 from the draft cannot be carried over to V4.</td>
+</tr>
+<tr class="odd">
+<td>Political agreement of October 2026</td>
+<td>The prime minister and the regional governor publicly supported the short northern bypass. The head of ŘSD named the subject of further work, the short option from the region's study. The governor requested a binding position of MD or a government resolution. Ten years for preparation and construction is an estimate. <a href="https://www.idnes.cz/karlovy-vary/zpravy/doprava-obchvat-karlovy-vary-slib-andrej-babis-doprava.A261026_122928_vary-zpravy_pkz">ČTK, 26.10.2026</a>, <a href="https://zdopravy.cz/karlovy-vary-budou-mit-dalnicni-obchvat-rsd-proveruje-uz-jen-jedinou-variantu-tunel-je-passe-304921/">words of the ŘSD director</a></td>
+<td>The working direction on the date of the snapshot is V4. No published final permit to build V4, budget commitment, completed choice of land or opening date was found. Reprints of ČTK are not independent confirmation.</td>
+</tr>
+<tr class="even">
+<td>External approach, Karlovy Vary–Olšová Vrata, 8 km</td>
+<td>DESÚ issued the permit on 06.08.2026, a contractor has been chosen; on two appeals DESÚ gave the participants an opportunity to comment. It is not confirmed that this permit had come into force by the date of the snapshot. The project begins at Pražský most and includes 5.612 km of reconstruction/relocation of the I/6 and the D6 itself; km 0–2.5 are part of the medium-term urban road. <a href="https://mmkv.cz/cs/eud/dopravni-energeticky-stavebni-urad-praha-1-vyjadreni-k-podanym-odvolani-d6-karlovy-vary-olsova">DESÚ, attachments of 23.09</a>, <a href="https://www.dalnice-d6.cz/novinky/z-tisku/usek-d6-karlovy-vary-az-olsova-vrata-ma-povoleni-i-zhotovitele">decision and choice of contractor</a>, <a href="https://mzp.gov.cz/system/files/2025-06/OVSSII-JES-D6%20_%20Karlovy_Vary_-_Ol%C5%A1ov%C3%A1_Vrata_II_-_3-20250506.pdf#page=7">MŽP/2025/220/1362, pp. 7–8</a></td>
+<td>The connection with V4 has to be checked geometrically. The approach itself does not take the flow out of the city. The year 2029 is a plan.</td>
+</tr>
+<tr class="odd">
+<td>Olšová Vrata–Žalmanov, a separate 7.3 km</td>
+<td>In November a contract for CZK 2.312 billion without VAT was signed, with construction expected to start in December; the permit has come into force, and a pending lawsuit does not by itself mean it is cancelled. Further on, Žalmanov–Knínice is already under construction. <a href="https://ted.europa.eu/cs/notice/-/detail/789787-2026">TED notice 789787-2026</a>, <a href="https://zdopravy.cz/podepsano-dalsi-usek-dalnice-d6-je-zasmluvnen-stavba-muze-zacit-jeste-letos-306686/">report of 12.11.2026</a>, <a href="https://kraje.rsd.cz/karlovarsky/rubrika/aktuality/">ŘSD, list of works in the region, 22.04.2026</a></td>
+<td>The contract concerns the eastern approach and does not fund the bypass.</td>
+</tr>
+<tr class="even">
+<td>Operation of the urban I/6</td>
+<td>ŘSD has already installed concrete barriers and changed the merging lane at Sedmička. On Pražský most a two-stage repair for CZK 95.867 million without VAT is under way, the second direction is planned for spring 2027. A temporary regulation at this bridge was published on 26.11; a separate decision of 25.11 concerns the railway bridge <strong>over</strong> the I/6. <a href="https://kraje.rsd.cz/karlovarsky/zlepsujeme-bezpecnost-a-technicky-stav-silnic-v-karlovarskem-kraji/">ŘSD, 21.01</a>, <a href="https://kraje.rsd.cz/karlovarsky/rsd-zprovozni-na-zimu-prazsky-most-v-karlovych-varech/">ŘSD, 04.10</a>, <a href="https://mmkv.cz/cs/eud/krajsky-urad-karlovarskeho-kraje-opatreni-obecne-povahy-stanoveni-prechodne-upravy-provozu-13">Pražský most, 6805.pdf</a>, <a href="https://www.kr-karlovarsky.cz/krajsky-urad/uredni-deska/opatreni-obecne-povahy-stanoveni-prechodne-upravy-provozu-na-silnici-i/6-v-obci-karlovy-vary-prutah-v-okrese-karlovy-vary-prodlouzeni-terminu-stavby-oprava-zeleznicniho-mostu-nad-silnici-i/6">railway bridge, KK/3074/DS/26-6</a></td>
+<td>There are measures in force on the existing road. A forecast of the opening of the bridges and the date a publication is taken down do not prove that the repair has actually been completed.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2a. Interests.</strong> While waiting, residents of the embankment bear noise and delays and the state postpones expenses. V2 frees the embankment, but upkeep of the tunnel stays a cost to the owner for decades. V4 gives advantages to transit from the I/13 and to some of the city's residents, but owners and residents near Otovice and Rybáře receive new crossings, noise and land taking; access to existing and planned objects has to be checked. A possible private gain from a change in the accessibility of land does not prove the influence of owners. The check needs the proposals to ZÚR, the date the drawing changed and the justification. No confirmed hidden participant was identified. <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/A_Pruvodni_zprava.pdf#page=56">SUDOP, §10.2.2, pp. 56–57</a></p>
+<p><strong>3. Causal links.</strong> With four lanes available, daily intensity alone describes the risk of failure poorly. Closure of a lane and an exit → weaving and a detour → a queue before the junction and delay on the local network, if the flow arrives faster than it leaves. Separating the dates of works and clearing the lane faster shorten the loss of capacity. V4 → some through trips choose the bypass → the share of transit on Pobřežní falls, if the new route is attractive for specific directions; local trips remain. The city mobility plan recorded up to 33.1 thousand vehicles/day on the I/6, while about 15% transit concerns the coverage of the city survey and does not give the share of V4 at a specific cross-section. <a href="https://www.kamkv.cz/wp-content/uploads/2021/12/Plan-udrzitelne-mestske-mobility-Karlovy-Vary.pdf">Mobility plan, analysis, tables 23–25, pp. 65–66, summary of the analysis of car traffic</a>, <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/A_Pruvodni_zprava.pdf#page=54">SUDOP, §10.1.3</a></p>
+<p>In the forecast model for <strong>2040</strong> V4 gives 12.5 thousand vehicles/day on the eastern section of the bypass and more than 23 thousand on the north-western one. On the existing road Rybáře–Bohatice 9–11.5 thousand vehicles/day remain. The values concern different cross-sections, cannot be added and do not show today's load. Besides the former transit the bypass collects trips from the northern network. In the model the network-wide distance travelled with V4 grows by 46,103 vehicle-kilometres relative to the scenario without the project; a reduction of flow on one urban section does not yet determine the overall gain. <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/A_Pruvodni_zprava.pdf#page=43">SUDOP, §§5.3–5.4, pp. 35, 42–43, table 5.2 and appendix 1.4</a></p>
+<p><strong>5. What explains the queues?</strong> H1: demand systematically exceeds the actual hourly capacity of the junction in the normal regime too. H0 ("nobody"): the episodes are caused by a temporary narrowing, an accident or a combination of local flows, without a general shortage in the normal regime. The distinguishing trace of H0: with comparable weather, day of the week and demand, the queue begins after the closure and disappears after the number of lanes is restored. For H1: a repeated growing queue on the regular layout. ŘSD combines 15-minute flows by direction, the queue on the ramps and the incident log; the city covers parallel streets and bus delays. First use the existing logs and counters; renting temporary sensors is needed only if there is a gap. Mark gaps as unknown, do not average repair days with ordinary ones. A single drive and the number of accidents in the whole region do not tell the versions apart.</p>
+<h2 id="ii.-choice-and-sensitivity-check">II. Choice and sensitivity check</h2>
+<p><strong>6. We decide</strong> which action is acceptable before and after work on the corridor.<br />
+<strong>The main thing</strong> is to compare on one network, in the same prices and years, with the same set of local trips.<br />
+<strong>First step:</strong> agree the baseline "upkeep and managed repairs" for all the options.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Alternative</th>
+<th>Result, price and reversibility</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Upkeep only / targeted package for the I/6</td>
+<td>Waiting leaves the vulnerability to incidents. The targeted package includes repair, a diagnosis of merges and detours, and contact with the dispatchers of buses and rescuers. The price of the additional package requires a survey; signs and the timetable are reversible, a change of geometry only partly.</td>
+<td>The repair is mandatory for operation; the new measures are a recommendation to ŘSD, the city and the road authority.</td>
+</tr>
+<tr class="even">
+<td>V1, capital reconstruction in the city</td>
+<td>2+2, design speed 80 km/h, lowering, also below Q100, partial covering. A smaller increase of transport work, but the barrier on the Ohře remains; protection from water and keeping traffic moving during construction are needed.</td>
+<td>Studied, not recommended by SUDOP. Minor current measures do not amount to choosing V1.</td>
+</tr>
+<tr class="odd">
+<td>V2, tunnel</td>
+<td>Two tubes, 3.1 km, 2+2, design speed 80; frees the surface for 1+1 and urban links. Capital, upkeep, ventilation, hydrogeology of mineral waters, evacuation, portals. Irreversible once driven.</td>
+<td>Recommended on urban planning grounds in 2024, rejected economically by the investor.</td>
+</tr>
+<tr class="even">
+<td>V4, short northern</td>
+<td>D27.5, 2+2, design speed 130 between the interchanges MÚK Drahovice and Rybáře; the model removes transit from the urban road most strongly, improves Ostrov–Praha, lengthens Praha–Sokolov. Land, structures, noise, detours, fragmentation and possible new building. The design work left 2+2 on Pobřežní at a design speed of 50; this regime cannot be carried over automatically before the bypass appears.</td>
+<td>The current priority of the check; the option did not win in the SUDOP assessment. The budget and the full life-cycle cost in comparable prices are not confirmed.</td>
+</tr>
+<tr class="odd">
+<td>V6, large northern</td>
+<td>Uses the old, more outward corridor D81/D82. Keeps a separate planning option until ZÚR is validly changed; requires a different territory and interchanges.</td>
+<td>Different from V4, was not among the three in the detailed comparison of 2024.</td>
+</tr>
+</tbody>
+</table>
+<p>The parameters of the options are from <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/A_Pruvodni_zprava.pdf#page=53">SUDOP, §§10.1–10.2.2, pp. 53–57</a>. The design speeds concern the options of the study, while the actual permitted regime is set by the signs in place.</p>
+<p><strong>7. Under any version</strong> keep the existing 2+2 working with temporary restrictions by agreed schemes, finish the bridge works, check the short lanes and weaving sections, the geometry, markings, actual speed, visibility and the time to detect and clear accidents. Record the traffic regime when one lane is lost, the procedure for calling a tow truck, the detour and access for emergency services. At Hybešova the lane has already been lengthened by 51 m; before planning repeated construction, check what was done and the remaining conflicts. <a href="https://vary.rozhlas.cz/rsd-rozsiruje-najezd-na-i6-v-karlovych-varech-uzavrena-je-hybesova-ulice-9514408">Description of the works at Hybešova</a>, <a href="https://www.kr-karlovarsky.cz/system/files/migrate/doprava/dokumenty/obj_useky_r6x.pdf">the region's map of detours; check that it is current</a></p>
+<p><strong>The fork.</strong> If the queue repeats at ordinary peaks, check a local change of the junction, priority or routing. If jams are concentrated during closures, first change the calendar of repairs, the warnings and the clearing of the lane. If the delay has simply moved to the streets and buses, change the scheme. The threshold for trying the scheme is the tail of the queue repeatedly extending beyond the actual storage length of the ramp in the regular regime. For V4 the economic break-even threshold is where the discounted additional social benefits of V4 equal the additional costs relative to the baseline. A difference below zero or a substantial conflict with nature that cannot be removed requires revision. This is a condition for a check, not a calculation of a specific threshold in vehicles. That needs a trip matrix, sensitivity to the route, costs and a distribution of risks. Compare separately the growth scenarios after the D6 and I/13 open and a scenario of lower demand.</p>
+<p><strong>7a. One question that changes the decision on the corridor:</strong> which dated decision of the central commission of MD, with an attached comparative economic assessment and an assignment for ŘSD, fixes the next step on V4? The addressee is the secretariat of the MD commission. For the current investment decision the decisive missing attachment is a model that includes the traffic remaining on the I/6 and a monetary estimate of the consequences across the network. As of today this worksheet gives no economic justification for moving the route onto specific plots or for buying land for a final axis.</p>
+<p><strong>8. The author's outcome is to act.</strong> At the same time maintain the I/6 and carry out a technical, economic and spatial check of V4: the connection with the approach Karlovy Vary–Olšová Vrata, the I/13 and II/220, the railway, links between municipalities, access to plots, noise, drainage, spa resources and ecological corridors. Compare with a baseline without a large new road and honestly reflect the earlier merits of V2. The permit, the funding and the adoption of ZÚR belong to the respective bodies. Compared with the preliminary answer three things have been clarified: the protection of V6 in force does not extend automatically to V4; for the tunnel there are a positive assessment by SUDOP and a negative position of the investor; on the I/6 a specific programme of repairs is already under way.</p>
+<p><strong>8a. Who decides and who bears the consequences.</strong> ŘSD manages the state road, MD and the funding bodies determine the investment move, the region carries through the change of ZÚR; the state bears the cost of construction and upkeep. The city and the small neighbouring municipalities see failures of local access; residents see noise and road conflicts. The state investor may suspend a decision to advance the budget; the permitting body may refuse the project if the conditions are not met. Residents may submit comments and lawful appeals; not everyone has an automatic veto. Pass to the deciding party a map of how the noise load shifts, a report on transport delays and a list of the affected plots, including changes of access in Otovice.</p>
+<h2 id="iii.-implementation-and-result">III. Implementation and result</h2>
+<p><strong>9. We decide</strong> how to check a short-term measure without shifting the risk to the neighbours.<br />
+<strong>The main thing:</strong> users change their behaviour in response to closures and information; for a driver on the ramp the available gap in the flow changes.<br />
+<strong>First step:</strong> take one junction and check the regular layout and the nearest change in how traffic passes separately.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Participant and action</th>
+<th>Another cause of the same trace</th>
+<th>Distinguishing observation and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A driver at a merge waits for a gap and follows the sign. After a change of layout late lane changes are possible, especially among habitual users.</td>
+<td>A queue because of fewer lanes; local access by another road is closed.</td>
+<td>From a safe position observe lane changes, speed and the position of the queue in 15-minute intervals. Attention cannot be established from the path. Check at once and after a period of adaptation; if there is a conflict with emergency vehicles, revise the scheme early.</td>
+</tr>
+<tr class="even">
+<td>Drivers follow the official detour; buses and ambulances keep access.</td>
+<td>Navigators or a common destination send cars to a residential street.</td>
+<td>Compare counters and trip times at the same hours, note the signs and the date the routes were updated. If the load on a residential street grows persistently, the city and ŘSD change the signs and check the schedule of works.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>10. We decide</strong> what result has really been obtained today and who checks the next one.<br />
+<strong>The main thing:</strong> completing an analytical cycle does not measure the effect of a future road measure.<br />
+<strong>First step:</strong> compare the decision on V4 and the initial operational sample before the second stage of works.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type and baseline</th>
+<th>Step and person responsible (proposal)</th>
+<th>Observable result and deadline</th>
+<th>Stop / fact</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Interim, documents</td>
+<td>The author compared the decisions, reports and bridge notices.</td>
+<td>As of 27.11.2026 three independent objects are determined; V4 for preparation, V6 of the plan in force and V2 of the draft DS93 are set apart.</td>
+<td>Finish the documentary comparison as of this date. No approval of investment in V4 has been established as a fact.</td>
+</tr>
+<tr class="even">
+<td>Next check of the I/6, start of measurements</td>
+<td>ŘSD, the city, the carrier and the police: collect at least two comparable working weeks under the regular and the temporary layouts where possible; for different seasons use a control section.</td>
+<td>By the proposed date of 28.02.2027, before the spring stage: the median and the 95th percentile of travel time, the queue length relative to the ramp, hours of unavailability, bus delays and access for services. Document the exposure and the detour streets.</td>
+<td>If emergency access is threatened, pass it at once to the operator for revision. If the samples are not comparable, repeat the measurement; if storage is persistently exceeded, turn to the designer of the junction. The change of traffic has not been measured yet.</td>
+</tr>
+<tr class="odd">
+<td>Final, long-term</td>
+<td>ŘSD prepares a model and a CBA of V4 with an independent check; the region compares ZÚR after receiving the position of MD.</td>
+<td>Check by the publication of the next decision of the commission, a change of ZÚR or the results of the assessment; no construction calendar is set.</td>
+<td>If the connection is incompatible, the effect negative or an impact cannot be removed, return to the alternatives. The way out is a decision of the authorised bodies with conditions and funding.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choice of forms.</strong> Items 5–7 use two versions and a decision sheet with the flow "observation → choice of a measure → control". Item 2a shows the distribution of interests, item 9 a person's action, item 10 the result of the cycle. A one-off event and a "bow-tie" for a particular accident do not apply without investigation materials. A closed causal loop and numerical weights for a new ranking have not been established. A separate reverse wheel, futures wheel and matrix of links would not have changed the nearest measure. A numerical CBA/TOPSIS from incomplete series was not carried out. The proposed measures, check dates and performers are the author's recommendations, not instructions of the authorities.</p>
+</details><details><summary>Performer C · original record and full worksheet</summary><p>First answer before detailed reading and search. I would keep the present urban connection and improve the safety of the junctions, while reserving space for a bypass. I do not know which option has been chosen, when it will appear or whether immediate construction is justified. I will check what exactly has been decided on the route and which works already have a project.</p>
+<h1 id="d6-at-karlovy-vary-worksheet-as-of-27.11.2026">The D6 at Karlovy Vary. Worksheet as of 27.11.2026</h1>
+<p><strong>What we decide.</strong> Which works and studies to commission for the urban I/6 and for the future connection D6–I/13–D6. <strong>What matters most.</strong> Works are already under way on the urban road, while for the new corridor the subject of further checking has been chosen. <strong>First step.</strong> ŘSD and the city should combine the layouts and dates of the restrictions, obtain data on traffic by direction and agree with the region a written assignment to check the short bypass.</p>
+<h3 id="record-before-reading">1. Record before reading</h3>
+<p>First answer before detailed reading and search. I would keep the present urban connection and improve the safety of the junctions, while reserving space for a bypass. I do not know which option has been chosen, when it will appear or whether immediate construction is justified. I will check what exactly has been decided on the route and which works already have a project.</p>
+<p>The horizon of the forecast before reading was not recorded separately. For this cycle the horizon of the documentary check is 27.11.2026, for operation the period before and after the Prague approach is connected, for the new route after the assessment of options and permits.</p>
+<h3 id="a.-subject-and-specialists">1a. Subject and specialists</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>First question about a local trace</th>
+<th>From whom</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Operation and safety</td>
+<td>Where does the tail of the queue reach the previous exit when a lane is closed, and how long does the blockage last?</td>
+<td>ŘSD dispatcher, police, ambulance</td>
+</tr>
+<tr class="even">
+<td>Demand and behaviour</td>
+<td>Which trips on the I/6 are through, urban or linked to the I/13, and at what hour?</td>
+<td>Transport modeller, carrier, city transport department</td>
+</tr>
+<tr class="odd">
+<td>Design</td>
+<td>How can the exits of the new route be fitted into the approach already designed?</td>
+<td>Designers of the two objects, ŘSD</td>
+</tr>
+<tr class="even">
+<td>Land use and law</td>
+<td>Which act has come into force, which lines have remained drafts?</td>
+<td>The region's planning department, municipalities</td>
+</tr>
+<tr class="odd">
+<td>Environment, geology, spa</td>
+<td>Which houses, catchments, protection zones and mine workings really fall within the strip?</td>
+<td>Hydrogeologist, public health service, residents, the office protecting the springs</td>
+</tr>
+<tr class="even">
+<td>Finance and the urban environment</td>
+<td>How much do the whole life cycle, the construction restrictions and restoring the connection to the embankment cost?</td>
+<td>ŘSD, Ministry of Transport, the city, residents of both banks</td>
+</tr>
+</tbody>
+</table>
+<h3 id="and-4.-log-of-grounds-and-decisions-taken">2 and 4. Log of grounds and decisions taken</h3>
+<p>What we decide: which document to rely on. What matters most: a study, a draft plan, a contract and a permit have different consequences. First compare the object and the date in the document.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Object and moment</th>
+<th>What is recorded</th>
+<th>Meaning and source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Spatial study of 2024</td>
+<td>SUDOP compared V1 (the I/6 rebuilt in place), V2 (tunnel) and V4 (small northern bypass). V6, the former large bypass in the regional plan, was the fallback alternative in the absence of a recommendation. By DETR criteria the scores were 0 / 8.5 / 0. V2 was recommended; its strong side was the possibility of restoring the city's links with the Ohře embankment.</td>
+<td>A planning recommendation. <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/Manazerske_shrnuti.pdf">SUDOP, result, pp. 5–8, 16–18</a>, <a href="https://www.kr-karlovarsky.cz/temata/rozvoj-regionu-uzemni-planovani/uzemni-planovani/dokumentace-kraje/uzemni-studie-podrobneho-provereni-vybranych-variant-prutahu-d6-obchvatu-d6-i/13-d6-v-oblasti-karlovych-varu-2024">map of source materials and drawings B.2–B.5</a>.</td>
+</tr>
+<tr class="even">
+<td>2025, tunnel</td>
+<td>On 6 October the draft of change No. 3 was discussed. On 8 October the region reported its support for V2; the city wanted to discuss investment in the existing road separately. By 4 November the city had received the negative position of the Ministry of Transport on the economics of the tunnel.</td>
+<td>The region's preference and the position of the state investor differ. This analysis did not establish a record of the commission with the full economic calculation. <a href="https://www.kr-karlovarsky.cz/aktuality/po-dokonceni-d6-nebude-prutah-karlovych-varu-stacit-kraj-mesto-tlaci-na-stat-neprodlene-resi">The region, 08.10.2025</a>, <a href="https://vary.rozhlas.cz/ministerstvo-dopravy-zamitlo-tunel-v-karlovych-varech-mesto-hleda-nove-reseni-9573812">Český rozhlas/ČTK, 04.11.2025</a>.</td>
+</tr>
+<tr class="odd">
+<td>20.04.2026, the region's documents</td>
+<td>Decision ZK 82/04/26 split change No. 3. 3a considers, among other things, DS4 for the I/13 from Ostrov towards the Ústí Region. 3b proposes DS93 on the I/6 through the city and the removal of the former D81/D82. In the old joint draft the labels are also DS81/DS82.</td>
+<td>The region's public page and the SEA card record the stage of a draft after consultation; in the register the approval fields are empty. No act bringing 3b into force was found. The former large northern corridor and V4 differ geometrically. <a href="https://www.kr-karlovarsky.cz/temata/rozvoj-regionu-uzemni-planovani/uzemni-planovani">The region, section Změna č. 3</a>, <a href="https://portal.cenia.cz/eiasea/detail/SEA_MZP010D?lang=cs">CENIA MZP010D, fields Stav and Datum schválení</a>, <a href="https://www.kr-karlovarsky.cz/system/files/2025-09/4_V%C3%BDkres%20ve%C5%99ejn%C4%9B%20prosp%C4%9B%C5%A1n%C3%BDch%20staveb.pdf">graphic sheet 4 of the joint draft</a>.</td>
+</tr>
+<tr class="even">
+<td>October 2026, small northern bypass</td>
+<td>A political agreement between the prime minister and the regional governor. The ŘSD director named the short northern V4 as the only subject of further technical and economic checking. The governor sought a written position of the ministry or a government decision. His reference point of "up to ten years for preparation and construction" expressed an estimate.</td>
+<td>There is a chosen direction of work. An act in force on final approval of the V4 route, an investment limit, a permit and a binding opening date are not presented in the sources checked. Repetitions of ČTK count as one piece of evidence. <a href="https://www.idnes.cz/karlovy-vary/zpravy/doprava-obchvat-karlovy-vary-slib-andrej-babis-doprava.A261026_122928_vary-zpravy_pkz">The governor, 26.10.2026</a>, <a href="https://zdopravy.cz/karlovy-vary-budou-mit-dalnicni-obchvat-rsd-proveruje-uz-jen-jedinou-variantu-tunel-je-passe-304921/">words of the head of ŘSD</a>.</td>
+</tr>
+<tr class="odd">
+<td>Approach from the east</td>
+<td>The object Karlovy Vary–Olšová Vrata, about 8 km, to Drahovice before Pražský most: partly a widening of the I/6 to a divided four-lane road, partly the new D6. The permit and the choice of contractor have been reported, land issues delayed the start. The November card gives 2029 as the reference point for opening. The neighbouring Olšová Vrata–Žalmanov, 7.3 km, received a separate contract, with work planned to start in December 2026.</td>
+<td>Both lead up to the city. These dates cannot be carried over to the city bypass. <a href="https://www.stavbykarlovarska.cz/cz/hlasovani/d6-karlovy-vary-olsova-vrata-654">Documentation of the eastern approach</a>, <a href="https://statnifinance.cz/doprava/stavby/96">card from the ŘSD export of 21.11.2026</a>, <a href="https://zdopravy.cz/dostavbu-d6-komplikuje-bizarni-vyvlastneni-92leteho-majitele-s-bydlistem-na-radnici-nechce-mesto-zastupovat-301995/">land case</a>, <a href="https://zdopravy.cz/podepsano-dalsi-usek-dalnice-d6-je-zasmluvnen-stavba-muze-zacit-jeste-letos-306686/">separate contract</a>.</td>
+</tr>
+<tr class="even">
+<td>The I/6 in operation</td>
+<td>ŘSD has organised a major repair of the two structures of Pražský most in stages in 2026 and 2027 for CZK 95.867 million without VAT. Traffic changed to 1+1 and individual ramps closed. Separately, the railway bridge over the I/6 opposite Čertův ostrov is being repaired. For it an extension of the temporary traffic arrangement KK/3074/DS/26-6 was published on 25.11.</td>
+<td>These are specific actions before the bypass. The date when publication of the order ends must not be taken for the date the bridge opens. <a href="https://kraje.rsd.cz/karlovarsky/prazsky-most-v-karlovych-varech-na-i-6-ceka-rozsahla-rekonstrukce/">ŘSD, content and stages of the repair</a>, <a href="https://mmkv.cz/cs/aktuality/ode-dneska-bude-dalsi-castecna-uzavirka-na-prutahu-mestem">the city, simultaneous restrictions</a>, <a href="https://www.kr-karlovarsky.cz/krajsky-urad/uredni-deska/opatreni-obecne-povahy-stanoveni-prechodne-upravy-provozu-na-silnici-i/6-v-obci-karlovy-vary-prutah-v-okrese-karlovy-vary-prodlouzeni-terminu-stavby-oprava-zeleznicniho-mostu-nad-silnici-i/6">the region's announcement of 25.11</a>.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="a.-map-of-interests">2a. Map of interests</h3>
+<p>What we decide: which consequences to count. What matters most: relieving one quarter moves part of the costs to another. First ask the city and the northern municipalities about specific streets, land and objects.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Participants</th>
+<th>Keeping the urban I/6</th>
+<th>V2</th>
+<th>V4 and the horizon</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Residents of Bohatice, Rybáře, users of the embankment</td>
+<td>Keep the access, the noise and the road barrier</td>
+<td>The possibility of a two-lane city street with pedestrian and cycle links after opening</td>
+<td>Relief depends on how many drivers stay on the old road and what the city does with the embankment</td>
+</tr>
+<tr class="even">
+<td>Otovice, Dalovice, Sadov, landowners</td>
+<td>No new road strip</td>
+<td>The north has a limited connection with the tunnel</td>
+<td>Better access to some plots, land taking, noise, fragmentation of land, pressure to build in the future</td>
+</tr>
+<tr class="odd">
+<td>ŘSD, the budget and the city</td>
+<td>Upkeep of the road and losses from incidents</td>
+<td>High capital and constant operating costs</td>
+<td>A lower initial construction estimate, but new bridges, land and the I/6 in operation still need upkeep</td>
+</tr>
+</tbody>
+</table>
+<p>The ground is the spatial and transport assessments in <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/Manazerske_shrnuti.pdf">SUDOP, pp. 7–10, 15</a>. A possible gain of owners near the interchanges is a hypothesis. Influence on the choice would be checked by dated proposals, records and changes of the route. There is no such evidence here, so no personal influence is attributed.</p>
+<h3 id="and-5.-causal-links-and-distinguishing-check">3 and 5. Causal links and a distinguishing check</h3>
+<p>What we decide: whether to treat a constant shortage of capacity or vulnerability when lanes are closed. What matters most: both causes may act at once. First compare the same directions and hours in ordinary traffic and under a restriction.</p>
+<ul>
+<li>In a normal hour the flows of the D6, the I/13 and local traffic adjoin one another → a queue is possible on an individual ramp long before the nominal limit of four lanes is reached. This is a hypothesis to be checked by turning flows, travel time, and the length and spread of queues.</li>
+<li>The competing version "nobody": road works, loss of a lane or an accident reduce the actual capacity → a jam and a detour through residential streets. In November specific restrictions were in force at the same time. The check: incident logs, interval data and comparable days after the restrictions are lifted. <a href="https://mmkv.cz/cs/aktuality/ode-dneska-bude-dalsi-castecna-uzavirka-na-prutahu-mestem">The city</a>, <a href="https://kraje.rsd.cz/karlovarsky/prazsky-most-v-karlovych-varech-na-i-6-ceka-rozsahla-rekonstrukce/">ŘSD</a>.</li>
+<li>A new northern road → less travel time for some of the through trips → the urban I/6 is relieved, <strong>provided that</strong> the length of the detour and the conditions on the old road do not bring the flow back into the city. For the D6 through the city the detour is more substantial than for individual links with the I/13. In the 2040 model V4 added 46,103 vehicle-kilometres and saved 79 vehicle-hours across the network relative to the scenario without the project. The authors consider the time difference close to the resolution of the model. The original "2021" modelling relied on calibration to the 2016 count and growth coefficients. The range of 26.5–30.5 thousand vehicles a day between Pražský most and Rybáře belongs to this model. <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/Manazerske_shrnuti.pdf">SUDOP, pp. 8–10, table 4.1</a>.</li>
+<li><strong>A person's action.</strong> When an exit is closed the driver chooses a lane by a sign, by habit or by a navigator. The same unnecessary manoeuvre may result from a queue, a wrong prompt or late reading. Compare deviations from the prescribed route, braking, the time and the availability of the instruction before the point of choice in the first days and after people get used to it. Ask drivers and carriers whether access to the destination has been kept. The direction of a look is not derived from the path.</li>
+</ul>
+<h3 id="options-for-the-decision">6. Options for the decision</h3>
+<p>What we decide: what can be paid for now and what ground a capital project will need. What matters most: to compare with operation and targeted improvements on the same basis of demand and prices. First commission unified scenarios.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Variant</th>
+<th>Price and fork</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Baseline, operation and repair</td>
+<td>Requires spending on bridges, upkeep, response and detours. Applies whatever is chosen later. By itself it keeps the load on the city.</td>
+</tr>
+<tr class="even">
+<td>Small reversible package</td>
+<td>A survey of junctions and detour routes, coordination of repairs with the I/13, access for rescue services, early information, then a targeted correction of the traffic layout. ŘSD and the city determine the cost before introduction. If things get worse on the residential network, the scheme can be withdrawn.</td>
+</tr>
+<tr class="odd">
+<td>V1</td>
+<td>CZK 2.678 billion, 2024 prices without VAT. Substantial construction along the existing axis, with a lowered level and changed interchanges. The breaks and the transit in the city remain. Repairing the bridge does not mean choosing V1.</td>
+</tr>
+<tr class="even">
+<td>V2</td>
+<td>CZK 17.466 billion for construction in the same estimate. Returns the city's access to the river, but the junctions, groundwater and operation are difficult. The negative position on economics makes a new consideration depend on a substantial change of the project and the calculation.</td>
+</tr>
+<tr class="odd">
+<td>V4</td>
+<td>CZK 11.375 billion for construction in the same estimate. A layout of about 10 km from Drahovice across the Ohře to the I/13 at Vysoká, through Otovice and Rolava to the railway and the interchange MÚK Rybáře. Creates an alternative route, moves the impact to the north and requires the eastern junction to be tied in with the D6 approach. For now this is a justification for a study.</td>
+</tr>
+<tr class="even">
+<td>V6</td>
+<td>The large bypass from the former plan, a control planning scenario. Table 6.1 of the study of three options contains no uniform construction estimate for V6.</td>
+</tr>
+</tbody>
+</table>
+<p>The source of the comparable construction estimates and the geometry is <a href="https://extranet.kr-karlovarsky.cz/soubory/upd/US_D6_I_13_D6KV/III_cistopis/Manazerske_shrnuti.pdf">SUDOP, pp. 5–8 and 15, table 6.1</a>. These are capital costs; the full cost of upkeep and land taking in comparable prices should be checked in a new assessment. In the spatial assessment the risk to the healing springs and the consequences of developing land concern both new directions to different degrees.</p>
+<h3 id="and-7a.-fork-and-unknown">7 and 7a. The fork and the unknown</h3>
+<p>A robust decision is to complete the bridge works under way and provide a working detour and reliable response. Irreversible changes to the urban road are acceptable after a check of the junctions and of the normal regime. Reducing the existing lanes in expectation of a future bypass is premature.</p>
+<p>One request to ŘSD and the region: provide a written assignment and the original trip matrix by direction, checked against fresh counts, for a technical and economic comparison of V4 with an improved existing network. Include the state with a lane closed, heavy traffic, the times of buses and emergency services, day and night noise at housing, and the limits on earthworks in water protection zones. Set the same initial demand in the scenarios with the D6 and the I/13 and check deviations from it separately. The investment threshold proposed for this worksheet is a positive net discounted social benefit relative to the improved baseline at the rate set by the investor, robustness to reasonable scenarios of cost and traffic, acceptable impacts and feasible junctions. A monetary estimate does not replace a permit and a check of the water sources. If these conditions are not met, rework the route or keep the baseline package; return to V2 only after the economic grounds have been revised.</p>
+<h3 id="and-8a.-choice-and-powers">8 and 8a. Choice and powers</h3>
+<p>The recommendation is to check V4 in parallel with repairing the urban I/6. Unlike the original record, it does not propose fixing a specific axis of the bypass right now: the divergence between the direction of ŘSD's check and draft 3b has to be resolved first. The region is responsible for the territorial development document. The state, through the Ministry of Transport and ŘSD, assesses and funds the state road project; the authorised body decides on the permit. The city and the neighbouring municipalities take part in planning, are responsible for their streets and see the consequences of detours; residents and carriers bear the delays and the impact. ŘSD may stop the advance of the investment if the assessment is negative, the permitting body may refuse a permit. Residents may submit comments and observations but do not control the builder's budget. <a href="https://www.kr-karlovarsky.cz/aktuality/po-dokonceni-d6-nebude-prutah-karlovych-varu-stacit-kraj-mesto-tlaci-na-stat-neprodlene-resi">The region on powers</a>, <a href="https://www.kr-karlovarsky.cz/temata/rozvoj-regionu-uzemni-planovani/uzemni-planovani">planning status</a>.</p>
+<h3 id="and-10.-execution-and-result-of-the-cycle">9 and 10. Execution and result of the cycle</h3>
+<ol type="1">
+<li>Now ŘSD, the city, the road authority, the police and the dispatchers of buses and emergency services compare the restrictions in force by shift, whether passage is possible and the back-up route. The city brings the changes to drivers before the point of choice and checks the detours in Bohatická and Dalovická. The temporary scheme is agreed before the arrangement in the field is changed.</li>
+<li>After the lanes are restored, compare weekdays with comparable days without repairs. Record 15-minute turning flows, the 95th percentile of travel time, the length of queues, whether they reach the previous junction, bus delays, the growth of passages along residential streets and emergency closures. Repeat before and after the D6 approach opens. A single average daily figure does not show resilience during a closure.</li>
+<li>Working forecast of the pilot: a warning about the detour and an agreed schedule will reduce late lane changes and secondary delays under a comparable closure. Without action jams are expected to repeat during closures; there are no data on how much travel time will fall. If the queue moves to the residential network or emergency access is blocked, the person responsible for the scheme immediately restores a safe arrangement. The proposed first documentary comparison is 31.01.2027; the field effect comes after the first series of comparable observations with the restriction lifted. These are proposed dates, not a commitment of the city.</li>
+<li>In parallel ŘSD checks V4 technically and economically, the region compares the technical axis with the plan in force, draft 3b and the municipalities' plans, and carries out the necessary procedures. Before irreversible costs check the updated model, the operating costs, the land and hydrogeological risks, access to the embankment and the result of the discussion with the municipalities.</li>
+</ol>
+<p><strong>Result of the current cycle.</strong> The subject of further study, the status of the regional draft and two separate works on the urban road have been established from documents. The original guess that work is needed on two horizons has held; immediate reservation of the axis has been replaced by a check of planning compatibility. The results obtained do not include an engineering effect, adoption of the proposed pilot or a permit to build V4. The next cycle begins when the initial measurements or a published decision changing the status of 3b/V4 are received.</p>
+<p><strong>Choice of forms.</strong> The sequence of decisions, the log of grounds, the map of interests, causal links, the profile of options and the cycle with a check were used. A "bow-tie" for a single incident and a reconstruction of the causes of a specific accident do not apply without a specific incident. There are no observations over time for a feedback loop or for attributing lobbying. Unconfirmed TOPSIS weights were not introduced. The additional search stops here at the point where the next choice requires an assignment from the investor, measurements or a new legal act.</p>
+</details></main></html>

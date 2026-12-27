@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use the workbook, please cite this record."
+title: "Nexialism. The Coordinator's Workbook"
+version: "2.6.19"
+date-released: 2026-12-24
+type: dataset
+license: CC-BY-SA-4.0
+doi: 10.5281/zenodo.25640111
+abstract: "English translation of the Russian workbook v2.6.19. The DOI leads to the Russian original."
+authors:
+  - family-names: "Prokopov"
+    given-names: "Oleksandr"
+    orcid: "https://orcid.org/0009-0006-2378-0937"

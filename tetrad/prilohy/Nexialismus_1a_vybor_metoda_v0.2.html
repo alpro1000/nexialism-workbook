@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Choosing a method for the question, and the gates of the assignment · Form 0.2</title>
+<style>
+:root{--bg:#f4f3ec;--paper:#fffcf6;--ink:#1b302e;--green:#18584b;--dim:#415954;--line:#c7d0c3;--soft:#e8efe4;--warm:#79512f;--ring:#1a695a;color:var(--ink);font-family:"Source Sans 3","Segoe UI",system-ui,sans-serif;font-size:16px;line-height:1.55}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg)}
+main{width:min(100% - 2.2rem,56rem);margin:1.8rem auto 3rem}
+header{border-top:5px solid var(--green);padding:1.55rem 0 .75rem}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--dim);font-size:.88rem;font-weight:600;letter-spacing:.02em}
+h1,h2,h3,p{margin:0 0 .7rem}
+h1,h2,h3{line-height:1.16}
+h1{font-family:"PT Serif",Georgia,serif;font-weight:600;letter-spacing:-.03em;font-size:clamp(2.2rem,6vw,3.55rem);margin:.75rem 0}
+h2{font-family:"PT Serif",Georgia,serif;font-size:1.7rem}
+h3{font-size:1.06rem}
+.sub{max-width:67ch;color:var(--dim);font-size:1.05rem}
+section.form,section.result,section.notes{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:clamp(1rem,4vw,1.65rem);margin:.9rem 0}
+section.result{border-left:4px solid var(--green)}
+label,.label{display:block;font-weight:650;margin:.9rem 0 .35rem}
+label:first-child{margin-top:0}
+textarea,select,input{width:100%;font:inherit;border:1px solid #96a59b;border-radius:6px;background:#fffef9;color:var(--ink);padding:.62rem .75rem}
+textarea{display:block;resize:vertical;min-height:3rem}
+textarea::placeholder,input::placeholder{color:#66756f}
+:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+button{font:inherit;font-weight:650;cursor:pointer;background:var(--paper);color:var(--green);border:1px solid #829c8c;border-radius:6px;padding:.55rem .9rem}
+button:hover{background:var(--soft)}
+button.primary{background:var(--green);color:white;border-color:var(--green)}
+button.primary:hover{background:#13483e}
+.actions{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin-top:.95rem}
+details{margin-top:1rem}
+summary{cursor:pointer;color:var(--green);font-weight:650}
+details>div{padding:.25rem 0}
+small,.hint{color:var(--dim);font-size:.91rem}
+.status{margin:.7rem 0 0;color:var(--green);font-weight:600}
+.status:empty{display:none}
+.reason{background:var(--soft);border-radius:6px;padding:.6rem .85rem;margin:.7rem 0 1rem}
+dl{display:grid;grid-template-columns:12rem 1fr;gap:.55rem .95rem;margin:.75rem 0 0}
+dt{font-weight:650}dd{margin:0}
+.choices{display:grid;gap:.55rem;margin:.7rem 0}
+.choices button{text-align:left}
+.tag{color:var(--warm);font-size:.88rem;font-weight:650;margin:0 0 .4rem}
+a{color:var(--green);text-underline-offset:2px}
+.table-scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.94rem}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:.55rem .65rem .55rem 0}
+th{color:var(--green)}
+th:first-child,td:first-child{min-width:9rem}
+.aux{border-bottom:1px solid var(--line);padding:.2rem 0 .85rem}
+.aux p{margin-top:.55rem}
+[hidden]{display:none!important}
+@media(max-width:580px){main{width:calc(100% - 1.35rem);margin-top:.7rem}dl{display:block}dt{margin-top:.65rem}dd{margin-top:.08rem}.meta{font-size:.78rem}.table-scroll{padding-bottom:.3rem}}
+@media print{@page{size:A4;margin:16mm}body,main{background:#fff;color:#182521}main{width:100%;margin:0}.actions,button,.manual-picker,.aux,.hint-ui,#status,.meta .edition{display:none!important}section.form,section.result,section.notes{border:0;border-top:1px solid #839c89;border-radius:0;padding:.7rem 0;margin:.5rem 0}header{padding:.5rem 0}h1{font-size:24pt}h2{font-size:15pt}h3,dt{break-after:avoid}dt,dd{break-inside:avoid}textarea,input{border:0;border-bottom:1px solid #a0aa9f;padding:.15rem 0;resize:none;background:white}.reason{background:#eef2ec}details.optional-draft{display:block}.print-content{white-space:pre-wrap;overflow-wrap:anywhere;padding:.2rem 0;border-bottom:1px solid #b7c4bb}textarea.print-mirror,input.print-mirror{display:none}}
+@media screen{.print-content{display:none}}
+</style>
+<style>
+.nx-gates{margin:1.7rem 0;color:#193736;line-height:1.52;font-family:"Source Sans 3",system-ui,sans-serif}
+.nx-gates h2,.nx-gates h3,.nx-gates h4{line-height:1.22;color:#164942}
+.nx-gates h2{margin:1.2rem 0 .7rem}.nx-gates h3{font-size:1.18rem;margin:0 0 .65rem}.nx-gates h4{margin:0 0 .4rem}
+.nx-gates p,.nx-gates ol{margin:.55rem 0}.nx-steps li{margin:.4rem 0}
+.nx-gates details{margin:.6rem 0}.nx-gates summary{cursor:pointer;font-weight:650;color:#1c5b4e}
+.nx-panel{background:#fbfcf7;border:1px solid #becdc4;border-radius:8px;padding:clamp(.85rem,3vw,1.3rem);margin:.9rem 0}
+.nx-gates label{display:block;font-weight:600;margin:.55rem 0 .2rem}.nx-gates label[hidden],.nx-gates [hidden]{display:none!important}
+.nx-gates input[type=text],.nx-gates select,.nx-gates textarea{box-sizing:border-box;width:100%;max-width:100%;min-width:0;font:inherit;line-height:1.4;color:#193736;background:#fff;border:1px solid #8caaa2;border-radius:4px;padding:.43rem .55rem}.nx-gates textarea{min-height:3em;resize:vertical}.nx-gates input[type=checkbox]{width:1.1rem;height:1.1rem;margin:0 .35rem 0 0;vertical-align:middle}
+.nx-actions{display:flex;flex-wrap:wrap;gap:.4rem .6rem;align-items:center;margin:.65rem 0}
+.nx-gates button,.nx-gates .nx-file{font:inherit;font-weight:600;text-align:left;border:1px solid #72948a;border-radius:5px;padding:.4rem .65rem;background:white;color:#19564d;cursor:pointer}
+.nx-gates .nx-primary{color:white;background:#1a5a4d}.nx-gates button:hover{filter:brightness(.94)}.nx-gates *:focus-visible{outline:3px solid #347a88;outline-offset:2px}
+.nx-card{border-left:3px solid #b3ccc0;padding:.55rem .8rem;margin:.75rem 0;background:white}
+.nx-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.1rem .85rem}.nx-full{grid-column:1/-1}
+.nx-gates .nx-help{font-size:.88em;color:#36544d}.nx-gates .nx-confirm{font-weight:500}.nx-checks{display:flex;flex-wrap:wrap;gap:.4rem .8rem}
+.nx-gates .nx-file input{max-width:14rem;font:inherit;display:block}.nx-gates output{display:block;font-weight:600;white-space:pre-wrap;overflow-wrap:anywhere;margin:.6rem 0;color:#184d48}
+.nx-gates .nx-copy{font:inherit;width:100%;min-height:8rem;white-space:pre-wrap;background:#eff6f2}.nx-gates #ng-message{font-weight:600;color:#20584b}.nx-print{display:none}.nx-manual{overflow-x:auto}
+@media(max-width:640px){.nx-grid{display:block}.nx-panel{padding:.75rem}.nx-card{padding:.6rem}.nx-gates button{max-width:100%}}
+@media print{.nx-gates .nx-editor,.nx-gates .nx-examples,.nx-gates .nx-manual{display:none}.nx-gates .nx-print{display:block;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.nx-gates .nx-print:empty{display:none}.nx-gates{color:black}.nx-gates .nx-steps{break-inside:auto}}
+
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="meta"><span>Nexialism workbook · Item 1a</span><span class="edition">Working form 0.2</span></div>
+<h1>Matching a method to the question</h1>
+<p class="sub">State what you want to establish. The form suggests suitable ways of checking by the features of the question. Write down the final choice and the ground for it in your own words.</p>
+<p class="hint"><a href="#gate-input">First fix the gates of the assignment</a> · <a href="#gate-returns">Enter a performer's answer</a> · <a href="#gate-review">Compare before the report</a></p>
+</header>
+<section class="form" aria-label="Original question">
+<label for="question">Which question has remained open?</label>
+<textarea id="question" rows="2" placeholder="One specific question in your own words"></textarea>
+<label for="decision">Which conclusion or nearest decision depends on the answer?</label>
+<input type="text" id="decision" placeholder="May be left open until clarified">
+<details class="optional-draft"><summary>Write down your first version before any prompt</summary>
+<label for="ownFirst">How would you check this yourself?</label>
+<textarea rows="2" id="ownFirst" aria-describedby="firstHelp"></textarea>
+<p class="hint" id="firstHelp">At the first prompt for this question the form will fix this record.</p>
+</details>
+<div class="actions"><button type="button" class="primary" id="suggest">Match by the question</button></div>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+<details class="manual-picker" id="manual"><summary>Choose by what has to be established</summary>
+<label for="manualRoute">What kind of answer do you need?</label>
+<select id="manualRoute"><option value="">Choose the kind of answer</option><option value="record">Establish what is recorded and how many events there were</option><option value="rule">Establish which requirement or authority applies</option><option value="geometry">Check whether an object could be seen</option><option value="capacity">Check whether there is enough time, energy or capacity</option><option value="behavior">Establish what a person did, checked or perceived</option><option value="flow">Explain how a queue or a delay builds up</option><option value="ecology">Establish which environmental condition affects a plant</option><option value="effect">Find out whether a measure caused the observed change</option><option value="cost">Calculate a cost, a cash flow or a break-even point</option><option value="allocate">Divide a limited resource between actions</option><option value="scenario">Check whether the choice holds under different future conditions</option><option value="bsc">Follow how a strategy is carried out through linked goals</option><option value="portfolio">Choose lines of business to invest in</option><option value="benchmark">Check whether someone else's practice can be transferred</option><option value="open">Another question or your own way of checking</option></select>
+<div class="actions"><button id="apply" type="button">Apply the type chosen</button></div>
+</details>
+</section>
+<section class="result" hidden id="result" aria-labelledby="resultHeading">
+<p class="tag" id="origin"></p><h2 id="resultHeading"></h2>
+<div id="resultBody"></div>
+</section>
+<section class="notes" id="notes" hidden aria-label="Entry in the workbook">
+<h2>Entry in the workbook</h2>
+<label for="method">Which way do you choose, and why?</label><textarea rows="2" id="method"></textarea>
+<label for="evidence">What data are there and what is missing?</label><textarea rows="2" id="evidence"></textarea>
+<label for="test">Which result of an observation, calculation or comparison will change your conclusion? What will you do in each case?</label><textarea rows="2" id="test"></textarea>
+<label for="handoff">When can the question be closed? If another field is needed, what should be passed to it?</label><textarea rows="2" id="handoff" placeholder="The result of the first check, the conditions under which it applies and a question for the next specialist"></textarea>
+<div class="actions"><button type="button" id="to-gates">Pass this question to the gates of the task</button></div>
+<p class="hint">The question, the available data and the chosen way go into the record of the request. The gates link that request to the original condition. When the answer comes, write down its ground, its limits and its effect on the conclusion.</p>
+<p class="hint hint-ui">Download the record for the next cycle. It contains your question, the ground of the match, the prompt and your own conclusion.</p>
+<div class="actions"><button type="button" class="primary" id="save">Download the record .txt</button><button type="button" id="print">Print</button></div>
+</section>
+<section id="task-gates" class="nx-gates" aria-labelledby="gate-title">
+<h2 id="gate-title">Gates of the task and return of the answer</h2>
+<p><strong>A gate is a check question derived from a specific condition of the assignment.</strong> One essential condition may require several questions. Before the analysis write down what will make it possible to answer each of them. The number of questions depends on the assignment. For a simple comparison one line is enough.</p>
+<ol class="nx-steps">
+<li><strong>At the start.</strong> Keep the wording of the assignment and the stage. Write out the conditions in your own words or verbatim with a reference to the clause. Match each condition with a question and a sign of a sufficient answer. Mark separately the coordinator's working assumptions and the conditions of the next stage.</li>
+<li><strong>When an answer comes back.</strong> Give the person or the AI the number of the gate, a precise question, the input data and the evidence expected. The performer returns a conclusion, a ground that can be checked and a limit of applicability. For a calculation attach the inputs, units, assumptions and a reproducible course of the calculation. The coordinator checks whether the object, the conditions and the meaning of the measure match, and writes down what the answer changes in the decision.</li>
+<li><strong>Before the report.</strong> Go back to the original assignment. Trace every essential condition to a conclusion and its ground, and every main conclusion back to a condition or to a clearly marked new finding. Where they do not match, send back a specific question for clarification. An open item may go into an interim report with its consequence and the next step.</li>
+</ol>
+<p>If the task requires a hypothesis to be checked, a well-grounded refutation also closes the question. If it requires checking whether the data are sufficient, a documented gap can be a full answer. When the aim is to establish the fact itself, the same gap leaves the gate open. Keep an unexpected finding together with its ground and state whether it can change the current conclusion. If it changes the statement of the task, add a gate in the next version and explain the reason.</p>
+<details class="nx-examples"><summary>Examples of the reverse check</summary>
+<p><strong>Mladá Boleslav.</strong> In the training example a condition requires finding out whether a second look was observed during a left turn. The answer that came was a study about looking during a right turn. Its method of observation can be used. The gate about the left turn stays open. Even a study of the right manoeuvre does not by itself establish what happened in Čechova Street.</p>
+<p><strong>The ČD channel.</strong> The training assignment asks for the cost of one <em>resolved</em> request. A calculation per <em>started</em> dialogue answers a different question. The coordinator sends back a specific remark about the denominator. After the recalculation they compare the period, the volume of costs and the number of resolved requests.</p>
+</details>
+<div class="nx-editor">
+<div class="nx-panel" id="gate-input">
+<h3>1. From the conditions of the task to check questions</h3>
+<label for="ng-task">Original assignment and the place in the source document</label>
+<textarea id="ng-task" rows="3" placeholder="Paste the conditions. For a rough split put one condition on each line."></textarea>
+<label for="ng-stage">Result of this stage</label><input id="ng-stage" type="text" placeholder="For example, a training comparison of two options. The decision to build is made later.">
+<div class="nx-actions"><button type="button" id="ng-seed">Draft gates from the lines of the task</button><button type="button" id="ng-add">Add a question by hand</button></div>
+<p class="nx-help">Draft questions can be split and made more precise. State what evidence is sufficient in this case. The conditions are fixed before the answers come in.</p>
+<div id="ng-definitions"></div>
+<label for="ng-why" id="ng-why-label" hidden>What has changed in the conditions fixed earlier, and why?</label><input id="ng-why" type="text" hidden>
+<div class="nx-actions"><button type="button" class="nx-primary" id="ng-freeze">Fix the conditions</button><span class="nx-help" id="ng-version"></span></div>
+<details id="ng-history-box" hidden><summary>Earlier wordings and grounds for revision</summary><div id="ng-history"></div></details>
+</div>
+<div class="nx-panel" id="gate-returns">
+<h3>2. The question to the one who does the work, and the answer received</h3>
+<p>The work can be done by the coordinator, a specialist, an AI agent or a calculation program. For a documentary check a record with the exact place is enough. If a measurement is missing and needed, state who can obtain it. Here you can prepare the text for a chat and then enter the answer received. Write down a corrected answer separately and refer to the new record. This keeps it visible why the first answer was returned.</p>
+<div class="nx-actions"><button type="button" id="ng-add-return">Add a request or a result of a method</button></div>
+<div id="ng-returns"></div>
+</div>
+<div class="nx-panel" id="gate-review">
+<h3>3. Reverse check before the report</h3>
+<p>For every mark “Answered” and “Not applicable by condition” name the source in the sheet or the linked answer with its ground. For a partial result, a disagreement or a lack of data, write down which conclusion stays open and what to do next. The person checking may change the mark after looking at the place indicated.</p>
+<div id="ng-reviews"></div>
+<label for="ng-extra">A new finding outside the original gates, if there is one</label><textarea id="ng-extra" rows="2" placeholder="What was found, on what ground and how it affects this stage. A new requirement is recorded as a separate edition."></textarea>
+<label class="nx-confirm"><input id="ng-cover" type="checkbox"> I have compared the original assignment with the list of gates and the main conclusions with their grounds.</label>
+<div class="nx-actions"><button type="button" class="nx-primary" id="ng-final">Compare before the report</button></div>
+<output id="ng-summary" aria-live="polite"></output>
+</div>
+<details id="ng-transfer"><summary>Save the record or move it to another file of the workbook</summary>
+<p>The text file is suitable as an attachment to a report. The JSON file keeps the task, gates, requests, answers, marks and versions of the conditions. It can be opened in the full workbook or in the separate form 1a. The fields of other sections do not go into this file.</p>
+<div class="nx-actions"><button type="button" id="ng-txt">Download the text of the comparison</button><button type="button" id="ng-json">Download the JSON record</button><label class="nx-file">Open a JSON record <input type="file" id="ng-load" accept=".json,application/json"></label></div>
+</details>
+<p id="ng-message" role="status" aria-live="polite"></p>
+</div>
+<details class="nx-manual"><summary>Form for paper or chat</summary>
+<p>Write down the task, the stage and the date. Repeat the row for every essential condition. Underline what the author required and what the coordinator proposed.</p>
+<table><thead><tr><th>Condition and item of the task</th><th>Question and sufficient evidence</th><th>Answer, ground and limit</th><th>Mark, place in the report and action</th></tr></thead><tbody><tr><td>G__ · …</td><td>…</td><td>R__ · …</td><td>…</td></tr></tbody></table>
+<p><strong>Request.</strong> Gate ___ · question ___ · the decision that depends on it ___ · input data ___ · method or specialist ___ · what we will count as an answer ___.</p>
+<p><strong>Return.</strong> Conclusion ___ · where the original evidence is or how to repeat the calculation ___ · conditions and limit ___ · which gates it closes ___ · what changes, what to clarify ___.</p>
+<p><strong>Before the report.</strong> Answered / partly / mismatch / not enough data / not applicable under the stated condition. For an open item state the consequence and the next step. Date a changed condition and keep it next to the earlier one.</p>
+</details>
+<noscript><p>To work by hand open the form above. The buttons for filling in need JavaScript.</p></noscript>
+<div id="ng-print" class="nx-print"></div>
+</section>
+
+<details class="aux"><summary>How to work with the form by hand or in a new field</summary><div>
+<p>Start with an observation, a calculation or a document that could change your conclusion. Describe who can obtain it, what data are needed and under what conditions the result will be valid. If you do not yet know what will help, state one clarifying question. Out of several ways start with an available check whose result can change the conclusion. When the possible answers lead to the same next step, write this down as the ground for stopping. For a task where fields meet, write down which result of the first check becomes the input of the second, with units, time or another necessary qualification.</p>
+<p>If the next conclusion already follows from a reliable record or calculation and a different answer would change nothing, you can end this cycle. When the data are unavailable, leave the question open and state which conclusion depends on them.</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">What has to be established</th><th scope="col">Field or practice</th><th scope="col">First way</th></tr></thead><tbody><tr><td>Establish what is recorded and how many events there were</td><td>Work with sources and accounting data</td><td>Comparison with the primary record and a simple count</td></tr><tr><td>Establish which requirement or authority applies</td><td>Standard and regulations of the field</td><td>Check that the primary document applies</td></tr><tr><td>Check whether an object could be seen</td><td>Geometry, transport engineering</td><td>Check of the line of sight from measured geometry</td></tr><tr><td>Check whether there is enough time, energy or capacity</td><td>Applied physics and engineering calculation</td><td>Balance of the need and the available resource over time</td></tr><tr><td>Establish what a person did, checked or perceived</td><td>Human factors, psychology of behaviour</td><td>Observation of the sequence of actions</td></tr><tr><td>Explain how a queue or a delay builds up</td><td>Flow analysis, operations research</td><td>Balance of arrivals and served requests over equal intervals</td></tr><tr><td>Establish which environmental condition affects a plant</td><td>Plant ecology, plant physiology</td><td>Comparison of plots with different exposure and a check of the competing cause</td></tr><tr><td>Find out whether a measure caused the observed change</td><td>Impact evaluation, statistics</td><td>Comparison with what would be expected without the measure</td></tr><tr><td>Calculate a cost, a cash flow or a break-even point</td><td>Project economics and financial analysis</td><td>Calculation from the original quantities and a sensitivity check</td></tr><tr><td>Divide a limited resource between actions</td><td>Operations research, mathematical optimisation</td><td>Statement of an allocation problem and, with suitable data, linear programming</td></tr><tr><td>Check whether the choice holds under different future conditions</td><td>Scenario analysis</td><td>Comparison of the same alternatives in several consistent scenarios</td></tr><tr><td>Follow how a strategy is carried out through linked goals</td><td>Strategic management</td><td>Balanced scorecard (BSC)</td></tr><tr><td>Choose lines of business to invest in</td><td>Portfolio analysis, strategic management</td><td>GE–McKinsey or BCG matrix on the available data</td></tr><tr><td>Check whether someone else's practice can be transferred</td><td>Comparative analysis, benchmarking</td><td>Comparison of the result and of the conditions in which it was obtained</td></tr></tbody></table></div>
+</div></details>
+<details class="aux"><summary>Three teaching examples</summary><div class="table-scroll">
+<table><thead><tr><th scope="col">Question</th><th scope="col">Suitable check</th><th scope="col">Limit of the conclusion</th></tr></thead>
+<tbody><tr><td>Was the pedestrian visible from the driver's seat before the turn?</td><td>Combine the positions of the participants and the obstacles at one moment, check the line of sight.</td><td>The possibility of seeing still leaves open the question of the glance.</td></tr>
+<tr><td>Did the new ČD channel reduce the share of repeat enquiries?</td><td>Compare the share for comparable groups with and without access to the channel. Compare how complex the enquiries are.</td><td>A comparison of raw numbers mixes a change in volume with a change in share.</td></tr>
+<tr><td>How many enquiries were registered on Monday?</td><td>Define the unit of counting and check the export for the given day.</td><td>If only a count of records is needed, the question is closed here.</td></tr></tbody></table>
+</div></details>
+<noscript><p>Interactive matching needs JavaScript. The section for working by hand and the teaching examples are available above.</p></noscript>
+</main>
+<script id="catalog" type="application/json">[{"key": "record", "need": "Establish what is recorded and how many events there were", "field": "Work with sources and records", "method": "Comparison with the primary record and a simple count", "inputs": "A record of known origin, a counting unit, the limits of place and period.", "first": "Open the primary record. For a count, define what is considered one event and work through one example by hand.", "supports": "The result is a number of recorded events or a confirmation of a record, with its coverage stated.", "check": "Check duplicate records, gaps and the date. If the question was about the number of records, this comparison may be enough.", "next": "To estimate frequency you will need the number of opportunities for the event. To explain a change you will need a comparison.", "rules": [["how many|number of|count|quantity|tally", "request|record|application|trip|case|event|passenger|order|cancel"], ["primary source|primary record|register|what is recorded"]], "sources": []}, {"key": "rule", "need": "Establish which requirement or authority is in force", "field": "Subject standard and regulations", "method": "Check of whether the primary document applies", "inputs": "The exact wording of the question, the place, the date, the type of object or action and the version of the document.", "first": "Find the edition in force on the date you need. Write out the clause, the addressee and the conditions of application.", "supports": "You can establish a written requirement or a formally assigned authority.", "check": "Compare the definitions, exceptions and scope. If the interpretation is disputed, state who is competent to confirm it.", "next": "What is done in practice is checked separately, by observation, a record or a measurement.", "rules": [["in force|appl(y|ies)|provide|requir|oblig|permit|allow", "standard|regulation|norm|edition"], ["who is entitled|whose authority|what authority|which powers"], ["applicable|in force", "standard|regulation|requirement|authority"]], "sources": []}, {"key": "geometry", "need": "Check whether the object could have been visible", "field": "Geometry, transport engineering", "method": "Check of the line of sight from measured geometry", "inputs": "The position of the observer and the object at the same moment, their heights, the location of obstacles, the possible spread of positions.", "first": "Choose a moment of the manoeuvre and reconstruct the line of sight. Mark measured quantities and assumptions separately.", "supports": "The result is the area in which the object could have been visible with the given geometry.", "check": "Vary the disputed positions and dimensions within reasonable limits. Note whether the conclusion about visibility changes.", "next": "If the view is open and the actual look matters for the decision, give a specialist in behaviour the specific moment and the area of possible visibility.", "rules": [["line of sight|sight ?line|field of (view|vision)|block.{0,25}view|obstruct.{0,25}view"], ["visible|visibility|could.{0,18}(see|be seen)|can.{0,12}see ", "pedestrian|driver|from the cab|obstacle|from the seat|crossing"]], "sources": []}, {"key": "capacity", "need": "Check whether there is enough time, energy or power", "field": "Applied physics and engineering calculation", "method": "Balance of demand and available resource over time", "inputs": "The required and the available resource in the same units, the duration, the peak load, the losses and the spread of the inputs.", "first": "Take a simple limiting case. For example, for an electric bus shift compare the energy needed with the energy available over the same time, then check the power limit at the peak moment.", "supports": "The result is the size of the margin and a list of conditions under which the task is physically feasible.", "check": "Compare the units, the limits of what is counted and the result under the worst justified combination of parameters. Note whether the choice depends on unknown losses.", "next": "If the calculation depends on the schedule of use, give the planner the permissible range of load and time. For a disputed physical parameter request a measurement.", "rules": [["enough|sufficient|achiev|feasib|margin|limit|last|manage|fit in", "power|energy|capacity|charge|time (to charge|for a cycle)|kilowatt|battery"]], "sources": []}, {"key": "behavior", "need": "Establish what a person did, checked or perceived", "field": "Human factors, psychology of behaviour", "method": "Observation of a sequence of actions", "inputs": "The episode described and its time, competing explanations, a sign that can actually be observed.", "first": "Lay the episode out in time. For each version write down one expected difference and a way to notice it.", "supports": "Actions open to observation can be reconstructed. For the direction of a look you need a source that records it directly.", "check": "The position of the car and of the head, the path, a person's account and a gaze measurement give different information. Even the direction of a look does not by itself confirm that the object was recognised.", "next": "If there is no direct observation, record the question as open. Check whether the nearest action differs under the competing versions.", "rules": [["where.{0,30}look|direction.{0,12}(look|gaze)|did.{0,18}driver.{0,18}check|does.{0,18}driver.{0,18}check|(was|were|is|are).{0,18}looking|shift.{0,10}(gaze|look)|divid.{0,12}attention"], ["pedestrian|driver|passenger|employee|user|person|people", "(from|by|out of) habit|old habit|former.{0,18}route|skip.{0,18}check|did.{0,18}notice|does.{0,18}notice|(second|repeated).{0,20}(check|look)"]], "sources": []}, {"key": "flow", "need": "Explain a growing queue or a delay", "field": "Flow analysis, operations research", "method": "Balance of arrivals and served requests over equal intervals", "inputs": "The queue at the start, arrivals, completions and departures without service in each interval.", "first": "Choose one boundary of what is counted. Compare the change of the queue with arrivals minus completions and departures.", "supports": "You can show when the queue built up and which part of the balance explains it.", "check": "Compare the length obtained with the one observed at the end of the interval. Check different intervals, including the peak.", "next": "If throughput depends on the actions of people or on equipment, study that very transition in the chain.", "rules": [["queue|backlog|congestion", "accumul|increas|grow|rise|rising|build|decreas|delay|why|speed.*serv|throughput"]], "sources": []}, {"key": "ecology", "need": "Establish which environmental condition affects a plant", "field": "Plant ecology, plant physiology", "method": "Comparison of plots with different exposure and a check of a competing cause", "inputs": "Comparable plants and plots, the history of changes, at least two possible influences and a measurable sign.", "first": "Name the conditions under which the versions give different expectations. For example, when leaves turn yellow, compare light and soil moisture in comparable places.", "supports": "You can determine which version fits the observations better and choose the next measurement.", "check": "Check differences in soil, care and age of the plants. A joint change of two factors leaves their separate contributions open.", "next": "If the versions still coincide in the expected result, a specialist will help to choose a safe observation that tells them apart.", "rules": [["leaf|leaves|foliage|tree|plant|sapling|seedling", "yellow|wilt|wither|shad|salin|moisture|humidity|dry|dying|growth of the plant"]], "sources": []}, {"key": "effect", "need": "Find out whether a measure caused the observed change", "field": "Impact evaluation, statistics", "method": "Comparison with what would be expected without the measure", "inputs": "One measure and one denominator, the date of the intervention, the initial level, an available comparison and other changes in the same period.", "first": "First describe what to compare with. For a pilot of a channel this may be comparable requests without access to it, covered by the same accounting rules.", "supports": "You can estimate the size of the effect under the stated premises. When only a before-and-after series is available, record the observed difference separately.", "check": "Check the initial comparability, the make-up of the participants, outside events and moves between groups. State the possible error of the estimate.", "next": "If differences in the make-up of the groups cannot be taken into account, bring in a specialist in evaluation design or limit the conclusion to the observed change.", "rules": [["lower|reduc|decreas|cut|increas|chang|rais|rarer|less|fewer|grew|rose|fell|drop|effect|help|influenc|affect", "after|pilot|launch|introduc|rollout|roll-out|channel|measure|intervention"], ["thanks to|caused by|did it cause|what is the effect|what effect|causal effect"]], "sources": [["Guide to impact evaluation", "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/190984/Magenta_Book_quality_in_policy_impact_evaluation__QPIE_.pdf"]]}, {"key": "cost", "need": "Calculate a cost, a cash flow or a break-even point", "field": "Project economics and financial analysis", "method": "Calculation from the initial quantities and a sensitivity check", "inputs": "The object of the calculation, the period, volumes, units, costs and a comparable option without the project.", "first": "Start with the one measure that changes the choice. For the cost of a request divide the attributable costs of the period by the number of resolved requests in the same period.", "supports": "The result is a cost, a flow or a threshold under the given premises. If payback matters, count both the costs and the change in income or savings.", "check": "Check the primary figures, the units and the range of the disputed volume. State separately who bears the expense and who saves.", "next": "If the threshold depends on customer behaviour, give the behaviour analyst the exact volume or share at which the decision changes.", "rules": [["unit cost|pay ?back|pay for itself|break-?even|cash.{0,10}flow|financial.{0,10}analysis|cost (of|per) (one|a|each|resolved|request|kilomet)|how much (does|will|would).{0,20}cost|cost.{0,12}per (one|unit)|budget.{0,14}enough|enough.{0,14}budget"]], "sources": []}, {"key": "allocate", "need": "Distribute a limited resource among actions", "field": "Operations research, mathematical optimisation", "method": "Statement of an allocation problem and, with suitable data, linear programming", "inputs": "The controllable quantities, the units of the resource, the constraints, a numerical goal and the feasible decisions.", "first": "Write down the amount of the resource available and its use by option. Check a simple feasible plan. With linear relations and divisible volumes an LP model is suitable.", "supports": "The result is a feasible allocation for the stated goal and the given constraints.", "check": "Compare it with a simple plan. Check the constraints by hand and the sensitivity to disputed input data.", "next": "If the decisions have to be whole numbers or mutually exclusive, check an integer formulation. If the main dispute is about the goal, return it to the person who chooses.", "rules": [["distribut|allocat|assign|schedul|minimi[sz]|optimi[sz]", "hour|crew|team|shift|resource|capacity|limit|constrain|wagon|budget"], ["linear.{0,12}program|integer.{0,12}(problem|model|optim|program)"]], "sources": [["Statement of a linear problem", "https://developers.google.com/optimization/lp"]]}, {"key": "scenario", "need": "Check whether the choice holds under different future conditions", "field": "Scenario analysis", "method": "Comparison of the same alternatives in several coherent scenarios", "inputs": "The alternative actions, the key external uncertainties, the horizon and uniform criteria of the result.", "first": "Describe two plausible combinations of conditions. Assess the same set of decisions in each. Record the assumptions.", "supports": "You will see the measures that keep an acceptable result and the conditions under which the preference changes.", "check": "The scenarios must differ in an essential condition. Check their internal consistency and state an observable signal of the change.", "next": "If one numerical threshold changes the choice, pass it on for a sensitivity calculation and set a date for a new check.", "rules": [["scenario", "differ|compar|several|under other|under another|hold|robust|each|build|develop|future option"], ["under different condition|different future|will.{0,20}(choice|decision|preference).{0,12}hold|robust.{0,15}(decision|option)|will the choice change"], ["under what condition|under which condition", "choice|decision|option|change"]], "sources": [["Check of measures against scenarios", "https://www.gov.uk/government/publications/policy-stress-testing-windtunnelling-template/policy-stress-testing-windtunnelling-template"]]}, {"key": "bsc", "need": "Follow the execution of a strategy through linked goals", "field": "Strategic management", "method": "Balanced scorecard (BSC)", "inputs": "A stated strategy of the organisation, a hypothesis about how the goals are linked, and measures with a period of measurement.", "first": "Write down how changes in learning and internal processes may affect customers and financial results. Choose measures for the essential links.", "supports": "The result is a coherent set of measures for following the execution of the strategy.", "check": "For each measure specify the source, the period and the decision in case of a deviation. A causal link between measures needs a check of its own.", "next": "For a current narrow pilot, one measure from the workbook with an initial level and a date may be enough.", "rules": [["execut|implement|achiev|indicator|measur|track|monitor|control", "strateg"], ["balanced scorecard|\\bbsc\\b"]], "sources": [["Kaplan and Norton on the BSC", "https://doi.org/10.1108/eb054566"]]}, {"key": "portfolio", "need": "Choose lines of business to invest in", "field": "Portfolio analysis, strategic management", "method": "GE–McKinsey or BCG matrix from the available data", "inputs": "Several lines of business and justified market boundaries for each. BCG needs market growth and relative share, GE needs industry attractiveness and competitive strength.", "first": "Specify which lines compete for investment. Choose the matrix whose initial ratings can be justified.", "supports": "The result is a preliminary order of investment priorities in the portfolio.", "check": "Check whether the position of the lines holds under another reasonable market boundary and with disputed ratings of strength or attractiveness.", "next": "To justify an investment in a specific project, also check its costs and expected return if the decision depends on them.", "rules": [["portfolio|lines? of business|business unit|product.{0,8}portfolio", "invest|priorit|distribut|allocat|develop|choos|select|financ"], ["(bcg|boston|ge).{0,8}matrix|matrix.{0,8}(bcg|boston|ge)|mckinsey|relative market share"]], "sources": [["BCG on the product portfolio", "https://web-assets.bcg.com/img-src/BCG_The_Product_Portfolio_tcm9-139921.pdf"], ["GE–McKinsey on the portfolio matrix", "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/enduring-ideas-the-ge-and-mckinsey-nine-box-matrix"]]}, {"key": "benchmark", "need": "Check whether someone else's practice can be transferred", "field": "Comparative analysis, benchmarking", "method": "Comparison of a result and the conditions under which it was obtained", "inputs": "A comparable process, the original practice, the definitions of the result and the essential differences in conditions.", "first": "Choose one reference. Find out how the result is counted there, which process leads to it and what the transfer will need.", "supports": "The result is a hypothesis about whether the practice can be transferred and a list of conditions to compare.", "check": "Make the denominators, the period and the volume of the service match. Name a condition under which the reference result cannot be reached here.", "next": "If a difference in conditions is essential, check the transfer on a small reversible step.", "rules": [["(other|someone else|another).{0,12}practice|benchmark|transfer.{0,18}(experience|practice|solution)|experience.{0,12}(other|another).{0,12}(cit|organi[sz]ation|compan)|how do others do"]], "sources": []}]</script>
+<script>
+"use strict";
+const routes=JSON.parse(document.getElementById("catalog").textContent);
+const byKey=new Map(routes.map(route=>[route.key,route]));
+const element=id=>document.getElementById(id);
+const fields=["method","evidence","test","handoff"];
+const drafts=new Map();
+const firstAttempts=new Map();
+let active=null;
+function normalized(value){return value.toLocaleLowerCase("en").replace(/’/g,"'").replace(/\s+/g," ").trim();}
+function keyFor(question,key){return normalized(question)+"\n"+key;}
+function remember(){
+  if(!active)return;
+  drafts.set(keyFor(active.question,active.key),Object.fromEntries(fields.map(id=>[id,element(id).value])));
+}
+function status(message){element("status").textContent=message;}
+function clearResult(){
+  remember();active=null;element("result").hidden=true;element("notes").hidden=true;
+  element("resultBody").replaceChildren();status("");
+}
+function node(tag,txt,cls){
+  const item=document.createElement(tag);
+  if(txt!==undefined)item.textContent=txt;
+  if(cls)item.className=cls;
+  return item;
+}
+function readQuestion(){
+  const question=element("question").value.trim();
+  if(!question){clearResult();status("First write down the question you want to check.");element("question").focus();}
+  return question;
+}
+function markFirst(question){
+  const key=normalized(question);
+  if(!firstAttempts.has(key))firstAttempts.set(key,element("ownFirst").value.trim());
+  element("ownFirst").value=firstAttempts.get(key);
+  element("ownFirst").readOnly=true;
+  element("firstHelp").textContent="The first version was fixed when the hint was given. Write your later choice below.";
+}
+function matches(question){
+  const value=normalized(question);
+  const candidates=[];
+  for(const route of routes){
+    const evidence=[];
+    for(const group of route.rules){
+      const pieces=group.map(pattern=>value.match(new RegExp(pattern,"iu")));
+      if(pieces.every(Boolean))evidence.push(...pieces.map(match=>match[0]));
+    }
+    if(evidence.length)candidates.push({key:route.key,evidence:[...new Set(evidence)]});
+  }
+  return candidates;
+}
+const definitionRows=[
+ ["Field or specialist","field"],["What data are needed","inputs"],["First step","first"],
+ ["What can be established","supports"],["Quality check","check"],["When to change the method","next"]
+];
+function showChoice(key,reason){
+  const question=readQuestion();if(!question)return;
+  remember();
+  const route=byKey.get(key);
+  active={question,key,reason};
+  element("result").hidden=false;element("notes").hidden=false;element("origin").textContent=route?"Way of checking":"The choice is still open";
+  element("resultHeading").textContent=route?route.method:"Clarify the question or state your own method";
+  const body=element("resultBody");body.replaceChildren(node("p",reason,"reason"));
+  if(route){
+    const dl=node("dl");
+    for(const [label,field] of definitionRows)dl.append(node("dt",label),node("dd",route[field]));
+    body.append(dl);
+    if(route.sources.length){
+      const more=node("details");more.append(node("summary","Source of the method"));const list=node("ul");
+      for(const [name,url] of route.sources){
+        const a=node("a",name);a.href=url;a.target="_blank";a.rel="noopener noreferrer";
+        const li=node("li");li.append(a);list.append(li);
+      }
+      more.append(list);body.append(more);
+    }
+  }else{
+    body.append(node("p","Which observable trace, document or calculation would tell two possible answers apart? Who can obtain it, and under what conditions? If this is not clear yet, write down one clarifying question or choose a suitable kind of answer by hand."));
+  }
+  const prior=drafts.get(keyFor(question,key));
+  for(const id of fields)element(id).value=prior?.[id]??"";
+  status(route?"A way of checking is suggested. Compare it with your question.":"The question may be kept open or clarified.");
+}
+function showCandidates(candidates){
+  remember();active=null;element("notes").hidden=true;element("result").hidden=false;element("origin").textContent="Several possible checks";
+  element("resultHeading").textContent="What needs to be found out first?";
+  const body=element("resultBody");body.replaceChildren(node("p","The question shows signs of several tasks. Choose one. The others can be the next step if the conclusion depends on them."));
+  const options=node("div",undefined,"choices");
+  for(const item of candidates){
+    const route=byKey.get(item.key);
+    const button=node("button",route.need+" — "+route.field);button.type="button";button.dataset.option=item.key;
+    button.addEventListener("click",()=>showChoice(item.key,"You chose the check you need from several matches. Expected answer: "+route.need.toLocaleLowerCase("en")+"."));
+    options.append(button);
+  }
+  const skip=node("button","State your own method or leave it open");skip.type="button";
+  skip.addEventListener("click",()=>showChoice("open","You decided to clarify the question or to use another method."));
+  options.append(skip);body.append(options);status("Choose the first check. The order of the list does not set a priority.");
+}
+function suggest(){
+  const question=readQuestion();if(!question)return;
+  markFirst(question);
+  const candidates=matches(question);
+  if(candidates.length===0){
+    showChoice("open","The limited reference list did not recognise this combination of signs. You can choose the kind of answer by hand or propose your own method.");return;
+  }
+  if(candidates.length>1){showCandidates(candidates);return;}
+  const route=byKey.get(candidates[0].key);
+  showChoice(route.key,"The words of the question point to the task “"+route.need.toLocaleLowerCase("en")+"”. This is a preliminary hint based on the wording.");
+}
+element("question").addEventListener("input",()=>{
+  clearResult();element("manualRoute").value="";
+  const own=element("ownFirst");
+  const key=normalized(element("question").value);
+  if(firstAttempts.has(key)){markFirst(element("question").value);}
+  else{
+    if(own.readOnly)own.value="";
+    own.readOnly=false;
+    element("firstHelp").textContent="When a hint is first given for this question, the form will fix this record.";
+  }
+});
+element("suggest").addEventListener("click",suggest);
+element("apply").addEventListener("click",()=>{
+  if(!readQuestion())return;
+  const key=element("manualRoute").value;
+  if(!key){status("Choose the kind of answer in the list.");element("manualRoute").focus();return;}
+  markFirst(element("question").value.trim());
+  showChoice(key,key==="open"?"Your own method or an open question was chosen by hand.":"The kind of answer was chosen by hand: "+byKey.get(key).need.toLocaleLowerCase("en")+".");
+});
+function report(){
+  if(!active)return "";
+  const route=byKey.get(active.key);
+  const lines=["Nexialism workbook · Item 1a · Working form 0.2","", "Question",active.question,
+    "Conclusion or decision",element("decision").value.trim()||"Not specified yet",
+    "First version before the hint",firstAttempts.get(normalized(active.question))||"Not recorded","",
+    "Ground for the selection",active.reason,"Hint from the reference list",route?.method??"The choice is open"];
+  if(route){for(const [label,field] of definitionRows)lines.push(label,route[field]);}
+  lines.push("","Coordinator's record");
+  for(const id of fields){
+    const label=document.querySelector('label[for="'+id+'"]').textContent;
+    lines.push(label,element(id).value.trim()||"Open");
+  }
+  return lines.join("\n")+"\n";
+}
+element("to-gates").addEventListener("click",()=>{
+  if(!active)return;
+  const route=byKey.get(active.key);
+  document.dispatchEvent(new CustomEvent("nexialismus-question",{detail:{
+    question:active.question, decision:element("decision").value, field:route?.field||"",
+    method:element("method").value.trim()||route?.method||"",evidence:element("evidence").value,test:element("test").value
+  }}));
+});
+element("save").addEventListener("click",()=>{
+  const value=report();if(!value)return;
+  const link=document.createElement("a");const url=URL.createObjectURL(new Blob(["\uFEFF",value],{type:"text/plain;charset=utf-8"}));
+  link.href=url;link.download="Nexialismus_1a_zapis.txt";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),4000);
+});
+element("print").addEventListener("click",()=>window.print());
+window.addEventListener("beforeprint",()=>{
+  document.querySelectorAll(".print-content").forEach(item=>item.remove());
+  for(const item of document.querySelectorAll("textarea:not(.nx-gates *),input[type=text]:not(.nx-gates *)")){
+    item.classList.add("print-mirror");const print=node("div",item.value.trim()||"________________", "print-content");item.after(print);
+  }
+  const first=element("ownFirst").closest("details");first.dataset.wasOpen=String(first.open);if(element("ownFirst").value.trim())first.open=true;
+});
+window.addEventListener("afterprint",()=>{
+  document.querySelectorAll(".print-content").forEach(item=>item.remove());
+  document.querySelectorAll(".print-mirror").forEach(item=>item.classList.remove("print-mirror"));
+  const first=element("ownFirst").closest("details");if(first.dataset.wasOpen!==undefined)first.open=first.dataset.wasOpen==="true";
+  delete first.dataset.wasOpen;
+});
+</script>
+<script>
+(() => {
+  "use strict";
+  const root = document.getElementById("task-gates");
+  if (!root) return;
+  const ui = id => document.getElementById(id);
+  const groups = {current:"Condition of the assignment for this stage", extra:"Coordinator's working clarification", later:"Next stage"};
+  const verdicts = {open:"Not checked yet", yes:"Answered", partial:"Partly", fail:"Mismatch", missing:"Not enough data", na:"Not applicable by the condition"};
+  const makeState = () => ({schema:"nexialismus.gates.1",task:"",stage:"",extra:"",covered:false,gates:[],returns:[],versions:[],nextGate:1,nextReturn:1});
+  let state = makeState();
+  let reviewed = false;
+
+  function el(tag, text, className) {
+    const n = document.createElement(tag);
+    if (text !== undefined) n.textContent = text;
+    if (className) n.className = className;
+    return n;
+  }
+  function value(s) { return String(s ?? "").trim(); }
+  function msg(s) { ui("ng-message").textContent = s; }
+  function invalidate() {
+    if (reviewed) ui("ng-summary").textContent = "The record has changed. Repeat the comparison before the report.";
+    reviewed = false;
+    state.covered = false;
+    ui("ng-cover").checked = false;
+  }
+  function gateShape(g) {
+    return {id:g.id,clause:value(g.clause),question:value(g.question),criterion:value(g.criterion),group:g.group};
+  }
+  function snapshot() { return {task:value(state.task),stage:value(state.stage),gates:state.gates.map(gateShape)}; }
+  function same(a,b) { return JSON.stringify(a) === JSON.stringify(b); }
+  function baseline() { return state.versions.at(-1); }
+  function changedBaseline() { return !baseline() || !same(snapshot(),baseline().spec); }
+  function addGate(clause = "", question = "") {
+    const g = {id:"G"+state.nextGate++,clause,question,criterion:"",group:"current",verdict:"open",proof:"",use:""};
+    state.gates.push(g);
+    return g;
+  }
+  function addReturn() {
+    const a = {id:"R"+state.nextReturn++,targets:state.gates.length === 1 ? [state.gates[0].id] : [],
+      who:"",ask:"",inputs:"",finding:"",basis:"",limit:""};
+    state.returns.push(a);
+    return a;
+  }
+  function button(label, handler, id) {
+    const n = el("button",label); n.type = "button"; if (id) n.id = id;
+    n.addEventListener("click",handler); return n;
+  }
+  function field(grid, item, key, label, opts = {}) {
+    const holder = el("div",undefined,opts.wide ? "nx-full" : undefined);
+    const id = "ng-"+item.id+"-"+key;
+    const title = el("label",label); title.htmlFor = id;
+    let input;
+    if (opts.options) {
+      input = el("select");
+      for (const [v,description] of Object.entries(opts.options)) {
+        const o = el("option",description); o.value = v; input.append(o);
+      }
+    } else {
+      input = el(opts.short ? "input" : "textarea");
+      if (opts.short) input.type = "text"; else input.rows = 2;
+      if (opts.placeholder) input.placeholder = opts.placeholder;
+    }
+    input.id=id; input.value=item[key];
+    input.addEventListener(opts.options ? "change" : "input",() => {
+      if (item[key]===input.value) return;
+      item[key]=input.value; invalidate();
+      if (opts.editsReturn) markReturnChanged(item);
+      if (opts.spec) versionLine();
+    });
+    holder.append(title,input); grid.append(holder); return input;
+  }
+  function markReturnChanged(a, affected = a.targets) {
+    for (const g of state.gates) {
+      if (g.verdict!=="open" && affected.includes(g.id) && cited(g.proof).includes(a.id)) {
+        g.verdict="open";
+        const control=ui("ng-"+g.id+"-verdict"); if(control)control.value="open";
+        msg(g.id+" returned for checking after a change in answer "+a.id+".");
+      }
+    }
+  }
+  function card(parent,title,id) {
+    const section=el("div",undefined,"nx-card"); section.id=id;
+    section.append(el("h4",title));
+    const grid=el("div",undefined,"nx-grid"); section.append(grid); parent.append(section);
+    return {section,grid};
+  }
+  function renderGates() {
+    const area=ui("ng-definitions"); area.replaceChildren();
+    for (const g of state.gates) {
+      const {section,grid}=card(area,g.id+" · Condition","ng-def-"+g.id);
+      field(grid,g,"clause","A phrase or the exact clause of the assignment",{wide:true,spec:true});
+      field(grid,g,"question","Which question should the result answer?",{spec:true});
+      field(grid,g,"criterion","What will be sufficient evidence?",{spec:true});
+      field(grid,g,"group","Status of the condition",{options:groups,spec:true});
+      const saved=state.versions.some(v=>v.spec.gates.some(old=>old.id===g.id));
+      const used=state.returns.some(a=>a.targets.includes(g.id));
+      if(!saved && !used) section.append(button("Remove draft line "+g.id,()=>{
+        state.gates=state.gates.filter(item=>item.id!==g.id);
+        invalidate();renderAll();
+      }));
+    }
+  }
+  function renderReviews() {
+    const area=ui("ng-reviews");area.replaceChildren();
+    for (const g of state.gates) {
+      const {grid}=card(area,g.id+" · "+(value(g.question)||"The question is being clarified"),"ng-review-"+g.id);
+      field(grid,g,"verdict","Coordinator's assessment",{options:verdicts});
+      field(grid,g,"proof","Number of the answer or the exact place of the evidence",{short:true,placeholder:"R1, R2 or a source, page, line of the calculation"});
+      field(grid,g,"use","Where is the conclusion in the report, what does it change, or to whom should the question be returned?",{wide:true});
+    }
+  }
+  function requestText(a) {
+    const linked=state.gates.filter(g=>a.targets.includes(g.id));
+    const lines=[changedBaseline()?"Draft request · the conditions are not fixed yet":"Request under edition of the conditions "+state.versions.length,
+      a.id+" · "+(value(a.who)||"A performer is being sought"),"Stage and decision: "+(value(state.stage)||"clarify")];
+    for (const g of linked) lines.push("",g.id+" · "+groups[g.group],"Condition: "+g.clause,"Question: "+g.question,"Sufficient evidence: "+(value(g.criterion)||"clarify"));
+    if(value(a.ask))lines.push("Clarification: "+value(a.ask));
+    if(value(a.inputs))lines.push("Available inputs and method: "+value(a.inputs));
+    lines.push("","Return a conclusion with the number of the gate, the exact place in the primary source or a reproducible calculation, the conditions and the limit of applicability. Note which part of the question stays open. You may ask for the task to be clarified.");
+    return lines.join("\n");
+  }
+  function renderReturns() {
+    const area=ui("ng-returns");area.replaceChildren();
+    for(const a of state.returns) {
+      const {section,grid}=card(area,a.id+" · Request and answer","ng-return-"+a.id);
+      const box=el("div",undefined,"nx-full");box.append(el("span","Which gates does the answer concern?"));
+      const checkboxes=el("div",undefined,"nx-checks");
+      if(!state.gates.length)checkboxes.append(el("small","Add a condition of the assignment in section 1."));
+      for(const g of state.gates) {
+        const lab=el("label");const tick=el("input");tick.type="checkbox";tick.checked=a.targets.includes(g.id);
+        tick.setAttribute("aria-label",a.id+" concerns "+g.id);
+        tick.addEventListener("change",()=>{
+          const before=[...a.targets];
+          a.targets=tick.checked?[...a.targets,g.id]:a.targets.filter(id=>id!==g.id);
+          invalidate();markReturnChanged(a,[...new Set([...before,...a.targets])]);
+        });
+        lab.append(tick,document.createTextNode(g.id));checkboxes.append(lab);
+      }
+      box.append(checkboxes);grid.append(box);
+      field(grid,a,"who","Who answers, and by what method?",{short:true,wide:true,editsReturn:true,placeholder:"A specialist, an AI, your own observation or a method of calculation"});
+      field(grid,a,"ask","A specific question to the performer, if clarification is needed",{editsReturn:true});
+      field(grid,a,"inputs","What data, conditions and method are available?",{editsReturn:true});
+      const delivery=el("div",undefined,"nx-full");const out=el("textarea");out.className="nx-copy";out.readOnly=true;out.hidden=true;
+      out.setAttribute("aria-label","Text of request "+a.id);
+      const mk=button("Prepare the text of request "+a.id,()=>{
+        if(!a.targets.length){msg("First link request "+a.id+" with at least one gate.");return;}
+        out.hidden=false;out.value=requestText(a);out.focus();out.select();
+        msg("The text "+a.id+" is selected for copying. After you receive the answer, fill in the three fields below.");
+      });
+      delivery.append(mk,out);grid.append(delivery);
+      field(grid,a,"finding","What conclusion did the performer return?",{wide:true,editsReturn:true});
+      field(grid,a,"basis","Where is the evidence, or how can the calculation be repeated?",{editsReturn:true,placeholder:"Document and place, observation and date, or inputs, units and the computation"});
+      field(grid,a,"limit","Under what conditions does the conclusion apply, and what has stayed open?",{editsReturn:true});
+      section.append(el("p","Enter the decision on which gates this answer closes once, in section 3.","nx-help"));
+    }
+  }
+  function versionLine() {
+    const count=state.versions.length;
+    ui("ng-version").textContent=count ? "Edition "+count+(changedBaseline()?" · the conditions have changed":" · the conditions are fixed") : "The original conditions are not fixed yet";
+    ui("ng-why").hidden=!count;ui("ng-why-label").hidden=!count;
+  }
+  function renderHistory() {
+    const box=ui("ng-history");box.replaceChildren();
+    ui("ng-history-box").hidden=!state.versions.length;
+    state.versions.forEach((v,i)=>{
+      const det=el("details");det.append(el("summary","Edition "+(i+1)+" · "+v.date+" · "+v.why));
+      const block=el("div");block.style.whiteSpace="pre-wrap";
+      const lines=["Original assignment: "+v.spec.task,"Stage: "+v.spec.stage];
+      for(const g of v.spec.gates)lines.push(g.id+" ["+groups[g.group]+"] · "+g.clause+"\nQuestion: "+g.question+"\nSufficient: "+g.criterion);
+      if(v.prior.length)lines.push("Assessments just before the edition was fixed:",...v.prior.map(g=>g.id+" · "+verdicts[g.verdict]+" · "+g.proof+" · "+g.use));
+      block.textContent=lines.join("\n\n");det.append(block);box.append(det);
+    });
+  }
+  function renderAll() {
+    ui("ng-task").value=state.task;ui("ng-stage").value=state.stage;ui("ng-extra").value=state.extra;
+    ui("ng-cover").checked=state.covered;
+    renderGates();renderReviews();renderReturns();renderHistory();versionLine();
+  }
+  function questionFromLine(line) {
+    const text=line.replace(/^\s*(?:[-*•]+\s*|\d+[.)]\s*)/u,"").trim();
+    if(text.endsWith("?")) return text;
+    const fragment=text.replace(/[.;:]+$/u,"");
+    return "Which verifiable result answers the condition “"+fragment+"»?";
+  }
+  function freeze() {
+    if(!value(state.task)||!value(state.stage)||!state.gates.length) {
+      msg("State the assignment, the result of this stage and at least one gate.");return;
+    }
+    const incomplete=state.gates.filter(g=>!value(g.clause)||!value(g.question)||!value(g.criterion));
+    if(incomplete.length) {msg("Complete the condition, the question and the criterion for "+incomplete.map(g=>g.id).join(", ")+".");return;}
+    const old=baseline(), spec=snapshot();
+    if(old && same(old.spec,spec)){msg("These conditions are already fixed.");renderReviews();return;}
+    let why=value(ui("ng-why").value);
+    if(old && !why){msg("State the ground for the revision. The earlier wording will be kept in the log.");ui("ng-why").focus();return;}
+    if(!old)why=state.returns.some(a=>value(a.finding)||value(a.basis))?"Primary record after some of the information was entered":"Original record";
+    const prior=state.gates.filter(g=>g.verdict!=="open" || value(g.proof) || value(g.use)).map(g=>({id:g.id,verdict:g.verdict,proof:g.proof,use:g.use}));
+    const globalChanged=old && (spec.task!==old.spec.task||spec.stage!==old.spec.stage);
+    const reopened=[];
+    for(const g of state.gates) {
+      const before=old?.spec.gates.find(entry=>entry.id===g.id);
+      if((!old || globalChanged || !same(gateShape(g),before)) && g.verdict!=="open"){g.verdict="open";reopened.push(g.id);}
+    }
+    state.versions.push({date:new Date().toISOString(),why,spec,prior});
+    invalidate();ui("ng-why").value="";renderAll();
+    msg("Fixed edition "+state.versions.length+"."+(reopened.length?" Assess again "+reopened.join(", ")+".":""));
+  }
+  function cited(text) {
+    const ids=[];const re=/(?:^|[^\p{L}\p{N}])R(\d+)(?=$|[^\p{L}\p{N}])/giu;
+    for(const match of text.matchAll(re))ids.push("R"+match[1]);
+    return [...new Set(ids)];
+  }
+  function evaluate() {
+    const issues=[],extras=[];
+    if(!state.versions.length)issues.push("Fix the original questions and the signs of a sufficient answer.");
+    else if(changedBaseline())issues.push("The conditions have changed. Record the ground for the revision and fix a new edition.");
+    if(!state.covered)issues.push("Compare the coverage of the assignment and of the main conclusions before the report.");
+    const mandatory=state.gates.filter(g=>g.group==="current");
+    if(!mandatory.length)issues.push("Clarify what result is required from this stage.");
+    for(const g of state.gates) {
+      const todo=[];
+      if(!["yes","na"].includes(g.verdict))todo.push(verdicts[g.verdict]);
+      if(["yes","na"].includes(g.verdict) && !value(g.proof))todo.push("state the ground");
+      for(const id of cited(g.proof)) {
+        const a=state.returns.find(row=>row.id===id);
+        if(!a||!a.targets.includes(g.id)){todo.push(id+" is not linked to this gate");continue;}
+        if(!value(a.who)||!value(a.finding)||!value(a.basis)||!value(a.limit))todo.push(id+" · needs a performer or method, a conclusion, a ground and a limit of applicability");
+      }
+      if(!value(g.use))todo.push(g.verdict==="na"?"explain the condition under which it does not apply":"state the place of the conclusion, the consequence or the next step");
+      if(todo.length)(g.group==="current"?issues:extras).push(g.id+" · "+todo.join(", ")+(value(g.use)?" — "+value(g.use):""));
+    }
+    return {issues,extras};
+  }
+  function summary() {
+    const {issues,extras}=evaluate();
+    const lines=[issues.length?"Some conditions of this stage are open. An interim report stating the limitations is possible.":"By the coordinator's marks all the conditions of this stage are closed."];
+    if(issues.length)lines.push(...issues.map(x=>"• "+x));
+    if(extras.length)lines.push("Working clarifications and the next stage:",...extras.map(x=>"• "+x));
+    return lines.join("\n");
+  }
+  function reportText() {
+    const lines=["Nexialism workbook · Gates of the assignment and return of the answer","Assignment: "+state.task,"Stage: "+state.stage,
+      "Edition of the conditions: "+(state.versions.length||"not fixed"),"", "Result of the comparison",summary(),""];
+    for(const g of state.gates)lines.push(g.id+" · "+groups[g.group],"Condition: "+g.clause,"Question: "+g.question,"Sufficient: "+g.criterion,
+      "Assessment: "+verdicts[g.verdict],"Ground or number of the answer: "+g.proof,"Effect, place in the report or next step: "+g.use,"");
+    for(const a of state.returns)lines.push(a.id+" → "+(a.targets.join(", ")||"no gates stated yet"),"Performer and method: "+a.who,
+      "Clarification of the question: "+a.ask,"Available data: "+a.inputs,"Conclusion: "+a.finding,"Source or course of the calculation: "+a.basis,"Conditions and limit: "+a.limit,"");
+    if(value(state.extra))lines.push("New finding: "+state.extra);
+    if(state.versions.length)lines.push("Log of editions:",...state.versions.map((v,i)=>(i+1)+". "+v.date+" · "+v.why));
+    return lines.join("\n");
+  }
+  function download(name,content,type) {
+    const url=URL.createObjectURL(new Blob([content],{type}));
+    const link=el("a");link.href=url;link.download=name;document.body.append(link);link.click();link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),2000);
+  }
+  function restored(data) {
+    const bad=()=>{throw new Error("The format of the record or the links between the lines were not recognised.");};
+    const object=x=>x && typeof x==="object" && !Array.isArray(x);
+    const strings=(x,keys)=>object(x)&&keys.every(k=>typeof x[k]==="string");
+    const gateId=x=>typeof x==="string" && /^G[1-9]\d{0,8}$/u.test(x);
+    const returnId=x=>typeof x==="string" && /^R[1-9]\d{0,8}$/u.test(x);
+    const validSpecGate=g=>strings(g,["id","clause","question","criterion","group"])&&gateId(g.id)&&Object.hasOwn(groups,g.group);
+    const validReview=g=>strings(g,["id","verdict","proof","use"])&&gateId(g.id)&&Object.hasOwn(verdicts,g.verdict);
+    const unique=arr=>new Set(arr.map(row=>row.id)).size===arr.length;
+    if(!strings(data,["schema","task","stage","extra"]) || data.schema!==makeState().schema
+        || typeof data.covered!=="boolean" || !Array.isArray(data.gates) || !Array.isArray(data.returns) || !Array.isArray(data.versions))bad();
+    if(!data.gates.every(g=>validSpecGate(g)&&validReview(g)) || !unique(data.gates) || !unique(data.returns))bad();
+    const ids=new Set(data.gates.map(g=>g.id));
+    if(!data.returns.every(a=>strings(a,["id","who","ask","inputs","finding","basis","limit"]) && returnId(a.id)
+      && Array.isArray(a.targets) && a.targets.every(id=>ids.has(id))))bad();
+    for(const v of data.versions) {
+      if(!strings(v,["date","why"]) || !strings(v.spec,["task","stage"]) || !Array.isArray(v.spec.gates) ||
+        !v.spec.gates.every(validSpecGate)||!unique(v.spec.gates)||!Array.isArray(v.prior)||!v.prior.every(validReview))bad();
+    }
+    for(const [key,rows] of [["nextGate",data.gates],["nextReturn",data.returns]]) {
+      const highest=rows.reduce((n,r)=>Math.max(n,Number(r.id.slice(1))),0);
+      if(!Number.isSafeInteger(data[key])||data[key]<=highest)bad();
+    }
+    return data;
+  }
+  for(const [id,key] of [["ng-task","task"],["ng-stage","stage"],["ng-extra","extra"]]) {
+    ui(id).addEventListener("input",()=>{state[key]=ui(id).value;invalidate();if(key!=="extra")versionLine();});
+  }
+  ui("ng-cover").addEventListener("change",()=>{
+    state.covered=ui("ng-cover").checked;
+    if(reviewed)ui("ng-summary").textContent="The coverage mark has changed. Repeat the comparison.";
+    reviewed=false;
+  });
+  ui("ng-seed").addEventListener("click",()=>{
+    const lines=state.task.split(/\r?\n/u).map(value).filter(Boolean);
+    if(!lines.length){msg("First write down the conditions of the assignment.");ui("ng-task").focus();return;}
+    let added=0;
+    for(const line of lines) {
+      if(state.gates.some(g=>g.clause===line))continue;
+      addGate(line,questionFromLine(line));added++;
+    }
+    if(added)invalidate();
+    renderAll();msg(added?"Draft lines added: "+added+". Remove headings, split compound conditions and state sufficient evidence.":"These lines are already in the list.");
+  });
+  ui("ng-add").addEventListener("click",()=>{
+    const g=addGate();invalidate();renderAll();ui("ng-"+g.id+"-clause").focus();
+  });
+  ui("ng-freeze").addEventListener("click",freeze);
+  ui("ng-add-return").addEventListener("click",()=>{
+    const a=addReturn();invalidate();renderAll();ui("ng-"+a.id+"-who").focus();
+  });
+  ui("ng-final").addEventListener("click",()=>{
+    ui("ng-summary").textContent=summary();reviewed=true;
+    msg("The comparison is assembled from the coordinator's assessments. The meaning of the sources and the correctness of the calculations are checked at the places indicated.");
+  });
+  ui("ng-json").addEventListener("click",()=>download("Nexialismus_vorota.json",JSON.stringify(state,null,2),"application/json;charset=utf-8"));
+  ui("ng-txt").addEventListener("click",()=>download("Nexialismus_sverka.txt","\uFEFF"+reportText(),"text/plain;charset=utf-8"));
+  ui("ng-load").addEventListener("change",async event=>{
+    const input=event.currentTarget;const file=input.files[0];if(!file)return;
+    try{
+      const incoming=restored(JSON.parse(await file.text()));
+      if((state.gates.length||state.returns.length||value(state.task)||value(state.stage)||value(state.extra)) &&
+        !window.confirm("Replace the current records of the gates section with data from the chosen file?"))return;
+      state=incoming;reviewed=false;ui("ng-summary").textContent="";ui("ng-why").value="";renderAll();
+      msg("The record is open. Repeat the comparison before handing over.");
+    }catch(e){msg("The record was not loaded. "+e.message);}
+    finally{input.value="";}
+  });
+  // The companion form can hand over a question without assigning an unverified answer.
+  document.addEventListener("nexialismus-question",event=>{
+    const info=event.detail || {};
+    if(!value(info.question))return;
+    const a=addReturn();
+    a.ask=value(info.question)+(value(info.decision)?"\nDecision that depends on the answer: "+value(info.decision):"");
+    a.who=value(info.field);
+    a.inputs=[value(info.method),value(info.evidence),value(info.test)].filter(Boolean).join("\n");
+    invalidate();renderAll();ui("ng-"+a.id+"-who").focus();
+    msg("The question from item 1a was entered as "+a.id+". Link it with suitable gates and state who will carry out the check.");
+  });
+  window.addEventListener("beforeprint",()=>{
+    ui("ng-print").textContent=(state.gates.length||state.returns.length||value(state.task))?reportText():["Assignment and stage ______________________________________","G__   Condition of the assignment and place _______________","Check question ____________________________________________","What evidence is sufficient? ______________________________","R__   Performer and question ______________________________","Conclusion, source or calculation _________________________","Limit of applicability ____________________________________","Assessment of the gate, place of the conclusion, next step _"].join("\n\n");
+  });
+  renderAll();
+})();
+
+</script>
+</body></html>

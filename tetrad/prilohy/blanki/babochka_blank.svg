@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="950" viewBox="0 0 1600 950" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1600" height="950" fill="#fff"/>
+<text x="20" y="30" font-size="16" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">Bow-tie: form (candidate, not tested)</text>
+<text x="20" y="56" font-size="12" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">We decide: ______________________________</text>
+<text x="20" y="74" font-size="12" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">Main thing: _____________________________</text>
+<text x="20" y="92" font-size="12" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">Do first: ______________________________</text>
+<text x="20" y="135" font-size="12" font-weight="bold" text-anchor="start" fill="#444" font-style="normal">CAUSES</text>
+<text x="300" y="125" font-size="12" font-weight="bold" text-anchor="start" fill="#444" font-style="normal">BARRIERS BEFORE THE EVENT</text>
+<text x="935" y="125" font-size="12" font-weight="bold" text-anchor="start" fill="#444" font-style="normal">BARRIERS AFTER THE EVENT</text>
+<text x="1330" y="135" font-size="12" font-weight="bold" text-anchor="start" fill="#444" font-style="normal">CONSEQUENCES</text>
+<line x1="270" y1="205.0" x2="690" y2="205.0" stroke="#222" stroke-width="1.6" stroke-dasharray="8,5"/>
+<circle cx="276" cy="205.0" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<rect x="20" y="153.0" width="250" height="104" rx="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="30" y="173.0" font-size="12" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">P1  ________________________</text>
+<text x="30" y="197.0" font-size="12" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">____________________________</text>
+<text x="30" y="229.0" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">ground: ________</text>
+<text x="30" y="245.0" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">kind of line: by the ground</text>
+<rect x="300" y="146.0" width="180" height="118" fill="#fff" stroke="#888" stroke-width="2" stroke-dasharray=""/>
+<line x1="300" y1="146.0" x2="300" y2="264.0" stroke="#222" stroke-width="5"/>
+<text x="310" y="164.0" font-size="11" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">barrier: ____________</text>
+<text x="310" y="182.0" font-size="11" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">_____________________</text>
+<text x="310" y="212.0" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">now: yes / no / ?</text>
+<text x="310" y="230.0" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">responsible: _________</text>
+<line x1="270" y1="378.33333333333337" x2="690" y2="378.33333333333337" stroke="#222" stroke-width="1.6" stroke-dasharray="8,5"/>
+<circle cx="276" cy="378.33333333333337" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<rect x="20" y="326.33333333333337" width="250" height="104" rx="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="30" y="346.33333333333337" font-size="12" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">P2  ________________________</text>
+<text x="30" y="370.33333333333337" font-size="12" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">____________________________</text>
+<text x="30" y="402.33333333333337" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">ground: ________</text>
+<text x="30" y="418.33333333333337" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">kind of line: by the ground</text>
+<rect x="300" y="319.33333333333337" width="180" height="118" fill="#fff" stroke="#888" stroke-width="2" stroke-dasharray=""/>
+<line x1="300" y1="319.33333333333337" x2="300" y2="437.33333333333337" stroke="#222" stroke-width="5"/>
+<text x="310" y="337.33333333333337" font-size="11" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">barrier: ____________</text>
+<text x="310" y="355.33333333333337" font-size="11" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">_____________________</text>
+<text x="310" y="385.33333333333337" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">now: yes / no / ?</text>
+<text x="310" y="403.33333333333337" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">responsible: _________</text>
+<line x1="270" y1="551.6666666666667" x2="690" y2="551.6666666666667" stroke="#222" stroke-width="1.6" stroke-dasharray="8,5"/>
+<circle cx="276" cy="551.6666666666667" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<rect x="20" y="499.66666666666674" width="250" height="104" rx="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="30" y="519.6666666666667" font-size="12" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">P3  ________________________</text>
+<text x="30" y="543.6666666666667" font-size="12" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">____________________________</text>
+<text x="30" y="575.6666666666667" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">ground: ________</text>
+<text x="30" y="591.6666666666667" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">kind of line: by the ground</text>
+<rect x="300" y="492.66666666666674" width="180" height="118" fill="#fff" stroke="#888" stroke-width="2" stroke-dasharray=""/>
+<line x1="300" y1="492.66666666666674" x2="300" y2="610.6666666666667" stroke="#222" stroke-width="5"/>
+<text x="310" y="510.66666666666674" font-size="11" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">barrier: ____________</text>
+<text x="310" y="528.6666666666667" font-size="11" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">_____________________</text>
+<text x="310" y="558.6666666666667" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">now: yes / no / ?</text>
+<text x="310" y="576.6666666666667" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">responsible: _________</text>
+<line x1="270" y1="725.0" x2="690" y2="725.0" stroke="#222" stroke-width="1.6" stroke-dasharray="8,5"/>
+<circle cx="276" cy="725.0" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<rect x="20" y="673.0" width="250" height="104" rx="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="30" y="693.0" font-size="12" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">P4  ________________________</text>
+<text x="30" y="717.0" font-size="12" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">____________________________</text>
+<text x="30" y="749.0" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">ground: ________</text>
+<text x="30" y="765.0" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">kind of line: by the ground</text>
+<rect x="300" y="666.0" width="180" height="118" fill="#fff" stroke="#888" stroke-width="2" stroke-dasharray=""/>
+<line x1="300" y1="666.0" x2="300" y2="784.0" stroke="#222" stroke-width="5"/>
+<text x="310" y="684.0" font-size="11" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">barrier: ____________</text>
+<text x="310" y="702.0" font-size="11" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">_____________________</text>
+<text x="310" y="732.0" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">now: yes / no / ?</text>
+<text x="310" y="750.0" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">responsible: _________</text>
+<line x1="910" y1="205.0" x2="1330" y2="205.0" stroke="#222" stroke-width="1.6" stroke-dasharray="8,5"/>
+<circle cx="916" cy="205.0" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<rect x="1330" y="153.0" width="250" height="104" rx="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="1340" y="173.0" font-size="12" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">C1  ________________________</text>
+<text x="1340" y="197.0" font-size="12" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">____________________________</text>
+<text x="1340" y="229.0" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">ground: ________</text>
+<text x="1340" y="245.0" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">kind of line: by the ground</text>
+<rect x="935" y="146.0" width="180" height="118" fill="#fff" stroke="#888" stroke-width="2" stroke-dasharray=""/>
+<line x1="935" y1="146.0" x2="935" y2="264.0" stroke="#222" stroke-width="5"/>
+<text x="945" y="164.0" font-size="11" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">barrier: ____________</text>
+<text x="945" y="182.0" font-size="11" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">_____________________</text>
+<text x="945" y="212.0" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">now: yes / no / ?</text>
+<text x="945" y="230.0" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">responsible: _________</text>
+<line x1="910" y1="465.0" x2="1330" y2="465.0" stroke="#222" stroke-width="1.6" stroke-dasharray="8,5"/>
+<circle cx="916" cy="465.0" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<rect x="1330" y="413.0" width="250" height="104" rx="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="1340" y="433.0" font-size="12" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">C2  ________________________</text>
+<text x="1340" y="457.0" font-size="12" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">____________________________</text>
+<text x="1340" y="489.0" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">ground: ________</text>
+<text x="1340" y="505.0" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">kind of line: by the ground</text>
+<rect x="935" y="406.0" width="180" height="118" fill="#fff" stroke="#888" stroke-width="2" stroke-dasharray=""/>
+<line x1="935" y1="406.0" x2="935" y2="524.0" stroke="#222" stroke-width="5"/>
+<text x="945" y="424.0" font-size="11" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">barrier: ____________</text>
+<text x="945" y="442.0" font-size="11" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">_____________________</text>
+<text x="945" y="472.0" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">now: yes / no / ?</text>
+<text x="945" y="490.0" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">responsible: _________</text>
+<line x1="910" y1="725.0" x2="1330" y2="725.0" stroke="#222" stroke-width="1.6" stroke-dasharray="8,5"/>
+<circle cx="916" cy="725.0" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<rect x="1330" y="673.0" width="250" height="104" rx="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="1340" y="693.0" font-size="12" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">C3  ________________________</text>
+<text x="1340" y="717.0" font-size="12" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">____________________________</text>
+<text x="1340" y="749.0" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">ground: ________</text>
+<text x="1340" y="765.0" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">kind of line: by the ground</text>
+<rect x="935" y="666.0" width="180" height="118" fill="#fff" stroke="#888" stroke-width="2" stroke-dasharray=""/>
+<line x1="935" y1="666.0" x2="935" y2="784.0" stroke="#222" stroke-width="5"/>
+<text x="945" y="684.0" font-size="11" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">barrier: ____________</text>
+<text x="945" y="702.0" font-size="11" font-weight="normal" text-anchor="start" fill="#666" font-style="normal">_____________________</text>
+<text x="945" y="732.0" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">now: yes / no / ?</text>
+<text x="945" y="750.0" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">responsible: _________</text>
+<rect x="690" y="150" width="220" height="630" rx="10" fill="#f2f2f2" stroke="#222" stroke-width="2.5"/>
+<text x="300" y="141" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">stop a cause from reaching the event</text>
+<text x="935" y="141" font-size="11" font-weight="normal" text-anchor="start" fill="#444" font-style="normal">reduce a consequence once the event has happened</text>
+<text x="800.0" y="425.0" font-size="12" font-weight="bold" text-anchor="middle" fill="#444" font-style="normal">EVENT</text>
+<text x="800.0" y="465.0" font-size="12" font-weight="normal" text-anchor="middle" fill="#111" font-style="normal">one event ________</text>
+<text x="800.0" y="487.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#111" font-style="normal">ground: ________</text>
+<text x="20" y="835" font-size="13" font-weight="bold" text-anchor="start" fill="#111" font-style="normal">How to read it</text>
+<line x1="20" y1="853" x2="64" y2="853" stroke="#222" stroke-width="1.6" stroke-dasharray=""/>
+<text x="72" y="857" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">record or measurement</text>
+<line x1="214" y1="853" x2="258" y2="853" stroke="#222" stroke-width="1.6" stroke-dasharray="10,4,2,4"/>
+<text x="266" y="857" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">standard or reference value</text>
+<line x1="499" y1="853" x2="543" y2="853" stroke="#222" stroke-width="1.6" stroke-dasharray="8,5"/>
+<text x="551" y="857" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">plausible</text>
+<line x1="672" y1="853" x2="716" y2="853" stroke="#222" stroke-width="1.6" stroke-dasharray="2,4"/>
+<text x="724" y="857" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">analogy</text>
+<text x="810" y="857" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">unknown: the branch is not drawn, the question goes under the drawing</text>
+<text x="20" y="879" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">Circle: the start of a branch (cause on the left, event on the right). There are no arrows: no branch has been checked by an observation that tells versions apart. Barrier: a rectangle with a bar across the branch.</text>
+<text x="20" y="897" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">Frame of a barrier: solid = exists now; dashed = does not; dotted = unknown or only planned. "nobody's", "information": why there is no barrier (types of the second ring of the reverse wheel).</text>
+<text x="20" y="930" font-size="11" font-weight="normal" text-anchor="start" fill="#111" font-style="normal">Questions (what is unknown and changes the choice): ________________________________________________</text>
+</svg>

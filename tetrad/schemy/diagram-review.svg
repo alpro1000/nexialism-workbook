@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1332pt" height="1019pt" viewbox="0.00 0.00 1332.47 1018.83" role="img" aria-label="D. Execution, report and the next cycle" xmlns:c2pa="http://c2pa.org/manifest">
+<g id="review-graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 1005.87)">
+<title>D. Execution, report and the next cycle</title>
+<polygon fill="white" stroke="transparent" points="-12.96,12.96 -12.96,-1005.87 1319.51,-1005.87 1319.51,12.96 -12.96,12.96"></polygon>
+<!-- s -->
+<g id="review-node1" class="node">
+<title>s</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="881.27" cy="-974.91" rx="150.18" ry="18"></ellipse>
+<text text-anchor="middle" x="881.27" y="-971.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">A choice or a finished explanation</text>
+</g>
+<!-- a -->
+<g id="review-node2" class="node">
+<title>a</title>
+<polygon fill="#fff0cb" stroke="#487170" points="881.27,-929.91 656.27,-893.91 881.27,-857.91 1106.27,-893.91 881.27,-929.91"></polygon>
+<text text-anchor="middle" x="881.27" y="-897.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Is execution part of the stage</text>
+<text text-anchor="middle" x="881.27" y="-883.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and permitted?</text>
+</g>
+<!-- s&#45;&gt;a -->
+<g id="review-edge1" class="edge">
+<title>s-&gt;a</title>
+<path fill="none" stroke="#476561" d="M881.27,-956.77C881.27,-951.04 881.27,-944.37 881.27,-937.57"></path>
+<polygon fill="#476561" stroke="#476561" points="883.79,-937.39 881.27,-930.19 878.75,-937.39 883.79,-937.39"></polygon>
+</g>
+<!-- b -->
+<g id="review-node3" class="node">
+<title>b</title>
+<polygon fill="#eff6f5" stroke="#487170" points="944.77,-820.91 613.77,-820.91 613.77,-784.91 944.77,-784.91 944.77,-820.91"></polygon>
+<text text-anchor="middle" x="779.27" y="-806.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">9. Assign the step, date, resource, observation</text>
+<text text-anchor="middle" x="779.27" y="-792.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and who is responsible for stopping</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="review-edge2" class="edge">
+<title>a-&gt;b</title>
+<path fill="none" stroke="#476561" d="M847.31,-863.28C833.34,-851.09 817.44,-837.21 804.53,-825.95"></path>
+<polygon fill="#476561" stroke="#476561" points="805.9,-823.8 798.82,-820.97 802.59,-827.6 805.9,-823.8"></polygon>
+<text text-anchor="middle" x="830.27" y="-836.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- g -->
+<g id="review-node8" class="node">
+<title>g</title>
+<polygon fill="#e4edf8" stroke="#487170" points="1306.33,-466.91 755.84,-466.91 614.22,-394.91 1164.71,-394.91 1306.33,-466.91"></polygon>
+<text text-anchor="middle" x="960.27" y="-434.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">State what is still open, the date or event</text>
+<text text-anchor="middle" x="960.27" y="-420.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">of the check and who is responsible</text>
+</g>
+<!-- a&#45;&gt;g -->
+<g id="review-edge3" class="edge">
+<title>a-&gt;g</title>
+<path fill="none" stroke="#476561" d="M936.29,-866.66C958.63,-851.88 979.27,-830.92 979.27,-803.91 979.27,-803.91 979.27,-803.91 979.27,-538.91 979.27,-517.5 975.54,-494.04 971.38,-474.56"></path>
+<polygon fill="#476561" stroke="#476561" points="973.79,-473.78 969.77,-467.3 968.87,-474.87 973.79,-473.78"></polygon>
+<text text-anchor="middle" x="989.27" y="-664.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- c -->
+<g id="review-node4" class="node">
+<title>c</title>
+<polygon fill="#fff0cb" stroke="#487170" points="765.27,-757.91 580.27,-721.91 765.27,-685.91 950.27,-721.91 765.27,-757.91"></polygon>
+<text text-anchor="middle" x="765.27" y="-725.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Can the plan be carried out</text>
+<text text-anchor="middle" x="765.27" y="-711.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and stopped?</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="review-edge4" class="edge">
+<title>b-&gt;c</title>
+<path fill="none" stroke="#476561" d="M776.24,-784.77C775.15,-778.64 773.88,-771.45 772.59,-764.17"></path>
+<polygon fill="#476561" stroke="#476561" points="775.04,-763.56 771.3,-756.91 770.07,-764.43 775.04,-763.56"></polygon>
+</g>
+<!-- d -->
+<g id="review-node5" class="node">
+<title>d</title>
+<polygon fill="#eff6f5" stroke="#487170" points="896.27,-648.91 582.27,-648.91 582.27,-612.91 896.27,-612.91 896.27,-648.91"></polygon>
+<text text-anchor="middle" x="739.27" y="-634.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Carry out. Record the actual volume,</text>
+<text text-anchor="middle" x="739.27" y="-620.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">deviations and participants' reaction</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="review-edge5" class="edge">
+<title>c-&gt;d</title>
+<path fill="none" stroke="#476561" d="M755.59,-687.77C752.56,-677.37 749.26,-666.09 746.43,-656.4"></path>
+<polygon fill="#476561" stroke="#476561" points="748.81,-655.55 744.37,-649.35 743.97,-656.97 748.81,-655.55"></polygon>
+<text text-anchor="middle" x="757.27" y="-664.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- c&#45;&gt;g -->
+<g id="review-edge6" class="edge">
+<title>c-&gt;g</title>
+<path fill="none" stroke="#476561" d="M834.74,-699.38C860.61,-688.14 888.07,-671.83 906.27,-648.91 946.5,-598.27 957.24,-521.65 959.84,-474.3"></path>
+<polygon fill="#476561" stroke="#476561" points="962.36,-474.27 960.18,-466.96 957.32,-474.03 962.36,-474.27"></polygon>
+<text text-anchor="middle" x="947.27" y="-591.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- e -->
+<g id="review-node6" class="node">
+<title>e</title>
+<polygon fill="#fff0cb" stroke="#487170" points="694.27,-575.91 477.27,-539.91 694.27,-503.91 911.27,-539.91 694.27,-575.91"></polygon>
+<text text-anchor="middle" x="694.27" y="-543.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Has the time come, are there</text>
+<text text-anchor="middle" x="694.27" y="-529.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">enough observations?</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="review-edge7" class="edge">
+<title>d-&gt;e</title>
+<path fill="none" stroke="#476561" d="M730.6,-612.75C725.9,-603.46 719.89,-591.58 714.12,-580.16"></path>
+<polygon fill="#476561" stroke="#476561" points="716.26,-578.8 710.76,-573.52 711.76,-581.08 716.26,-578.8"></polygon>
+</g>
+<!-- f -->
+<g id="review-node7" class="node">
+<title>f</title>
+<polygon fill="#eff6f5" stroke="#487170" points="595.27,-448.91 271.27,-448.91 271.27,-412.91 595.27,-412.91 595.27,-448.91"></polygon>
+<text text-anchor="middle" x="433.27" y="-434.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">10. Compare the fact with the forecast.</text>
+<text text-anchor="middle" x="433.27" y="-420.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">For a conclusion on effect, with a baseline</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="review-edge8" class="edge">
+<title>e-&gt;f</title>
+<path fill="none" stroke="#476561" d="M633.41,-513.96C587.23,-495.03 524.59,-469.35 481.76,-451.79"></path>
+<polygon fill="#476561" stroke="#476561" points="482.68,-449.44 475.07,-449.04 480.77,-454.11 482.68,-449.44"></polygon>
+<text text-anchor="middle" x="579.27" y="-482.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- e&#45;&gt;g -->
+<g id="review-edge9" class="edge">
+<title>e-&gt;g</title>
+<path fill="none" stroke="#476561" d="M737.72,-511.01C755.67,-500.29 776.99,-488.57 797.27,-479.91 805.81,-476.27 814.72,-472.79 823.77,-469.5"></path>
+<polygon fill="#476561" stroke="#476561" points="824.78,-471.82 830.71,-467.02 823.09,-467.07 824.78,-471.82"></polygon>
+<text text-anchor="middle" x="861.77" y="-482.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Too early / few data</text>
+</g>
+<!-- h -->
+<g id="review-node9" class="node">
+<title>h</title>
+<polygon fill="#e4edf8" stroke="#487170" points="1015.41,-367.91 507.73,-367.91 377.13,-295.91 884.81,-295.91 1015.41,-367.91"></polygon>
+<text text-anchor="middle" x="696.27" y="-335.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Conclusion. Prepared / carried out /</text>
+<text text-anchor="middle" x="696.27" y="-321.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">observed / next decision</text>
+</g>
+<!-- f&#45;&gt;h -->
+<g id="review-edge10" class="edge">
+<title>f-&gt;h</title>
+<path fill="none" stroke="#476561" d="M479.39,-412.9C511.14,-401.19 554.59,-385.17 594.27,-370.53"></path>
+<polygon fill="#476561" stroke="#476561" points="595.23,-372.86 601.11,-368.01 593.49,-368.14 595.23,-372.86"></polygon>
+</g>
+<!-- g&#45;&gt;h -->
+<g id="review-edge11" class="edge">
+<title>g-&gt;h</title>
+<path fill="none" stroke="#476561" d="M864.96,-394.89C843.51,-387.01 820.65,-378.61 798.9,-370.62"></path>
+<polygon fill="#476561" stroke="#476561" points="799.51,-368.16 791.89,-368.04 797.78,-372.89 799.51,-368.16"></polygon>
+</g>
+<!-- i -->
+<g id="review-node10" class="node">
+<title>i</title>
+<polygon fill="#fff0cb" stroke="#487170" points="568.27,-268.91 350.27,-232.91 568.27,-196.91 786.27,-232.91 568.27,-268.91"></polygon>
+<text text-anchor="middle" x="568.27" y="-236.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Does the conclusion meet the original</text>
+<text text-anchor="middle" x="568.27" y="-222.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">gates within the same limits?</text>
+</g>
+<!-- h&#45;&gt;i -->
+<g id="review-edge12" class="edge">
+<title>h-&gt;i</title>
+<path fill="none" stroke="#476561" d="M650.06,-295.89C637.76,-286.57 624.49,-276.52 612.31,-267.28"></path>
+<polygon fill="#476561" stroke="#476561" points="613.68,-265.16 606.42,-262.82 610.63,-269.17 613.68,-265.16"></polygon>
+</g>
+<!-- j -->
+<g id="review-node11" class="node">
+<title>j</title>
+<polygon fill="#eff6f5" stroke="#487170" points="985.77,-141.91 662.77,-141.91 662.77,-105.91 985.77,-105.91 985.77,-141.91"></polygon>
+<text text-anchor="middle" x="824.27" y="-127.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Clarify the conclusion or return the question</text>
+<text text-anchor="middle" x="824.27" y="-113.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">to who did it. Record a change of the task</text>
+</g>
+<!-- i&#45;&gt;j -->
+<g id="review-edge13" class="edge">
+<title>i-&gt;j</title>
+<path fill="none" stroke="#476561" d="M639.46,-208.56C660.53,-201.17 683.5,-192.65 704.27,-183.91 731.93,-172.28 762.25,-157.35 785.49,-145.43"></path>
+<polygon fill="#476561" stroke="#476561" points="786.91,-147.53 792.16,-141.99 784.6,-143.05 786.91,-147.53"></polygon>
+<text text-anchor="middle" x="738.27" y="-175.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- t -->
+<g id="review-node12" class="node">
+<title>t</title>
+<polygon fill="#fff0cb" stroke="#487170" points="454.27,-159.91 265.27,-123.91 454.27,-87.91 643.27,-123.91 454.27,-159.91"></polygon>
+<text text-anchor="middle" x="454.27" y="-127.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Does new information change</text>
+<text text-anchor="middle" x="454.27" y="-113.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">the next step?</text>
+</g>
+<!-- i&#45;&gt;t -->
+<g id="review-edge15" class="edge">
+<title>i-&gt;t</title>
+<path fill="none" stroke="#476561" d="M536.52,-202.11C522.32,-188.78 505.5,-172.99 490.78,-159.18"></path>
+<polygon fill="#476561" stroke="#476561" points="492.44,-157.28 485.47,-154.19 488.99,-160.95 492.44,-157.28"></polygon>
+<text text-anchor="middle" x="607.77" y="-175.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes, including a justified gap</text>
+</g>
+<!-- j&#45;&gt;h -->
+<g id="review-edge14" class="edge">
+<title>j-&gt;h</title>
+<path fill="none" stroke="#476561" d="M825.16,-142.11C825.79,-170.94 823.32,-229.71 796.27,-268.91 790.48,-277.31 783.13,-284.8 775.07,-291.4"></path>
+<polygon fill="#476561" stroke="#476561" points="773.51,-289.42 769.38,-295.83 776.61,-293.4 773.51,-289.42"></polygon>
+<text text-anchor="middle" x="866.77" y="-230.41" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">After clarification</text>
+</g>
+<!-- k -->
+<g id="review-node13" class="node">
+<title>k</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="226.27" cy="-25.46" rx="226.05" ry="25.41"></ellipse>
+<text text-anchor="middle" x="226.27" y="-29.06" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">New cycle: a cause to B, conditions to C,</text>
+<text text-anchor="middle" x="226.27" y="-15.06" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">execution to D; a new task to A</text>
+</g>
+<!-- t&#45;&gt;k -->
+<g id="review-edge16" class="edge">
+<title>t-&gt;k</title>
+<path fill="none" stroke="#476561" d="M397.03,-98.7C364.14,-84.78 322.78,-67.28 289,-52.99"></path>
+<polygon fill="#476561" stroke="#476561" points="289.97,-50.66 282.35,-50.18 288,-55.31 289.97,-50.66"></polygon>
+<text text-anchor="middle" x="347.27" y="-66.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- z -->
+<g id="review-node14" class="node">
+<title>z</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="682.27" cy="-25.46" rx="210.96" ry="18"></ellipse>
+<text text-anchor="middle" x="682.27" y="-22.06" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Finish or wait for the set event</text>
+</g>
+<!-- t&#45;&gt;z -->
+<g id="review-edge17" class="edge">
+<title>t-&gt;z</title>
+<path fill="none" stroke="#476561" d="M511.51,-98.7C549.85,-82.48 599.68,-61.4 635.61,-46.2"></path>
+<polygon fill="#476561" stroke="#476561" points="636.95,-48.36 642.6,-43.24 634.99,-43.72 636.95,-48.36"></polygon>
+<text text-anchor="middle" x="599.27" y="-66.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkOTFhNTc2ZS03NGIxLTQwYjAtOGIxYi03ZGY0NWJjYjZlMzMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOymGdY9WFYhbpmHUEeM154AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2MWY5NzVmYS0xOWUyLTRkZmMtOGU4MS1lNGI0NDZmYWMwNDBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoi2ic9Ms+mlVdHjssrwiA4gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggWUdRAGcDjE540BkGIRFM6C3MqI8L4rPNVU7I2I2Uew6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLgEdXUlB7UiVwJT0nju8e4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINkAfOB2TvWdD72cqhHTNGG2+OCHic5DRRzE+j1tWK00ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTcmZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQ5MWE1NzZlLTc0YjEtNDBiMC04YjFiLTdkZjQ1YmNiNmUzMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU3MzgyYTU0LWYwMTEtNDQxZC05ZGI5LTE5ZWI5MWM4Y2VlNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBZR1EAZwOMTnjQGQYhEUzoLcyojwvis81VTsjYjZR7DqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggkgpopkeVpnayKFIT+INkq208DVSlX9T2+u02c6aZr0iiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfe3Zj3WU/fGoumY6DvIGN5y0W1D/ShucGJ63AMTYhdl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNxWJ2wRZcCt84o73YYs1EJ6rAO5EGijnJmYdGTaf8QzEavutNdWXrJgHynENv/tCuMRxuXfz9xonvVDIIvewQM=</c2pa:manifest></metadata></svg>

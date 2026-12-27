@@ -1,0 +1,1117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="7780" viewBox="0 0 1000 7780" style="background:white;font-family:DejaVu Sans,sans-serif"><title>The nexialism algorithm v2.6.6</title><rect width="100%" height="100%" fill="white"/><text x="24" y="28" font-size="18">The nexialism workbook v2.6.6 · Order of steps and returns</text><text x="24" y="68" font-size="22">B1. Marking out the boundaries on one's own</text><svg x="10" y="85" width="980" height="770" viewBox="0.00 0.00 711.07 590.68">
+<g id="s264-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 574.84)">
+<title>A</title>
+<polygon fill="white" stroke="transparent" points="-15.84,15.84 -15.84,-574.84 695.23,-574.84 695.23,15.84 -15.84,15.84"/>
+<!-- a -->
+<g id="s264-node1" class="node">
+<title>a</title>
+<path fill="#eaf4ef" stroke="black" d="M389.89,-559C389.89,-559 78.89,-559 78.89,-559 72.89,-559 66.89,-553 66.89,-547 66.89,-547 66.89,-535 66.89,-535 66.89,-529 72.89,-523 78.89,-523 78.89,-523 389.89,-523 389.89,-523 395.89,-523 401.89,-529 401.89,-535 401.89,-535 401.89,-547 401.89,-547 401.89,-553 395.89,-559 389.89,-559"/>
+<text text-anchor="middle" x="234.39" y="-537.3" font-family="DejaVu Sans" font-size="14.00">A1–A2 · Assignment, unit, first answer</text>
+</g>
+<!-- b -->
+<g id="s264-node2" class="node">
+<title>b</title>
+<path fill="#eaf4ef" stroke="black" d="M350.39,-486C350.39,-486 118.39,-486 118.39,-486 112.39,-486 106.39,-480 106.39,-474 106.39,-474 106.39,-462 106.39,-462 106.39,-456 112.39,-450 118.39,-450 118.39,-450 350.39,-450 350.39,-450 356.39,-450 362.39,-456 362.39,-462 362.39,-462 362.39,-474 362.39,-474 362.39,-480 356.39,-486 350.39,-486"/>
+<text text-anchor="middle" x="234.39" y="-464.3" font-family="DejaVu Sans" font-size="14.00">B1 · Start and checkable result</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="s264-edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="black" d="M234.39,-522.81C234.39,-514.79 234.39,-505.05 234.39,-496.07"/>
+<polygon fill="black" stroke="black" points="237.89,-496.03 234.39,-486.03 230.89,-496.03 237.89,-496.03"/>
+</g>
+<!-- c -->
+<g id="s264-node3" class="node">
+<title>c</title>
+<path fill="#eaf4ef" stroke="black" d="M359.89,-413C359.89,-413 108.89,-413 108.89,-413 102.89,-413 96.89,-407 96.89,-401 96.89,-401 96.89,-389 96.89,-389 96.89,-383 102.89,-377 108.89,-377 108.89,-377 359.89,-377 359.89,-377 365.89,-377 371.89,-383 371.89,-389 371.89,-389 371.89,-401 371.89,-401 371.89,-407 365.89,-413 359.89,-413"/>
+<text text-anchor="middle" x="234.39" y="-391.3" font-family="DejaVu Sans" font-size="14.00">Align the changes in time</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="s264-edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="black" d="M234.39,-449.81C234.39,-441.79 234.39,-432.05 234.39,-423.07"/>
+<polygon fill="black" stroke="black" points="237.89,-423.03 234.39,-413.03 230.89,-423.03 237.89,-423.03"/>
+</g>
+<!-- d -->
+<g id="s264-node4" class="node">
+<title>d</title>
+<path fill="#eaf4ef" stroke="black" d="M358.39,-340C358.39,-340 110.39,-340 110.39,-340 104.39,-340 98.39,-334 98.39,-328 98.39,-328 98.39,-316 98.39,-316 98.39,-310 104.39,-304 110.39,-304 110.39,-304 358.39,-304 358.39,-304 364.39,-304 370.39,-310 370.39,-316 370.39,-316 370.39,-328 370.39,-328 370.39,-334 364.39,-340 358.39,-340"/>
+<text text-anchor="middle" x="234.39" y="-318.3" font-family="DejaVu Sans" font-size="14.00">Does the earlier condition still hold?</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="s264-edge3" class="edge">
+<title>c&#45;&gt;d</title>
+<path fill="none" stroke="black" d="M234.39,-376.81C234.39,-368.79 234.39,-359.05 234.39,-350.07"/>
+<polygon fill="black" stroke="black" points="237.89,-350.03 234.39,-340.03 230.89,-350.03 237.89,-350.03"/>
+</g>
+<!-- e -->
+<g id="s264-node5" class="node">
+<title>e</title>
+<path fill="#eaf4ef" stroke="black" d="M222.42,-266.08C222.42,-266.08 12.08,-249.92 12.08,-249.92 6.1,-249.46 6.1,-248.54 12.08,-248.08 12.08,-248.08 222.42,-231.92 222.42,-231.92 228.4,-231.46 240.37,-231.46 246.35,-231.92 246.35,-231.92 456.69,-248.08 456.69,-248.08 462.67,-248.54 462.67,-249.46 456.69,-249.92 456.69,-249.92 246.35,-266.08 246.35,-266.08 240.37,-266.54 228.4,-266.54 222.42,-266.08"/>
+<text text-anchor="middle" x="234.39" y="-245.3" font-family="DejaVu Sans" font-size="14.00">What is lost by merging?</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="s264-edge4" class="edge">
+<title>d&#45;&gt;e</title>
+<path fill="none" stroke="black" d="M234.39,-303.81C234.39,-295.79 234.39,-286.05 234.39,-277.07"/>
+<polygon fill="black" stroke="black" points="237.89,-277.03 234.39,-267.03 230.89,-277.03 237.89,-277.03"/>
+</g>
+<!-- f -->
+<g id="s264-node6" class="node">
+<title>f</title>
+<path fill="#eaf4ef" stroke="black" d="M294.39,-182C294.39,-182 64.39,-182 64.39,-182 58.39,-182 52.39,-176 52.39,-170 52.39,-170 52.39,-158 52.39,-158 52.39,-152 58.39,-146 64.39,-146 64.39,-146 294.39,-146 294.39,-146 300.39,-146 306.39,-152 306.39,-158 306.39,-158 306.39,-170 306.39,-170 306.39,-176 300.39,-182 294.39,-182"/>
+<text text-anchor="middle" x="179.39" y="-160.3" font-family="DejaVu Sans" font-size="14.00">Keep the boundary and its ground</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="s264-edge5" class="edge">
+<title>e&#45;&gt;f</title>
+<path fill="none" stroke="black" d="M212.93,-232.28C206.58,-226.77 200.08,-220.15 195.39,-213 191.31,-206.78 188.18,-199.43 185.81,-192.37"/>
+<polygon fill="black" stroke="black" points="189.06,-191.01 182.88,-182.4 182.34,-192.98 189.06,-191.01"/>
+<text text-anchor="middle" x="284.39" y="-203.4" font-family="DejaVu Sans" font-size="12.00">A condition, a failure or a check</text>
+</g>
+<!-- g -->
+<g id="s264-node7" class="node">
+<title>g</title>
+<path fill="#eaf4ef" stroke="black" d="M466.39,-182C466.39,-182 336.39,-182 336.39,-182 330.39,-182 324.39,-176 324.39,-170 324.39,-170 324.39,-158 324.39,-158 324.39,-152 330.39,-146 336.39,-146 336.39,-146 466.39,-146 466.39,-146 472.39,-146 478.39,-152 478.39,-158 478.39,-158 478.39,-170 478.39,-170 478.39,-176 472.39,-182 466.39,-182"/>
+<text text-anchor="middle" x="401.39" y="-160.3" font-family="DejaVu Sans" font-size="14.00">Merge the parts</text>
+</g>
+<!-- e&#45;&gt;g -->
+<g id="s264-edge6" class="edge">
+<title>e&#45;&gt;g</title>
+<path fill="none" stroke="black" d="M320.4,-237.59C339.15,-232.37 357.97,-224.59 373.39,-213 380.81,-207.42 386.61,-199.24 390.96,-191.21"/>
+<polygon fill="black" stroke="black" points="394.2,-192.55 395.41,-182.02 387.9,-189.5 394.2,-192.55"/>
+<text text-anchor="middle" x="456.89" y="-203.4" font-family="DejaVu Sans" font-size="12.00">Nothing that matters</text>
+</g>
+<!-- h -->
+<g id="s264-node8" class="node">
+<title>h</title>
+<path fill="#eaf4ef" stroke="black" d="M426.39,-109C426.39,-109 152.39,-109 152.39,-109 146.39,-109 140.39,-103 140.39,-97 140.39,-97 140.39,-85 140.39,-85 140.39,-79 146.39,-73 152.39,-73 152.39,-73 426.39,-73 426.39,-73 432.39,-73 438.39,-79 438.39,-85 438.39,-85 438.39,-97 438.39,-97 438.39,-103 432.39,-109 426.39,-109"/>
+<text text-anchor="middle" x="289.39" y="-87.3" font-family="DejaVu Sans" font-size="14.00">Choose a check for the open question</text>
+</g>
+<!-- f&#45;&gt;h -->
+<g id="s264-edge7" class="edge">
+<title>f&#45;&gt;h</title>
+<path fill="none" stroke="black" d="M205.73,-145.99C220.32,-136.58 238.64,-124.76 254.41,-114.57"/>
+<polygon fill="black" stroke="black" points="256.37,-117.48 262.87,-109.11 252.57,-111.6 256.37,-117.48"/>
+</g>
+<!-- g&#45;&gt;h -->
+<g id="s264-edge8" class="edge">
+<title>g&#45;&gt;h</title>
+<path fill="none" stroke="black" d="M374.56,-145.99C359.71,-136.58 341.06,-124.76 325,-114.57"/>
+<polygon fill="black" stroke="black" points="326.7,-111.51 316.38,-109.11 322.95,-117.42 326.7,-111.51"/>
+</g>
+<!-- i -->
+<g id="s264-node9" class="node">
+<title>i</title>
+<path fill="#eaf4ef" stroke="black" d="M447.89,-36C447.89,-36 130.89,-36 130.89,-36 124.89,-36 118.89,-30 118.89,-24 118.89,-24 118.89,-12 118.89,-12 118.89,-6 124.89,0 130.89,0 130.89,0 447.89,0 447.89,0 453.89,0 459.89,-6 459.89,-12 459.89,-12 459.89,-24 459.89,-24 459.89,-30 453.89,-36 447.89,-36"/>
+<text text-anchor="middle" x="289.39" y="-14.3" font-family="DejaVu Sans" font-size="14.00">Choose a measure → plan → check the result</text>
+</g>
+<!-- h&#45;&gt;i -->
+<g id="s264-edge9" class="edge">
+<title>h&#45;&gt;i</title>
+<path fill="none" stroke="black" d="M289.39,-72.81C289.39,-64.79 289.39,-55.05 289.39,-46.07"/>
+<polygon fill="black" stroke="black" points="292.89,-46.03 289.39,-36.03 285.89,-46.03 292.89,-46.03"/>
+</g>
+<!-- i&#45;&gt;b -->
+<g id="s264-edge10" class="edge">
+<title>i&#45;&gt;b</title>
+<path fill="none" stroke="black" d="M371.48,-36.11C397.53,-44.29 425.27,-56.1 447.39,-73 577.23,-172.21 554.38,-150.67 533.39,-213 497.74,-318.8 471.17,-346.64 381.39,-413 361.78,-427.49 337.86,-438.46 315.07,-446.59"/>
+<polygon fill="black" stroke="black" points="313.71,-443.36 305.39,-449.9 315.98,-449.98 313.71,-443.36"/>
+<text text-anchor="middle" x="602.89" y="-245.9" font-family="DejaVu Sans" font-size="12.00">The course of the event changed</text>
+</g>
+</g>
+</svg><g transform="translate(0 825)"><text x="24" y="68" font-size="22" font-weight="bold">The overall route</text><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="833.497" height="934.8579999999998" viewBox="0.00 0.00 724.78 812.92" role="img" aria-label="The overall route" x="83.25150000000002" y="80">
+<g id="overview-graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 799.96)">
+<title>The overall route</title>
+<polygon fill="white" stroke="transparent" points="-12.96,12.96 -12.96,-799.96 711.82,-799.96 711.82,12.96 -12.96,12.96"/>
+<!-- s -->
+<g id="overview-node1" class="node">
+<title>s</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="452.5" cy="-769" rx="72.79" ry="18"/>
+<text text-anchor="middle" x="452.5" y="-765.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Start of the cycle</text>
+</g>
+<!-- a -->
+<g id="overview-node2" class="node">
+<title>a</title>
+<polygon fill="#e4edf8" stroke="#487170" points="698.72,-724 307.04,-724 206.28,-688 597.96,-688 698.72,-724"/>
+<text text-anchor="middle" x="452.5" y="-702.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">A. Assignment, stage, usual answer</text>
+</g>
+<!-- s&#45;&gt;a -->
+<g id="overview-edge1" class="edge">
+<title>s-&gt;a</title>
+<path fill="none" stroke="#476561" d="M452.5,-750.68C452.5,-744.71 452.5,-737.9 452.5,-731.46"/>
+<polygon fill="#476561" stroke="#476561" points="455.02,-731.35 452.5,-724.15 449.98,-731.35 455.02,-731.35"/>
+</g>
+<!-- b -->
+<g id="overview-node3" class="node">
+<title>b</title>
+<polygon fill="#eff6f5" stroke="#487170" points="511,-661 222,-661 222,-625 511,-625 511,-661"/>
+<text text-anchor="middle" x="366.5" y="-639.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">B. Examine the situation, find the question</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="overview-edge2" class="edge">
+<title>a-&gt;b</title>
+<path fill="none" stroke="#476561" d="M428.09,-687.68C418.29,-680.73 406.9,-672.65 396.6,-665.35"/>
+<polygon fill="#476561" stroke="#476561" points="398.01,-663.26 390.68,-661.15 395.09,-667.37 398.01,-663.26"/>
+</g>
+<!-- c -->
+<g id="overview-node4" class="node">
+<title>c</title>
+<polygon fill="#fff0cb" stroke="#487170" points="366.5,-598 237.5,-562 366.5,-526 495.5,-562 366.5,-598"/>
+<text text-anchor="middle" x="366.5" y="-565.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Is a choice or</text>
+<text text-anchor="middle" x="366.5" y="-551.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">implementation needed?</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="overview-edge3" class="edge">
+<title>b-&gt;c</title>
+<path fill="none" stroke="#476561" d="M366.5,-624.86C366.5,-619.13 366.5,-612.46 366.5,-605.66"/>
+<polygon fill="#476561" stroke="#476561" points="369.02,-605.48 366.5,-598.28 363.98,-605.48 369.02,-605.48"/>
+</g>
+<!-- d -->
+<g id="overview-node5" class="node">
+<title>d</title>
+<polygon fill="#eff6f5" stroke="#487170" points="376.5,-489 144.5,-489 144.5,-453 376.5,-453 376.5,-489"/>
+<text text-anchor="middle" x="260.5" y="-467.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">C. Compare admissible measures</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="overview-edge4" class="edge">
+<title>c-&gt;d</title>
+<path fill="none" stroke="#476561" d="M334.98,-534.54C319.58,-521.6 301.25,-506.22 286.63,-493.94"/>
+<polygon fill="#476561" stroke="#476561" points="288.16,-491.93 281.02,-489.23 284.92,-495.79 288.16,-491.93"/>
+<text text-anchor="middle" x="313.5" y="-505" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- j -->
+<g id="overview-node8" class="node">
+<title>j</title>
+<polygon fill="#e4edf8" stroke="#487170" points="510.69,-244 136.56,-244 40.31,-172 414.44,-172 510.69,-244"/>
+<text text-anchor="middle" x="275.5" y="-211.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">D. Check the conclusion against the assignment,</text>
+<text text-anchor="middle" x="275.5" y="-197.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">state its limits and the owner</text>
+</g>
+<!-- c&#45;&gt;j -->
+<g id="overview-edge5" class="edge">
+<title>c-&gt;j</title>
+<path fill="none" stroke="#476561" d="M392.09,-532.73C404.39,-516.24 416.5,-494.33 416.5,-472 416.5,-472 416.5,-472 416.5,-288 416.5,-271.96 409.47,-259.15 398.56,-248.92"/>
+<polygon fill="#476561" stroke="#476561" points="400.02,-246.85 392.9,-244.1 396.75,-250.69 400.02,-246.85"/>
+<text text-anchor="middle" x="426.5" y="-377.5" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- e -->
+<g id="overview-node6" class="node">
+<title>e</title>
+<polygon fill="#fff0cb" stroke="#487170" points="227.5,-416 76.5,-380 227.5,-344 378.5,-380 227.5,-416"/>
+<text text-anchor="middle" x="227.5" y="-383.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Are there the authority</text>
+<text text-anchor="middle" x="227.5" y="-369.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and conditions to start?</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="overview-edge6" class="edge">
+<title>d-&gt;e</title>
+<path fill="none" stroke="#476561" d="M254.14,-452.84C250.69,-443.55 246.29,-431.67 242.06,-420.26"/>
+<polygon fill="#476561" stroke="#476561" points="244.32,-419.12 239.45,-413.24 239.59,-420.87 244.32,-419.12"/>
+</g>
+<!-- f -->
+<g id="overview-node7" class="node">
+<title>f</title>
+<polygon fill="#eff6f5" stroke="#487170" points="237,-307 0,-307 0,-271 237,-271 237,-307"/>
+<text text-anchor="middle" x="118.5" y="-285.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">D. Carry out the step and observe</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="overview-edge7" class="edge">
+<title>e-&gt;f</title>
+<path fill="none" stroke="#476561" d="M194.2,-351.81C178.51,-339 160.03,-323.91 145.26,-311.85"/>
+<polygon fill="#476561" stroke="#476561" points="146.76,-309.82 139.59,-307.22 143.57,-313.73 146.76,-309.82"/>
+<text text-anchor="middle" x="173.5" y="-323" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- e&#45;&gt;j -->
+<g id="overview-edge8" class="edge">
+<title>e-&gt;j</title>
+<path fill="none" stroke="#476561" d="M236.87,-345.82C244.49,-318.83 255.29,-280.57 263.54,-251.36"/>
+<polygon fill="#476561" stroke="#476561" points="266.05,-251.76 265.58,-244.15 261.19,-250.39 266.05,-251.76"/>
+<text text-anchor="middle" x="314.5" y="-286.5" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No / training stage</text>
+</g>
+<!-- f&#45;&gt;j -->
+<g id="overview-edge9" class="edge">
+<title>f-&gt;j</title>
+<path fill="none" stroke="#476561" d="M152.57,-270.86C166.34,-263.93 182.84,-255.63 199.2,-247.39"/>
+<polygon fill="#476561" stroke="#476561" points="200.41,-249.61 205.71,-244.12 198.14,-245.1 200.41,-249.61"/>
+</g>
+<!-- t -->
+<g id="overview-node9" class="node">
+<title>t</title>
+<polygon fill="#fff0cb" stroke="#487170" points="407.5,-145 215.5,-109 407.5,-73 599.5,-109 407.5,-145"/>
+<text text-anchor="middle" x="407.5" y="-112.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Has a new decision</text>
+<text text-anchor="middle" x="407.5" y="-98.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">or state appeared?</text>
+</g>
+<!-- j&#45;&gt;t -->
+<g id="overview-edge10" class="edge">
+<title>j-&gt;t</title>
+<path fill="none" stroke="#476561" d="M323.16,-171.98C336.35,-162.29 350.6,-151.81 363.57,-142.28"/>
+<polygon fill="#476561" stroke="#476561" points="365.12,-144.27 369.43,-137.98 362.14,-140.21 365.12,-144.27"/>
+</g>
+<!-- t&#45;&gt;a -->
+<g id="overview-edge11" class="edge">
+<title>t-&gt;a</title>
+<path fill="none" stroke="#476561" d="M475.82,-132.28C508.03,-147.49 539.5,-171.45 539.5,-207 539.5,-644 539.5,-644 539.5,-644 539.5,-661.91 526.98,-675.01 511.44,-684.38"/>
+<polygon fill="#476561" stroke="#476561" points="510.17,-682.2 505.12,-687.91 512.63,-686.6 510.17,-682.2"/>
+<text text-anchor="middle" x="581" y="-432" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes, a new cycle</text>
+</g>
+<!-- z -->
+<g id="overview-node10" class="node">
+<title>z</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="407.5" cy="-18" rx="78.16" ry="18"/>
+<text text-anchor="middle" x="407.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">The cycle is complete</text>
+</g>
+<!-- t&#45;&gt;z -->
+<g id="overview-edge12" class="edge">
+<title>t-&gt;z</title>
+<path fill="none" stroke="#476561" d="M407.5,-72.82C407.5,-62.96 407.5,-52.45 407.5,-43.36"/>
+<polygon fill="#476561" stroke="#476561" points="410.02,-43.3 407.5,-36.1 404.98,-43.3 410.02,-43.3"/>
+<text text-anchor="middle" x="417.5" y="-52" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+</g>
+</svg><text x="24" y="1077.8579999999997" font-size="22" font-weight="bold">A–B. From the assignment to a link that can be checked</text><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="864.2365" height="1110.8079999999998" viewBox="0.00 0.00 751.51 965.92" role="img" aria-label="A–B. From the assignment to a link that can be checked" x="67.88175000000001" y="1089.8579999999997">
+<g id="discovery-graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 952.96)">
+<title>A–B. From the assignment to a link that can be checked</title>
+<polygon fill="white" stroke="transparent" points="-12.96,12.96 -12.96,-952.96 738.55,-952.96 738.55,12.96 -12.96,12.96"/>
+<!-- s -->
+<g id="discovery-node1" class="node">
+<title>s</title>
+<polygon fill="#e4edf8" stroke="#487170" points="725.71,-940 358.67,-940 264.25,-904 631.29,-904 725.71,-940"/>
+<text text-anchor="middle" x="494.98" y="-918.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">A. Assignment and initial information</text>
+</g>
+<!-- a -->
+<g id="discovery-node2" class="node">
+<title>a</title>
+<polygon fill="#eff6f5" stroke="#487170" points="652.48,-877 337.48,-877 337.48,-841 652.48,-841 652.48,-877"/>
+<text text-anchor="middle" x="494.98" y="-862.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Define the level, stage and result.</text>
+<text text-anchor="middle" x="494.98" y="-848.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Write down the usual course before any hints</text>
+</g>
+<!-- s&#45;&gt;a -->
+<g id="discovery-edge1" class="edge">
+<title>s-&gt;a</title>
+<path fill="none" stroke="#476561" d="M494.98,-903.68C494.98,-897.71 494.98,-890.9 494.98,-884.46"/>
+<polygon fill="#476561" stroke="#476561" points="497.5,-884.35 494.98,-877.15 492.46,-884.35 497.5,-884.35"/>
+</g>
+<!-- b -->
+<g id="discovery-node3" class="node">
+<title>b</title>
+<polygon fill="#eff6f5" stroke="#487170" points="649.48,-814 340.48,-814 340.48,-778 649.48,-778 649.48,-814"/>
+<text text-anchor="middle" x="494.98" y="-792.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Assignment gates and sufficiency conditions</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="discovery-edge2" class="edge">
+<title>a-&gt;b</title>
+<path fill="none" stroke="#476561" d="M494.98,-840.68C494.98,-834.71 494.98,-827.9 494.98,-821.46"/>
+<polygon fill="#476561" stroke="#476561" points="497.5,-821.35 494.98,-814.15 492.46,-821.35 497.5,-821.35"/>
+</g>
+<!-- c -->
+<g id="discovery-node4" class="node">
+<title>c</title>
+<polygon fill="#eff6f5" stroke="#487170" points="670.98,-751 318.98,-751 318.98,-715 670.98,-715 670.98,-751"/>
+<text text-anchor="middle" x="494.98" y="-736.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">1a, pass 1. What happens in sequence</text>
+<text text-anchor="middle" x="494.98" y="-722.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and what changes at the same time?</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="discovery-edge3" class="edge">
+<title>b-&gt;c</title>
+<path fill="none" stroke="#476561" d="M494.98,-777.68C494.98,-771.71 494.98,-764.9 494.98,-758.46"/>
+<polygon fill="#476561" stroke="#476561" points="497.5,-758.35 494.98,-751.15 492.46,-758.35 497.5,-758.35"/>
+</g>
+<!-- d -->
+<g id="discovery-node5" class="node">
+<title>d</title>
+<polygon fill="#eff6f5" stroke="#487170" points="646.98,-688 342.98,-688 342.98,-652 646.98,-652 646.98,-688"/>
+<text text-anchor="middle" x="494.98" y="-673.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">2–3. Separate facts from assumptions.</text>
+<text text-anchor="middle" x="494.98" y="-659.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Single out the disputed transition</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="discovery-edge4" class="edge">
+<title>c-&gt;d</title>
+<path fill="none" stroke="#476561" d="M494.98,-714.68C494.98,-708.71 494.98,-701.9 494.98,-695.46"/>
+<polygon fill="#476561" stroke="#476561" points="497.5,-695.35 494.98,-688.15 492.46,-695.35 497.5,-695.35"/>
+</g>
+<!-- e -->
+<g id="discovery-node6" class="node">
+<title>e</title>
+<polygon fill="#fff0cb" stroke="#487170" points="494.98,-625 346.98,-589 494.98,-553 642.98,-589 494.98,-625"/>
+<text text-anchor="middle" x="494.98" y="-592.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Are the facts or the standard</text>
+<text text-anchor="middle" x="494.98" y="-578.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">already sufficient?</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="discovery-edge5" class="edge">
+<title>d-&gt;e</title>
+<path fill="none" stroke="#476561" d="M494.98,-651.86C494.98,-646.13 494.98,-639.46 494.98,-632.66"/>
+<polygon fill="#476561" stroke="#476561" points="497.5,-632.48 494.98,-625.28 492.46,-632.48 497.5,-632.48"/>
+</g>
+<!-- f -->
+<g id="discovery-node7" class="node">
+<title>f</title>
+<polygon fill="#eff6f5" stroke="#487170" points="517.48,-516 224.48,-516 224.48,-480 517.48,-480 517.48,-516"/>
+<text text-anchor="middle" x="370.98" y="-501.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">4–5. Compare the versions.</text>
+<text text-anchor="middle" x="370.98" y="-487.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Choose the observation that tells them apart</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="discovery-edge7" class="edge">
+<title>e-&gt;f</title>
+<path fill="none" stroke="#476561" d="M458.45,-561.78C440.12,-548.63 418.21,-532.9 400.9,-520.47"/>
+<polygon fill="#476561" stroke="#476561" points="402.06,-518.21 394.74,-516.05 399.12,-522.3 402.06,-518.21"/>
+<text text-anchor="middle" x="434.98" y="-532" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- x -->
+<g id="discovery-node13" class="node">
+<title>x</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="423.98" cy="-18" rx="232.41" ry="18"/>
+<text text-anchor="middle" x="423.98" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Pass the explanation to C or to the final check</text>
+</g>
+<!-- e&#45;&gt;x -->
+<g id="discovery-edge6" class="edge">
+<title>e-&gt;x</title>
+<path fill="none" stroke="#476561" d="M539.75,-563.82C561.49,-548.54 582.98,-526.49 582.98,-499 582.98,-499 582.98,-499 582.98,-80 582.98,-62.05 547.2,-47.4 509.58,-36.96"/>
+<polygon fill="#476561" stroke="#476561" points="510.16,-34.51 502.55,-35.06 508.84,-39.37 510.16,-34.51"/>
+<text text-anchor="middle" x="589.98" y="-297" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- g -->
+<g id="discovery-node8" class="node">
+<title>g</title>
+<polygon fill="#eff6f5" stroke="#487170" points="440.48,-453 141.48,-453 141.48,-417 440.48,-417 440.48,-453"/>
+<text text-anchor="middle" x="290.98" y="-438.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">1a, pass 2. Put a precise question.</text>
+<text text-anchor="middle" x="290.98" y="-424.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Choose the method and who carries it out</text>
+</g>
+<!-- f&#45;&gt;g -->
+<g id="discovery-edge8" class="edge">
+<title>f-&gt;g</title>
+<path fill="none" stroke="#476561" d="M348.27,-479.68C339.24,-472.8 328.76,-464.81 319.25,-457.55"/>
+<polygon fill="#476561" stroke="#476561" points="320.72,-455.51 313.47,-453.15 317.67,-459.52 320.72,-455.51"/>
+</g>
+<!-- h -->
+<g id="discovery-node9" class="node">
+<title>h</title>
+<polygon fill="#fff0cb" stroke="#487170" points="290.98,-390 98.98,-354 290.98,-318 482.98,-354 290.98,-390"/>
+<text text-anchor="middle" x="290.98" y="-357.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Is the evidence available</text>
+<text text-anchor="middle" x="290.98" y="-343.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">within the time of this stage?</text>
+</g>
+<!-- g&#45;&gt;h -->
+<g id="discovery-edge9" class="edge">
+<title>g-&gt;h</title>
+<path fill="none" stroke="#476561" d="M290.98,-416.86C290.98,-411.13 290.98,-404.46 290.98,-397.66"/>
+<polygon fill="#476561" stroke="#476561" points="293.5,-397.48 290.98,-390.28 288.46,-397.48 293.5,-397.48"/>
+</g>
+<!-- i -->
+<g id="discovery-node10" class="node">
+<title>i</title>
+<polygon fill="#e4edf8" stroke="#487170" points="514.96,-281 115.71,-281 13,-245 412.25,-245 514.96,-281"/>
+<text text-anchor="middle" x="263.98" y="-259.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Get the answer, its source and conditions</text>
+</g>
+<!-- h&#45;&gt;i -->
+<g id="discovery-edge10" class="edge">
+<title>h-&gt;i</title>
+<path fill="none" stroke="#476561" d="M280.93,-319.86C277.77,-309.46 274.35,-298.18 271.41,-288.49"/>
+<polygon fill="#476561" stroke="#476561" points="273.77,-287.6 269.27,-281.44 268.95,-289.06 273.77,-287.6"/>
+<text text-anchor="middle" x="281.98" y="-297" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- k -->
+<g id="discovery-node12" class="node">
+<title>k</title>
+<polygon fill="#eff6f5" stroke="#487170" points="553.48,-99 294.48,-99 294.48,-63 553.48,-63 553.48,-99"/>
+<text text-anchor="middle" x="423.98" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Write the gap, conditional conclusion</text>
+<text text-anchor="middle" x="423.98" y="-70.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and the consequence for the decision</text>
+</g>
+<!-- h&#45;&gt;k -->
+<g id="discovery-edge11" class="edge">
+<title>h-&gt;k</title>
+<path fill="none" stroke="#476561" d="M385.31,-335.64C442.2,-323.04 506.89,-304.17 523.98,-281 534.87,-266.24 553.9,-158.91 517.98,-112 515.69,-109.01 513.1,-106.32 510.29,-103.88"/>
+<polygon fill="#476561" stroke="#476561" points="511.45,-101.61 504.2,-99.25 508.4,-105.62 511.45,-101.61"/>
+<text text-anchor="middle" x="546.98" y="-224" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- j -->
+<g id="discovery-node11" class="node">
+<title>j</title>
+<polygon fill="#fff0cb" stroke="#487170" points="261.98,-208 110.98,-172 261.98,-136 412.98,-172 261.98,-208"/>
+<text text-anchor="middle" x="261.98" y="-175.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Does the answer relate</text>
+<text text-anchor="middle" x="261.98" y="-161.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">to our question?</text>
+</g>
+<!-- i&#45;&gt;j -->
+<g id="discovery-edge12" class="edge">
+<title>i-&gt;j</title>
+<path fill="none" stroke="#476561" d="M263.59,-244.84C263.41,-236.47 263.17,-225.98 262.94,-215.64"/>
+<polygon fill="#476561" stroke="#476561" points="265.45,-215.3 262.77,-208.16 260.41,-215.41 265.45,-215.3"/>
+</g>
+<!-- j&#45;&gt;g -->
+<g id="discovery-edge14" class="edge">
+<title>j-&gt;g</title>
+<path fill="none" stroke="#476561" d="M141.13,-179.33C63.68,-189.61 -18.48,-215.68 3.98,-281 23.95,-339.1 36.98,-357.29 88.98,-390 105.9,-400.64 125.01,-408.74 144.57,-414.89"/>
+<polygon fill="#476561" stroke="#476561" points="143.88,-417.31 151.5,-416.98 145.34,-412.49 143.88,-417.31"/>
+<text text-anchor="middle" x="85.98" y="-297" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No, clarification is feasible</text>
+</g>
+<!-- j&#45;&gt;k -->
+<g id="discovery-edge15" class="edge">
+<title>j-&gt;k</title>
+<path fill="none" stroke="#476561" d="M306.68,-146.44C331.76,-132.66 362.7,-115.67 386.5,-102.59"/>
+<polygon fill="#476561" stroke="#476561" points="387.92,-104.69 393.02,-99.01 385.49,-100.27 387.92,-104.69"/>
+<text text-anchor="middle" x="439.98" y="-115" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No, clarification is unavailable</text>
+</g>
+<!-- j&#45;&gt;x -->
+<g id="discovery-edge13" class="edge">
+<title>j-&gt;x</title>
+<path fill="none" stroke="#476561" d="M255.56,-137.12C253.15,-113.76 254.27,-83.37 270.98,-63 280.16,-51.81 291.99,-43.35 304.99,-36.99"/>
+<polygon fill="#476561" stroke="#476561" points="306.39,-39.12 311.9,-33.84 304.3,-34.53 306.39,-39.12"/>
+<text text-anchor="middle" x="277.98" y="-78.5" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- k&#45;&gt;x -->
+<g id="discovery-edge16" class="edge">
+<title>k-&gt;x</title>
+<path fill="none" stroke="#476561" d="M423.98,-62.68C423.98,-56.71 423.98,-49.9 423.98,-43.46"/>
+<polygon fill="#476561" stroke="#476561" points="426.5,-43.35 423.98,-36.15 421.46,-43.35 426.5,-43.35"/>
+</g>
+</g>
+</svg><text x="24" y="2263.6659999999993" font-size="22" font-weight="bold">C. From causes to a choice</text><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="950.0" height="808.0784080784081" viewBox="0.00 0.00 942.76 801.92" role="img" aria-label="C. From causes to a choice" x="25.0" y="2275.6659999999993">
+<g id="choice-graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 788.96)">
+<title>C. From causes to a choice</title>
+<polygon fill="white" stroke="transparent" points="-12.96,12.96 -12.96,-788.96 929.8,-788.96 929.8,12.96 -12.96,12.96"/>
+<!-- s -->
+<g id="choice-node1" class="node">
+<title>s</title>
+<polygon fill="#e4edf8" stroke="#487170" points="733.36,-776 326.54,-776 221.88,-740 628.71,-740 733.36,-776"/>
+<text text-anchor="middle" x="477.62" y="-754.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Explanations, gaps and constraints</text>
+</g>
+<!-- a -->
+<g id="choice-node2" class="node">
+<title>a</title>
+<polygon fill="#eff6f5" stroke="#487170" points="626.62,-713 328.62,-713 328.62,-677 626.62,-677 626.62,-713"/>
+<text text-anchor="middle" x="477.62" y="-698.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">5–6. For every measure name the link</text>
+<text text-anchor="middle" x="477.62" y="-684.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">it changes, and the residual risk</text>
+</g>
+<!-- s&#45;&gt;a -->
+<g id="choice-edge1" class="edge">
+<title>s-&gt;a</title>
+<path fill="none" stroke="#476561" d="M477.62,-739.68C477.62,-733.71 477.62,-726.9 477.62,-720.46"/>
+<polygon fill="#476561" stroke="#476561" points="480.14,-720.35 477.62,-713.15 475.1,-720.35 480.14,-720.35"/>
+</g>
+<!-- b -->
+<g id="choice-node3" class="node">
+<title>b</title>
+<polygon fill="#eff6f5" stroke="#487170" points="638.12,-650 317.12,-650 317.12,-614 638.12,-614 638.12,-650"/>
+<text text-anchor="middle" x="477.62" y="-635.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Compare leaving things as they are, the usual</text>
+<text text-anchor="middle" x="477.62" y="-621.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">option and other feasible options</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="choice-edge2" class="edge">
+<title>a-&gt;b</title>
+<path fill="none" stroke="#476561" d="M477.62,-676.68C477.62,-670.71 477.62,-663.9 477.62,-657.46"/>
+<polygon fill="#476561" stroke="#476561" points="480.14,-657.35 477.62,-650.15 475.1,-657.35 480.14,-657.35"/>
+</g>
+<!-- c -->
+<g id="choice-node4" class="node">
+<title>c</title>
+<polygon fill="#eff6f5" stroke="#487170" points="638.62,-587 316.62,-587 316.62,-551 638.62,-551 638.62,-587"/>
+<text text-anchor="middle" x="477.62" y="-572.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Clarify the owner's mandatory conditions</text>
+<text text-anchor="middle" x="477.62" y="-558.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and the acceptable compromises</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="choice-edge3" class="edge">
+<title>b-&gt;c</title>
+<path fill="none" stroke="#476561" d="M477.62,-613.68C477.62,-607.71 477.62,-600.9 477.62,-594.46"/>
+<polygon fill="#476561" stroke="#476561" points="480.14,-594.35 477.62,-587.15 475.1,-594.35 480.14,-594.35"/>
+</g>
+<!-- d -->
+<g id="choice-node5" class="node">
+<title>d</title>
+<polygon fill="#fff0cb" stroke="#487170" points="477.62,-524 293.57,-506 477.62,-488 661.67,-506 477.62,-524"/>
+<text text-anchor="middle" x="477.62" y="-502.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Is there an admissible option?</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="choice-edge4" class="edge">
+<title>c-&gt;d</title>
+<path fill="none" stroke="#476561" d="M477.62,-550.68C477.62,-544.71 477.62,-537.9 477.62,-531.46"/>
+<polygon fill="#476561" stroke="#476561" points="480.14,-531.35 477.62,-524.15 475.1,-531.35 480.14,-531.35"/>
+</g>
+<!-- e -->
+<g id="choice-node6" class="node">
+<title>e</title>
+<polygon fill="#eff6f5" stroke="#487170" points="485.12,-451 166.12,-451 166.12,-415 485.12,-415 485.12,-451"/>
+<text text-anchor="middle" x="325.62" y="-436.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">7. Check scenarios, costs, thresholds.</text>
+<text text-anchor="middle" x="325.62" y="-422.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Open the form of calculation if needed</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="choice-edge5" class="edge">
+<title>d-&gt;e</title>
+<path fill="none" stroke="#476561" d="M447.23,-490.8C424.72,-480.29 393.75,-465.82 368.69,-454.12"/>
+<polygon fill="#476561" stroke="#476561" points="369.72,-451.82 362.13,-451.05 367.58,-456.38 369.72,-451.82"/>
+<text text-anchor="middle" x="417.62" y="-467" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- k -->
+<g id="choice-node10" class="node">
+<title>k</title>
+<polygon fill="#e4edf8" stroke="#487170" points="917.06,-402 458.22,-402 340.19,-330 799.02,-330 917.06,-402"/>
+<text text-anchor="middle" x="628.62" y="-369.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Stop the choice. Clarify the conditions</text>
+<text text-anchor="middle" x="628.62" y="-355.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">with the owner or change the options</text>
+</g>
+<!-- d&#45;&gt;k -->
+<g id="choice-edge6" class="edge">
+<title>d-&gt;k</title>
+<path fill="none" stroke="#476561" d="M494.65,-489.44C516.29,-469.66 554.44,-434.8 584.5,-407.32"/>
+<polygon fill="#476561" stroke="#476561" points="586.4,-409 590.02,-402.28 583,-405.28 586.4,-409"/>
+<text text-anchor="middle" x="531.62" y="-467" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- f -->
+<g id="choice-node7" class="node">
+<title>f</title>
+<polygon fill="#fff0cb" stroke="#487170" points="365.62,-317 170.62,-281 365.62,-245 560.62,-281 365.62,-317"/>
+<text text-anchor="middle" x="365.62" y="-284.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Can what remains unknown</text>
+<text text-anchor="middle" x="365.62" y="-270.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">change the choice?</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="choice-edge8" class="edge">
+<title>e-&gt;f</title>
+<path fill="none" stroke="#476561" d="M326.1,-414.98C327.1,-394.38 330.17,-358.88 339.62,-330 340.69,-326.74 341.98,-323.44 343.4,-320.18"/>
+<polygon fill="#476561" stroke="#476561" points="345.72,-321.15 346.48,-313.56 341.15,-319.02 345.72,-321.15"/>
+</g>
+<!-- g -->
+<g id="choice-node8" class="node">
+<title>g</title>
+<polygon fill="#eff6f5" stroke="#487170" points="327.62,-208 17.62,-208 17.62,-172 327.62,-172 327.62,-208"/>
+<text text-anchor="middle" x="172.62" y="-193.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">7a. Clarify the link that matters</text>
+<text text-anchor="middle" x="172.62" y="-179.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">or run an agreed small trial</text>
+</g>
+<!-- f&#45;&gt;g -->
+<g id="choice-edge9" class="edge">
+<title>f-&gt;g</title>
+<path fill="none" stroke="#476561" d="M288,-259.22C266.49,-252.02 243.59,-242.95 223.62,-232 214.25,-226.86 204.89,-219.97 196.79,-213.3"/>
+<polygon fill="#476561" stroke="#476561" points="197.98,-211.01 190.86,-208.28 194.72,-214.86 197.98,-211.01"/>
+<text text-anchor="middle" x="287.62" y="-224" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes, the check is justified</text>
+</g>
+<!-- h -->
+<g id="choice-node9" class="node">
+<title>h</title>
+<polygon fill="#e4edf8" stroke="#487170" points="599.37,-135 122.54,-135 -0.12,-63 476.7,-63 599.37,-135"/>
+<text text-anchor="middle" x="299.62" y="-102.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">8–8a. The choice and its ground. Who decides,</text>
+<text text-anchor="middle" x="299.62" y="-88.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">who bears the cost, who sees the result</text>
+</g>
+<!-- f&#45;&gt;h -->
+<g id="choice-edge12" class="edge">
+<title>f-&gt;h</title>
+<path fill="none" stroke="#476561" d="M368.43,-245.33C369.2,-217.57 366.88,-178.37 351.62,-148 350.42,-145.61 349.05,-143.28 347.54,-141.01"/>
+<polygon fill="#476561" stroke="#476561" points="349.55,-139.49 343.26,-135.18 345.49,-142.47 349.55,-139.49"/>
+<text text-anchor="middle" x="428.62" y="-187.5" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No / no answer available</text>
+</g>
+<!-- g&#45;&gt;e -->
+<g id="choice-edge10" class="edge">
+<title>g-&gt;e</title>
+<path fill="none" stroke="#476561" d="M78.16,-208.04C58.72,-216.03 40.56,-227.77 28.62,-245 10.39,-271.3 10.54,-290.6 28.62,-317 64.28,-369.05 127.16,-397.55 185.91,-413.15"/>
+<polygon fill="#476561" stroke="#476561" points="185.45,-415.63 193.05,-414.99 186.71,-410.75 185.45,-415.63"/>
+<text text-anchor="middle" x="95.12" y="-278.5" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">New data received</text>
+</g>
+<!-- g&#45;&gt;h -->
+<g id="choice-edge11" class="edge">
+<title>g-&gt;h</title>
+<path fill="none" stroke="#476561" d="M180.65,-171.85C185.07,-163.82 191.17,-154.59 198.62,-148 202.06,-144.96 205.72,-142.07 209.53,-139.33"/>
+<polygon fill="#476561" stroke="#476561" points="211.12,-141.3 215.65,-135.15 208.28,-137.14 211.12,-141.3"/>
+<text text-anchor="middle" x="275.12" y="-151" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Deadline passed: conditional result</text>
+</g>
+<!-- z -->
+<g id="choice-node11" class="node">
+<title>z</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="463.62" cy="-18" rx="207.38" ry="18"/>
+<text text-anchor="middle" x="463.62" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">To carrying out or concluding this stage</text>
+</g>
+<!-- h&#45;&gt;z -->
+<g id="choice-edge13" class="edge">
+<title>h-&gt;z</title>
+<path fill="none" stroke="#476561" d="M372.51,-62.89C389.42,-54.74 406.86,-46.34 421.9,-39.1"/>
+<polygon fill="#476561" stroke="#476561" points="423.23,-41.25 428.63,-35.86 421.04,-36.71 423.23,-41.25"/>
+</g>
+<!-- k&#45;&gt;z -->
+<g id="choice-edge7" class="edge">
+<title>k-&gt;z</title>
+<path fill="none" stroke="#476561" d="M628.62,-329.96C628.62,-302.17 628.62,-262.35 628.62,-227.5 628.62,-227.5 628.62,-227.5 628.62,-98 628.62,-66.55 603.94,-47.61 573.67,-36.21"/>
+<polygon fill="#476561" stroke="#476561" points="574.34,-33.78 566.71,-33.75 572.66,-38.53 574.34,-33.78"/>
+</g>
+</g>
+</svg><text x="24" y="3146.744408078407" font-size="22" font-weight="bold">D. Carrying out, report and the next cycle</text><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="950.0" height="726.3867103949808" viewBox="0.00 0.00 1332.47 1018.83" role="img" aria-label="D. Carrying out, report and the next cycle" x="25.0" y="3158.744408078407">
+<g id="review-graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 1005.87)">
+<title>D. Carrying out, report and the next cycle</title>
+<polygon fill="white" stroke="transparent" points="-12.96,12.96 -12.96,-1005.87 1319.51,-1005.87 1319.51,12.96 -12.96,12.96"/>
+<!-- s -->
+<g id="review-node1" class="node">
+<title>s</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="881.27" cy="-974.91" rx="150.18" ry="18"/>
+<text text-anchor="middle" x="881.27" y="-971.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">A choice or a ready explanation</text>
+</g>
+<!-- a -->
+<g id="review-node2" class="node">
+<title>a</title>
+<polygon fill="#fff0cb" stroke="#487170" points="881.27,-929.91 656.27,-893.91 881.27,-857.91 1106.27,-893.91 881.27,-929.91"/>
+<text text-anchor="middle" x="881.27" y="-897.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Is carrying out part of the stage</text>
+<text text-anchor="middle" x="881.27" y="-883.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and permitted?</text>
+</g>
+<!-- s&#45;&gt;a -->
+<g id="review-edge1" class="edge">
+<title>s-&gt;a</title>
+<path fill="none" stroke="#476561" d="M881.27,-956.77C881.27,-951.04 881.27,-944.37 881.27,-937.57"/>
+<polygon fill="#476561" stroke="#476561" points="883.79,-937.39 881.27,-930.19 878.75,-937.39 883.79,-937.39"/>
+</g>
+<!-- b -->
+<g id="review-node3" class="node">
+<title>b</title>
+<polygon fill="#eff6f5" stroke="#487170" points="944.77,-820.91 613.77,-820.91 613.77,-784.91 944.77,-784.91 944.77,-820.91"/>
+<text text-anchor="middle" x="779.27" y="-806.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">9. Set the step, deadline, resource, observation</text>
+<text text-anchor="middle" x="779.27" y="-792.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and who is responsible for stopping</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="review-edge2" class="edge">
+<title>a-&gt;b</title>
+<path fill="none" stroke="#476561" d="M847.31,-863.28C833.34,-851.09 817.44,-837.21 804.53,-825.95"/>
+<polygon fill="#476561" stroke="#476561" points="805.9,-823.8 798.82,-820.97 802.59,-827.6 805.9,-823.8"/>
+<text text-anchor="middle" x="830.27" y="-836.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- g -->
+<g id="review-node8" class="node">
+<title>g</title>
+<polygon fill="#e4edf8" stroke="#487170" points="1306.33,-466.91 755.84,-466.91 614.22,-394.91 1164.71,-394.91 1306.33,-466.91"/>
+<text text-anchor="middle" x="960.27" y="-434.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">State what is still open, the date or event</text>
+<text text-anchor="middle" x="960.27" y="-420.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">of the check and who is responsible</text>
+</g>
+<!-- a&#45;&gt;g -->
+<g id="review-edge3" class="edge">
+<title>a-&gt;g</title>
+<path fill="none" stroke="#476561" d="M936.29,-866.66C958.63,-851.88 979.27,-830.92 979.27,-803.91 979.27,-803.91 979.27,-803.91 979.27,-538.91 979.27,-517.5 975.54,-494.04 971.38,-474.56"/>
+<polygon fill="#476561" stroke="#476561" points="973.79,-473.78 969.77,-467.3 968.87,-474.87 973.79,-473.78"/>
+<text text-anchor="middle" x="989.27" y="-664.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- c -->
+<g id="review-node4" class="node">
+<title>c</title>
+<polygon fill="#fff0cb" stroke="#487170" points="765.27,-757.91 580.27,-721.91 765.27,-685.91 950.27,-721.91 765.27,-757.91"/>
+<text text-anchor="middle" x="765.27" y="-725.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Can the plan be carried out,</text>
+<text text-anchor="middle" x="765.27" y="-711.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and can it be stopped?</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="review-edge4" class="edge">
+<title>b-&gt;c</title>
+<path fill="none" stroke="#476561" d="M776.24,-784.77C775.15,-778.64 773.88,-771.45 772.59,-764.17"/>
+<polygon fill="#476561" stroke="#476561" points="775.04,-763.56 771.3,-756.91 770.07,-764.43 775.04,-763.56"/>
+</g>
+<!-- d -->
+<g id="review-node5" class="node">
+<title>d</title>
+<polygon fill="#eff6f5" stroke="#487170" points="896.27,-648.91 582.27,-648.91 582.27,-612.91 896.27,-612.91 896.27,-648.91"/>
+<text text-anchor="middle" x="739.27" y="-634.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Carry out. Record the actual scope,</text>
+<text text-anchor="middle" x="739.27" y="-620.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">deviations and the participants' reaction</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="review-edge5" class="edge">
+<title>c-&gt;d</title>
+<path fill="none" stroke="#476561" d="M755.59,-687.77C752.56,-677.37 749.26,-666.09 746.43,-656.4"/>
+<polygon fill="#476561" stroke="#476561" points="748.81,-655.55 744.37,-649.35 743.97,-656.97 748.81,-655.55"/>
+<text text-anchor="middle" x="757.27" y="-664.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- c&#45;&gt;g -->
+<g id="review-edge6" class="edge">
+<title>c-&gt;g</title>
+<path fill="none" stroke="#476561" d="M834.74,-699.38C860.61,-688.14 888.07,-671.83 906.27,-648.91 946.5,-598.27 957.24,-521.65 959.84,-474.3"/>
+<polygon fill="#476561" stroke="#476561" points="962.36,-474.27 960.18,-466.96 957.32,-474.03 962.36,-474.27"/>
+<text text-anchor="middle" x="947.27" y="-591.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- e -->
+<g id="review-node6" class="node">
+<title>e</title>
+<polygon fill="#fff0cb" stroke="#487170" points="694.27,-575.91 477.27,-539.91 694.27,-503.91 911.27,-539.91 694.27,-575.91"/>
+<text text-anchor="middle" x="694.27" y="-543.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Has the date come, and are there</text>
+<text text-anchor="middle" x="694.27" y="-529.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">enough observations?</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="review-edge7" class="edge">
+<title>d-&gt;e</title>
+<path fill="none" stroke="#476561" d="M730.6,-612.75C725.9,-603.46 719.89,-591.58 714.12,-580.16"/>
+<polygon fill="#476561" stroke="#476561" points="716.26,-578.8 710.76,-573.52 711.76,-581.08 716.26,-578.8"/>
+</g>
+<!-- f -->
+<g id="review-node7" class="node">
+<title>f</title>
+<polygon fill="#eff6f5" stroke="#487170" points="595.27,-448.91 271.27,-448.91 271.27,-412.91 595.27,-412.91 595.27,-448.91"/>
+<text text-anchor="middle" x="433.27" y="-434.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">10. Compare the fact with the forecast.</text>
+<text text-anchor="middle" x="433.27" y="-420.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">To conclude on influence, use a baseline</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="review-edge8" class="edge">
+<title>e-&gt;f</title>
+<path fill="none" stroke="#476561" d="M633.41,-513.96C587.23,-495.03 524.59,-469.35 481.76,-451.79"/>
+<polygon fill="#476561" stroke="#476561" points="482.68,-449.44 475.07,-449.04 480.77,-454.11 482.68,-449.44"/>
+<text text-anchor="middle" x="579.27" y="-482.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- e&#45;&gt;g -->
+<g id="review-edge9" class="edge">
+<title>e-&gt;g</title>
+<path fill="none" stroke="#476561" d="M737.72,-511.01C755.67,-500.29 776.99,-488.57 797.27,-479.91 805.81,-476.27 814.72,-472.79 823.77,-469.5"/>
+<polygon fill="#476561" stroke="#476561" points="824.78,-471.82 830.71,-467.02 823.09,-467.07 824.78,-471.82"/>
+<text text-anchor="middle" x="861.77" y="-482.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Too early / too little data</text>
+</g>
+<!-- h -->
+<g id="review-node9" class="node">
+<title>h</title>
+<polygon fill="#e4edf8" stroke="#487170" points="1015.41,-367.91 507.73,-367.91 377.13,-295.91 884.81,-295.91 1015.41,-367.91"/>
+<text text-anchor="middle" x="696.27" y="-335.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Conclusion. Prepared / carried out /</text>
+<text text-anchor="middle" x="696.27" y="-321.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">observed / next decision</text>
+</g>
+<!-- f&#45;&gt;h -->
+<g id="review-edge10" class="edge">
+<title>f-&gt;h</title>
+<path fill="none" stroke="#476561" d="M479.39,-412.9C511.14,-401.19 554.59,-385.17 594.27,-370.53"/>
+<polygon fill="#476561" stroke="#476561" points="595.23,-372.86 601.11,-368.01 593.49,-368.14 595.23,-372.86"/>
+</g>
+<!-- g&#45;&gt;h -->
+<g id="review-edge11" class="edge">
+<title>g-&gt;h</title>
+<path fill="none" stroke="#476561" d="M864.96,-394.89C843.51,-387.01 820.65,-378.61 798.9,-370.62"/>
+<polygon fill="#476561" stroke="#476561" points="799.51,-368.16 791.89,-368.04 797.78,-372.89 799.51,-368.16"/>
+</g>
+<!-- i -->
+<g id="review-node10" class="node">
+<title>i</title>
+<polygon fill="#fff0cb" stroke="#487170" points="568.27,-268.91 350.27,-232.91 568.27,-196.91 786.27,-232.91 568.27,-268.91"/>
+<text text-anchor="middle" x="568.27" y="-236.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Does the conclusion answer the original</text>
+<text text-anchor="middle" x="568.27" y="-222.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">gates within the same limits?</text>
+</g>
+<!-- h&#45;&gt;i -->
+<g id="review-edge12" class="edge">
+<title>h-&gt;i</title>
+<path fill="none" stroke="#476561" d="M650.06,-295.89C637.76,-286.57 624.49,-276.52 612.31,-267.28"/>
+<polygon fill="#476561" stroke="#476561" points="613.68,-265.16 606.42,-262.82 610.63,-269.17 613.68,-265.16"/>
+</g>
+<!-- j -->
+<g id="review-node11" class="node">
+<title>j</title>
+<polygon fill="#eff6f5" stroke="#487170" points="985.77,-141.91 662.77,-141.91 662.77,-105.91 985.77,-105.91 985.77,-141.91"/>
+<text text-anchor="middle" x="824.27" y="-127.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Refine the conclusion or return the question</text>
+<text text-anchor="middle" x="824.27" y="-113.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">to whoever did it. Record assignment changes</text>
+</g>
+<!-- i&#45;&gt;j -->
+<g id="review-edge13" class="edge">
+<title>i-&gt;j</title>
+<path fill="none" stroke="#476561" d="M639.46,-208.56C660.53,-201.17 683.5,-192.65 704.27,-183.91 731.93,-172.28 762.25,-157.35 785.49,-145.43"/>
+<polygon fill="#476561" stroke="#476561" points="786.91,-147.53 792.16,-141.99 784.6,-143.05 786.91,-147.53"/>
+<text text-anchor="middle" x="738.27" y="-175.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- t -->
+<g id="review-node12" class="node">
+<title>t</title>
+<polygon fill="#fff0cb" stroke="#487170" points="454.27,-159.91 265.27,-123.91 454.27,-87.91 643.27,-123.91 454.27,-159.91"/>
+<text text-anchor="middle" x="454.27" y="-127.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Does the new information change</text>
+<text text-anchor="middle" x="454.27" y="-113.51" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">the next step?</text>
+</g>
+<!-- i&#45;&gt;t -->
+<g id="review-edge15" class="edge">
+<title>i-&gt;t</title>
+<path fill="none" stroke="#476561" d="M536.52,-202.11C522.32,-188.78 505.5,-172.99 490.78,-159.18"/>
+<polygon fill="#476561" stroke="#476561" points="492.44,-157.28 485.47,-154.19 488.99,-160.95 492.44,-157.28"/>
+<text text-anchor="middle" x="607.77" y="-175.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes, including a justified gap</text>
+</g>
+<!-- j&#45;&gt;h -->
+<g id="review-edge14" class="edge">
+<title>j-&gt;h</title>
+<path fill="none" stroke="#476561" d="M825.16,-142.11C825.79,-170.94 823.32,-229.71 796.27,-268.91 790.48,-277.31 783.13,-284.8 775.07,-291.4"/>
+<polygon fill="#476561" stroke="#476561" points="773.51,-289.42 769.38,-295.83 776.61,-293.4 773.51,-289.42"/>
+<text text-anchor="middle" x="866.77" y="-230.41" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">After clarification</text>
+</g>
+<!-- k -->
+<g id="review-node13" class="node">
+<title>k</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="226.27" cy="-25.46" rx="226.05" ry="25.41"/>
+<text text-anchor="middle" x="226.27" y="-29.06" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">New cycle: a cause goes to B, conditions to C,</text>
+<text text-anchor="middle" x="226.27" y="-15.06" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">carrying out to D; a new problem goes to A</text>
+</g>
+<!-- t&#45;&gt;k -->
+<g id="review-edge16" class="edge">
+<title>t-&gt;k</title>
+<path fill="none" stroke="#476561" d="M397.03,-98.7C364.14,-84.78 322.78,-67.28 289,-52.99"/>
+<polygon fill="#476561" stroke="#476561" points="289.97,-50.66 282.35,-50.18 288,-55.31 289.97,-50.66"/>
+<text text-anchor="middle" x="347.27" y="-66.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- z -->
+<g id="review-node14" class="node">
+<title>z</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="682.27" cy="-25.46" rx="210.96" ry="18"/>
+<text text-anchor="middle" x="682.27" y="-22.06" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Finish or wait for the set event</text>
+</g>
+<!-- t&#45;&gt;z -->
+<g id="review-edge17" class="edge">
+<title>t-&gt;z</title>
+<path fill="none" stroke="#476561" d="M511.51,-98.7C549.85,-82.48 599.68,-61.4 635.61,-46.2"/>
+<polygon fill="#476561" stroke="#476561" points="636.95,-48.36 642.6,-43.24 634.99,-43.72 636.95,-48.36"/>
+<text text-anchor="middle" x="599.27" y="-66.91" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+</g>
+</svg><text x="24" y="3948.1311184733877" font-size="22" font-weight="bold">When to open a wheel, a loop or another form during the analysis</text><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="When to open the forms and where to return the result" viewBox="0 0 820 1060" x="28.500000000000057" y="3960.1311184733877" width="942.9999999999999" height="1219.0"><title>When to open the forms and where to return the result</title><defs><marker id="select-end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#466964"/></marker></defs><ellipse cx="246" cy="35" rx="200" ry="27" fill="#d9eeea" stroke="#487170"/><text x="246" y="39" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">A question remains after the answer at this stage</text><path d="M246 62 L246 83" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><polygon points="246,84 462,128 246,172 30,128" fill="#fff0cb" stroke="#487170"/><text x="246" y="125" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">B. Is one episode being analysed,</text><text x="246" y="141" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">or is the series not yet comparable?</text><path d="M462 128 L500 128" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="483" y="121" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">Yes</text><rect x="500" y="101" width="254" height="54" rx="3" fill="#eff6f5" stroke="#487170"/><text x="627" y="125" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">The sequence</text><text x="627" y="141" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">of two participants over time</text><path d="M754 128 L786 128" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><path d="M246 172 L246 189" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="269" y="186" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">No</text><polygon points="246,189 462,233 246,277 30,233" fill="#fff0cb" stroke="#487170"/><text x="246" y="230" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">B. Does a type of problem repeat,</text><text x="246" y="246" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">and are its conditions needed?</text><path d="M462 233 L500 233" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="483" y="226" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">Yes</text><rect x="500" y="206" width="254" height="54" rx="3" fill="#eff6f5" stroke="#487170"/><text x="627" y="230" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">The reverse wheel</text><text x="627" y="246" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">centre: the observed problem</text><path d="M754 233 L786 233" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><path d="M246 277 L246 294" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="269" y="291" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">No</text><polygon points="246,294 462,338 246,382 30,338" fill="#fff0cb" stroke="#487170"/><text x="246" y="335" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">B–C. Is it unclear where fact,</text><text x="246" y="351" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">perception and action diverge?</text><path d="M462 338 L500 338" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="483" y="331" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">Yes</text><rect x="500" y="311" width="254" height="54" rx="3" fill="#eff6f5" stroke="#487170"/><text x="627" y="335" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">The W / P / A map</text><text x="627" y="351" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">three rings and four sides</text><path d="M754 338 L786 338" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><path d="M246 382 L246 399" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="269" y="396" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">No</text><polygon points="246,399 462,443 246,487 30,443" fill="#fff0cb" stroke="#487170"/><text x="246" y="440" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">B–D. Does another participant bear</text><text x="246" y="456" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">or observe the consequences?</text><path d="M462 443 L500 443" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="483" y="436" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">Yes</text><rect x="500" y="416" width="254" height="54" rx="3" fill="#eff6f5" stroke="#487170"/><text x="627" y="440" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">The table of participants</text><text x="627" y="456" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">who controls, bears and sees</text><path d="M754 443 L786 443" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><path d="M246 487 L246 504" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="269" y="501" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">No</text><polygon points="246,504 462,548 246,592 30,548" fill="#fff0cb" stroke="#487170"/><text x="246" y="545" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">B–D. Is there a path from the effect</text><text x="246" y="561" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">back to the initial quantity?</text><path d="M462 548 L500 548" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="483" y="541" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">Yes</text><rect x="500" y="521" width="254" height="54" rx="3" fill="#eff6f5" stroke="#487170"/><text x="627" y="545" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">The causal loop</text><text x="627" y="561" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">direction, sign, delay</text><path d="M754 548 L786 548" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><path d="M246 592 L246 609" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="269" y="606" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">No</text><polygon points="246,609 462,653 246,697 30,653" fill="#fff0cb" stroke="#487170"/><text x="246" y="650" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">C. Are the direct and indirect</text><text x="246" y="666" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">consequences of a measure needed?</text><path d="M462 653 L500 653" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="483" y="646" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">Yes</text><rect x="500" y="626" width="254" height="54" rx="3" fill="#eff6f5" stroke="#487170"/><text x="627" y="650" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">The futures wheel</text><text x="627" y="666" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">centre: the proposed step</text><path d="M754 653 L786 653" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><path d="M246 697 L246 714" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="269" y="711" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">No</text><polygon points="246,714 462,758 246,802 30,758" fill="#fff0cb" stroke="#487170"/><text x="246" y="755" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">C–D. Are barriers needed</text><text x="246" y="771" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">before and after one event?</text><path d="M462 758 L500 758" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="483" y="751" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">Yes</text><rect x="500" y="731" width="254" height="54" rx="3" fill="#eff6f5" stroke="#487170"/><text x="627" y="755" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">The “bow-tie” of protective measures</text><text x="627" y="771" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">prevention and mitigation</text><path d="M754 758 L786 758" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><path d="M246 802 L246 819" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="269" y="816" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">No</text><polygon points="246,819 462,863 246,907 30,863" fill="#fff0cb" stroke="#487170"/><text x="246" y="860" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">C–D. Is a transition needed from conditions</text><text x="246" y="876" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">to a step and who carries it out?</text><path d="M462 863 L500 863" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="483" y="856" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">Yes</text><rect x="500" y="836" width="254" height="54" rx="3" fill="#eff6f5" stroke="#487170"/><text x="627" y="860" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">The decision sheet with a flow</text><text x="627" y="876" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">fork, choice, person responsible</text><path d="M754 863 L786 863" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><path d="M246 907 L246 926" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><text x="269" y="921" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">No</text><path d="M786 128V988H727" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><rect x="65" y="926" width="362" height="40" fill="#eff6f5" stroke="#487170"/><text x="246" y="951" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">One line is enough, or refine the question itself</text><path d="M246 966 L246 988" fill="none" stroke="#466964" stroke-width="1.4" marker-end="url(#select-end)"/><path d="M246 988H390" fill="none" stroke="#466964" marker-end="url(#select-end)"/><ellipse cx="558" cy="988" rx="168" ry="34" fill="#d9eeea" stroke="#487170"/><text x="558" y="984" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">Return to the worksheet question</text><text x="558" y="1000" text-anchor="middle" fill="#183d3c" font-family="DejaVu Sans, sans-serif" font-size="13">with an answer or a recorded gap</text></svg><text x="24" y="5257.0" font-size="22">The return from a disputed branch to M04 and back</text><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.0" height="641.1633332668647" viewBox="0.00 0.00 1002.98 676.92" role="img" aria-label="From the reverse wheel to M04 and back" x="25.0" y="5277.0">
+<g id="m04graph-graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 663.96)">
+<title>From the reverse wheel to M04 and back</title>
+<polygon fill="white" stroke="transparent" points="-12.96,12.96 -12.96,-663.96 990.02,-663.96 990.02,12.96 -12.96,12.96"/>
+<!-- s -->
+<g id="m04graph-node1" class="node">
+<title>s</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="742.06" cy="-633" rx="157.84" ry="18"/>
+<text text-anchor="middle" x="742.06" y="-629.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">A disputed link of the reverse wheel</text>
+</g>
+<!-- q -->
+<g id="m04graph-node2" class="node">
+<title>q</title>
+<polygon fill="#fff0cb" stroke="#487170" points="742.06,-588 605.06,-552 742.06,-516 879.06,-552 742.06,-588"/>
+<text text-anchor="middle" x="742.06" y="-555.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">The versions change</text>
+<text text-anchor="middle" x="742.06" y="-541.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">the next step?</text>
+</g>
+<!-- s&#45;&gt;q -->
+<g id="m04graph-edge1" class="edge">
+<title>s-&gt;q</title>
+<path fill="none" stroke="#476561" d="M742.06,-614.86C742.06,-609.13 742.06,-602.46 742.06,-595.66"/>
+<polygon fill="#476561" stroke="#476561" points="744.58,-595.48 742.06,-588.28 739.54,-595.48 744.58,-595.48"/>
+</g>
+<!-- a -->
+<g id="m04graph-node3" class="node">
+<title>a</title>
+<polygon fill="#eff6f5" stroke="#487170" points="804.56,-479 477.56,-479 477.56,-443 804.56,-443 804.56,-479"/>
+<text text-anchor="middle" x="641.06" y="-464.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Keep the number of the branch.</text>
+<text text-anchor="middle" x="641.06" y="-450.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">In M04 write the versions and expected traces</text>
+</g>
+<!-- q&#45;&gt;a -->
+<g id="m04graph-edge2" class="edge">
+<title>q-&gt;a</title>
+<path fill="none" stroke="#476561" d="M711.2,-523.81C696.79,-511.11 679.84,-496.18 666.22,-484.17"/>
+<polygon fill="#476561" stroke="#476561" points="667.66,-482.09 660.6,-479.22 664.33,-485.87 667.66,-482.09"/>
+<text text-anchor="middle" x="692.06" y="-495" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- e -->
+<g id="m04graph-node7" class="node">
+<title>e</title>
+<polygon fill="#eff6f5" stroke="#487170" points="977.06,-279 699.06,-279 699.06,-243 977.06,-243 977.06,-279"/>
+<text text-anchor="middle" x="838.06" y="-264.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Record the data limit and the course</text>
+<text text-anchor="middle" x="838.06" y="-250.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">admissible with the versions that remain</text>
+</g>
+<!-- q&#45;&gt;e -->
+<g id="m04graph-edge3" class="edge">
+<title>q-&gt;e</title>
+<path fill="none" stroke="#476561" d="M777.01,-524.89C790.89,-512.57 805.56,-496.69 814.06,-479 844.88,-414.83 843.39,-328.02 840.41,-286.33"/>
+<polygon fill="#476561" stroke="#476561" points="842.92,-286.07 839.85,-279.08 837.9,-286.46 842.92,-286.07"/>
+<text text-anchor="middle" x="843.06" y="-422" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- b -->
+<g id="m04graph-node4" class="node">
+<title>b</title>
+<polygon fill="#fff0cb" stroke="#487170" points="625.06,-406 441.06,-370 625.06,-334 809.06,-370 625.06,-406"/>
+<text text-anchor="middle" x="625.06" y="-373.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Is a distinguishing</text>
+<text text-anchor="middle" x="625.06" y="-359.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">observation available?</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="m04graph-edge4" class="edge">
+<title>a-&gt;b</title>
+<path fill="none" stroke="#476561" d="M637.97,-442.84C636.41,-434.14 634.43,-423.16 632.5,-412.42"/>
+<polygon fill="#476561" stroke="#476561" points="634.93,-411.7 631.18,-405.06 629.97,-412.59 634.93,-411.7"/>
+</g>
+<!-- c -->
+<g id="m04graph-node5" class="node">
+<title>c</title>
+<polygon fill="#e4edf8" stroke="#487170" points="680.17,-297 139.13,-297 -0.06,-225 540.98,-225 680.17,-297"/>
+<text text-anchor="middle" x="340.06" y="-264.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Get the observation. Check the source,</text>
+<text text-anchor="middle" x="340.06" y="-250.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">time and boundaries of the episode</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="m04graph-edge5" class="edge">
+<title>b-&gt;c</title>
+<path fill="none" stroke="#476561" d="M563.57,-345.91C527.6,-332.41 481.33,-315.04 440.23,-299.61"/>
+<polygon fill="#476561" stroke="#476561" points="441.04,-297.22 433.42,-297.05 439.27,-301.94 441.04,-297.22"/>
+<text text-anchor="middle" x="499.06" y="-313" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- b&#45;&gt;e -->
+<g id="m04graph-edge6" class="edge">
+<title>b-&gt;e</title>
+<path fill="none" stroke="#476561" d="M675.26,-343.78C712.51,-325.07 762.64,-299.88 797.39,-282.43"/>
+<polygon fill="#476561" stroke="#476561" points="798.82,-284.53 804.12,-279.05 796.56,-280.03 798.82,-284.53"/>
+<text text-anchor="middle" x="747.06" y="-313" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- d -->
+<g id="m04graph-node6" class="node">
+<title>d</title>
+<polygon fill="#eff6f5" stroke="#487170" points="730.06,-198 424.06,-198 424.06,-162 730.06,-162 730.06,-198"/>
+<text text-anchor="middle" x="577.06" y="-183.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Compare the traces. Allow for the versions</text>
+<text text-anchor="middle" x="577.06" y="-169.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">acting together</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="m04graph-edge7" class="edge">
+<title>c-&gt;d</title>
+<path fill="none" stroke="#476561" d="M445.39,-224.89C470.6,-216.49 496.61,-207.81 518.79,-200.42"/>
+<polygon fill="#476561" stroke="#476561" points="519.82,-202.73 525.86,-198.07 518.23,-197.95 519.82,-202.73"/>
+</g>
+<!-- f -->
+<g id="m04graph-node8" class="node">
+<title>f</title>
+<polygon fill="#e4edf8" stroke="#487170" points="954.62,-135 560.8,-135 459.49,-63 853.31,-63 954.62,-135"/>
+<text text-anchor="middle" x="707.06" y="-102.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Return the result and its ground</text>
+<text text-anchor="middle" x="707.06" y="-88.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">to the original branch</text>
+</g>
+<!-- d&#45;&gt;f -->
+<g id="m04graph-edge8" class="edge">
+<title>d-&gt;f</title>
+<path fill="none" stroke="#476561" d="M605.26,-161.86C616.37,-155.11 629.6,-147.07 642.8,-139.05"/>
+<polygon fill="#476561" stroke="#476561" points="644.42,-141.01 649.26,-135.12 641.8,-136.7 644.42,-141.01"/>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="m04graph-edge9" class="edge">
+<title>e-&gt;f</title>
+<path fill="none" stroke="#476561" d="M824.04,-242.88C804.26,-218.72 767.56,-173.9 740.52,-140.87"/>
+<polygon fill="#476561" stroke="#476561" points="742.44,-139.24 735.93,-135.27 738.54,-142.43 742.44,-139.24"/>
+</g>
+<!-- z -->
+<g id="m04graph-node9" class="node">
+<title>z</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="707.06" cy="-18" rx="176.74" ry="18"/>
+<text text-anchor="middle" x="707.06" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Continue the choice or close the cycle</text>
+</g>
+<!-- f&#45;&gt;z -->
+<g id="m04graph-edge10" class="edge">
+<title>f-&gt;z</title>
+<path fill="none" stroke="#476561" d="M707.06,-62.66C707.06,-56.19 707.06,-49.57 707.06,-43.5"/>
+<polygon fill="#476561" stroke="#476561" points="709.58,-43.37 707.06,-36.17 704.54,-43.37 709.58,-43.37"/>
+</g>
+</g>
+</svg></g><text x="24" y="6795" font-size="22">C2. The countermove before implementation</text><svg x="10" y="6810" width="980" height="730" viewBox="0.00 0.00 925.50 391.00">
+<g id="r265-graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 387)">
+<title>Response</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-387 921.5,-387 921.5,4 -4,4"/>
+<!-- a -->
+<g id="r265-node1" class="node">
+<title>a</title>
+<path fill="#ecf4ee" stroke="black" d="M886,-383C886,-383 709,-383 709,-383 703,-383 697,-377 697,-371 697,-371 697,-359 697,-359 697,-353 703,-347 709,-347 709,-347 886,-347 886,-347 892,-347 898,-353 898,-359 898,-359 898,-371 898,-371 898,-377 892,-383 886,-383"/>
+<text text-anchor="middle" x="797.5" y="-361.9" font-family="DejaVu Sans" font-size="12.00">C2 · Preliminary choice</text>
+</g>
+<!-- b -->
+<g id="r265-node2" class="node">
+<title>b</title>
+<path fill="#ecf4ee" stroke="black" d="M350.57,-308.67C350.57,-308.67 213.31,-293.33 213.31,-293.33 207.35,-292.67 207.35,-291.33 213.31,-290.67 213.31,-290.67 350.57,-275.33 350.57,-275.33 356.54,-274.67 368.46,-274.67 374.43,-275.33 374.43,-275.33 511.69,-290.67 511.69,-290.67 517.65,-291.33 517.65,-292.67 511.69,-293.33 511.69,-293.33 374.43,-308.67 374.43,-308.67 368.46,-309.33 356.54,-309.33 350.57,-308.67"/>
+<text text-anchor="middle" x="362.5" y="-288.9" font-family="DejaVu Sans" font-size="12.00">Will they learn of it and manage to act?</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="r265-edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="black" d="M696.88,-347.58C616.76,-334.5 506.52,-316.51 434.9,-304.82"/>
+<polygon fill="black" stroke="black" points="435.05,-301.3 424.62,-303.14 433.92,-308.2 435.05,-301.3"/>
+</g>
+<!-- c -->
+<g id="r265-node3" class="node">
+<title>c</title>
+<path fill="#ecf4ee" stroke="black" d="M405,-173C405,-173 230,-173 230,-173 224,-173 218,-167 218,-161 218,-161 218,-149 218,-149 218,-143 224,-137 230,-137 230,-137 405,-137 405,-137 411,-137 417,-143 417,-149 417,-149 417,-161 417,-161 417,-167 411,-173 405,-173"/>
+<text text-anchor="middle" x="317.5" y="-151.9" font-family="DejaVu Sans" font-size="12.00">State the ground for skipping</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="r265-edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="black" d="M356.98,-274.45C349.37,-251.6 335.54,-210.12 326.44,-182.82"/>
+<polygon fill="black" stroke="black" points="329.69,-181.49 323.2,-173.11 323.05,-183.71 329.69,-181.49"/>
+<text text-anchor="middle" x="359.5" y="-248" font-family="DejaVu Sans" font-size="10.00">No</text>
+</g>
+<!-- d -->
+<g id="r265-node4" class="node">
+<title>d</title>
+<path fill="#ecf4ee" stroke="black" d="M217,-227C217,-227 12,-227 12,-227 6,-227 0,-221 0,-215 0,-215 0,-203 0,-203 0,-197 6,-191 12,-191 12,-191 217,-191 217,-191 223,-191 229,-197 229,-203 229,-203 229,-215 229,-215 229,-221 223,-227 217,-227"/>
+<text text-anchor="middle" x="114.5" y="-205.9" font-family="DejaVu Sans" font-size="12.00">Clarify, or carry two scenarios</text>
+</g>
+<!-- b&#45;&gt;d -->
+<g id="r265-edge3" class="edge">
+<title>b&#45;&gt;d</title>
+<path fill="none" stroke="black" d="M294.11,-281.59C263.34,-276.12 226.95,-267.89 195.5,-256 186.42,-252.57 168.04,-242.23 151.08,-232.23"/>
+<polygon fill="black" stroke="black" points="152.78,-229.17 142.4,-227.07 149.2,-235.19 152.78,-229.17"/>
+<text text-anchor="middle" x="268" y="-248" font-family="DejaVu Sans" font-size="10.00">Unknown, and it matters</text>
+</g>
+<!-- e -->
+<g id="r265-node5" class="node">
+<title>e</title>
+<path fill="#ecf4ee" stroke="black" d="M664,-227C664,-227 403,-227 403,-227 397,-227 391,-221 391,-215 391,-215 391,-203 391,-203 391,-197 397,-191 403,-191 403,-191 664,-191 664,-191 670,-191 676,-197 676,-203 676,-203 676,-215 676,-215 676,-221 670,-227 664,-227"/>
+<text text-anchor="middle" x="533.5" y="-205.9" font-family="DejaVu Sans" font-size="12.00">Answer, usual move, distinguishing signal</text>
+</g>
+<!-- b&#45;&gt;e -->
+<g id="r265-edge4" class="edge">
+<title>b&#45;&gt;e</title>
+<path fill="none" stroke="black" d="M391.9,-277.08C418.38,-264.53 457.71,-245.9 488.21,-231.45"/>
+<polygon fill="black" stroke="black" points="489.83,-234.56 497.37,-227.12 486.83,-228.23 489.83,-234.56"/>
+<text text-anchor="middle" x="464.5" y="-248" font-family="DejaVu Sans" font-size="10.00">Yes</text>
+</g>
+<!-- h -->
+<g id="r265-node8" class="node">
+<title>h</title>
+<path fill="#ecf4ee" stroke="black" d="M344,-36C344,-36 201,-36 201,-36 195,-36 189,-30 189,-24 189,-24 189,-12 189,-12 189,-6 195,0 201,0 201,0 344,0 344,0 350,0 356,-6 356,-12 356,-12 356,-24 356,-24 356,-30 350,-36 344,-36"/>
+<text text-anchor="middle" x="272.5" y="-14.9" font-family="DejaVu Sans" font-size="12.00">D1 · Plan and observation</text>
+</g>
+<!-- c&#45;&gt;h -->
+<g id="r265-edge5" class="edge">
+<title>c&#45;&gt;h</title>
+<path fill="none" stroke="black" d="M302.33,-136.81C298.26,-131.42 294.24,-125.24 291.5,-119 281.28,-95.71 276.55,-67 274.36,-46.33"/>
+<polygon fill="black" stroke="black" points="277.84,-45.96 273.44,-36.32 270.87,-46.6 277.84,-45.96"/>
+</g>
+<!-- d&#45;&gt;b -->
+<g id="r265-edge6" class="edge">
+<title>d&#45;&gt;b</title>
+<path fill="none" stroke="black" d="M84.87,-227.02C73.46,-235.68 64.99,-246.39 73.5,-256 85.53,-269.57 174.94,-278.93 251.17,-284.53"/>
+<polygon fill="black" stroke="black" points="251.13,-288.04 261.35,-285.26 251.63,-281.05 251.13,-288.04"/>
+<text text-anchor="middle" x="122" y="-248" font-family="DejaVu Sans" font-size="10.00">Data received</text>
+</g>
+<!-- d&#45;&gt;h -->
+<g id="r265-edge7" class="edge">
+<title>d&#45;&gt;h</title>
+<path fill="none" stroke="black" d="M114.58,-190.68C115.58,-164.57 121,-114.81 146.5,-83 161.81,-63.9 184.32,-49.97 206.09,-40.08"/>
+<polygon fill="black" stroke="black" points="207.56,-43.26 215.35,-36.08 204.78,-36.83 207.56,-43.26"/>
+<text text-anchor="middle" x="211.5" y="-98.5" font-family="DejaVu Sans" font-size="10.00">A conditional step is admissible</text>
+</g>
+<!-- f -->
+<g id="r265-node6" class="node">
+<title>f</title>
+<path fill="#ecf4ee" stroke="black" d="M481.55,-117.89C481.55,-117.89 312.41,-102.11 312.41,-102.11 306.44,-101.56 306.44,-100.44 312.41,-99.89 312.41,-99.89 481.55,-84.11 481.55,-84.11 487.53,-83.56 499.47,-83.56 505.45,-84.11 505.45,-84.11 674.59,-99.89 674.59,-99.89 680.56,-100.44 680.56,-101.56 674.59,-102.11 674.59,-102.11 505.45,-117.89 505.45,-117.89 499.47,-118.44 487.53,-118.44 481.55,-117.89"/>
+<text text-anchor="middle" x="493.5" y="-97.9" font-family="DejaVu Sans" font-size="12.00">Is the threshold for changing the choice reached?</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="r265-edge8" class="edge">
+<title>e&#45;&gt;f</title>
+<path fill="none" stroke="black" d="M527.07,-190.97C520.68,-174.03 510.78,-147.79 503.39,-128.2"/>
+<polygon fill="black" stroke="black" points="506.58,-126.76 499.78,-118.64 500.03,-129.23 506.58,-126.76"/>
+</g>
+<!-- i -->
+<g id="r265-node9" class="node">
+<title>i</title>
+<path fill="#ecf4ee" stroke="black" d="M878,-119C878,-119 717,-119 717,-119 711,-119 705,-113 705,-107 705,-107 705,-95 705,-95 705,-89 711,-83 717,-83 717,-83 878,-83 878,-83 884,-83 890,-89 890,-95 890,-95 890,-107 890,-107 890,-113 884,-119 878,-119"/>
+<text text-anchor="middle" x="797.5" y="-97.9" font-family="DejaVu Sans" font-size="12.00">B / M04 · Clarify the cause</text>
+</g>
+<!-- e&#45;&gt;i -->
+<g id="r265-edge12" class="edge">
+<title>e&#45;&gt;i</title>
+<path fill="none" stroke="black" d="M564.97,-190.99C594.3,-175.57 639.55,-152.9 680.5,-137 694.31,-131.64 709.3,-126.6 723.79,-122.1"/>
+<polygon fill="black" stroke="black" points="725.18,-125.33 733.73,-119.07 723.14,-118.64 725.18,-125.33"/>
+<text text-anchor="middle" x="732" y="-152.5" font-family="DejaVu Sans" font-size="10.00">The dispute changes the choice</text>
+</g>
+<!-- g -->
+<g id="r265-node7" class="node">
+<title>g</title>
+<path fill="#ecf4ee" stroke="black" d="M803,-36C803,-36 666,-36 666,-36 660,-36 654,-30 654,-24 654,-24 654,-12 654,-12 654,-6 660,0 666,0 666,0 803,0 803,0 809,0 815,-6 815,-12 815,-12 815,-24 815,-24 815,-30 809,-36 803,-36"/>
+<text text-anchor="middle" x="734.5" y="-14.9" font-family="DejaVu Sans" font-size="12.00">Revise the option</text>
+</g>
+<!-- f&#45;&gt;g -->
+<g id="r265-edge9" class="edge">
+<title>f&#45;&gt;g</title>
+<path fill="none" stroke="black" d="M533.3,-86.62C571.58,-73.76 629.97,-54.13 674.01,-39.33"/>
+<polygon fill="black" stroke="black" points="675.38,-42.56 683.74,-36.06 673.15,-35.93 675.38,-42.56"/>
+<text text-anchor="middle" x="634.5" y="-57" font-family="DejaVu Sans" font-size="10.00">Yes</text>
+</g>
+<!-- f&#45;&gt;h -->
+<g id="r265-edge11" class="edge">
+<title>f&#45;&gt;h</title>
+<path fill="none" stroke="black" d="M456.51,-86.44C421.66,-73.67 368.96,-54.35 328.87,-39.66"/>
+<polygon fill="black" stroke="black" points="329.83,-36.28 319.23,-36.13 327.42,-42.86 329.83,-36.28"/>
+<text text-anchor="middle" x="405.5" y="-57" font-family="DejaVu Sans" font-size="10.00">No</text>
+</g>
+<!-- g&#45;&gt;a -->
+<g id="r265-edge10" class="edge">
+<title>g&#45;&gt;a</title>
+<path fill="none" stroke="black" d="M815.03,-24.16C864.13,-32.19 917.5,-51.97 917.5,-100 917.5,-293 917.5,-293 917.5,-293 917.5,-316.19 900.69,-331.97 879.65,-342.63"/>
+<polygon fill="black" stroke="black" points="878.03,-339.53 870.42,-346.9 880.96,-345.89 878.03,-339.53"/>
+</g>
+<!-- i&#45;&gt;a -->
+<g id="r265-edge13" class="edge">
+<title>i&#45;&gt;a</title>
+<path fill="none" stroke="black" d="M797.5,-119.25C797.5,-163.74 797.5,-282.61 797.5,-336.62"/>
+<polygon fill="black" stroke="black" points="794,-336.81 797.5,-346.81 801,-336.81 794,-336.81"/>
+</g>
+</g>
+</svg><svg xmlns="http://www.w3.org/2000/svg" x="30" y="7570" width="940" height="180" viewBox="0 0 880 155" role="img" aria-label="Comparison of principles"><rect width="880" height="155" fill="#edf4f1"/><g font-family="sans-serif" fill="#183c38" font-size="18"><text x="22" y="34">C2 · If the way to a solution is open</text><text x="22" y="70">Overall effect → options → limit of the resource and bottleneck</text><text x="22" y="104">Measurable forecast → first distinguishing check → return to the choice</text><text x="22" y="136">If the mechanism is unknown: observation → control → check of scale.</text></g></svg></svg>

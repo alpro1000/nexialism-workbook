@@ -1,0 +1,1106 @@
+{
+  "popis": "Earth -> Mars windows, crewed missions, cross-checks",
+  "tof_mrizka_dni": [
+    90,
+    450,
+    2
+  ],
+  "okna": [
+    {
+      "naklad_min_energie": {
+        "start": "2018-05-17",
+        "prilet": "2019-01-08",
+        "let_dni": 236,
+        "C3_km2_s2": 7.67,
+        "vinf_prilet_km_s": 3.26,
+        "dv_odlet_LEO_km_s": 3.525,
+        "dv_zachyt_mars_km_s": 1.215,
+        "vstup_mars_km_s": 5.92,
+        "Ls_prilet": 320.4
+      },
+      "posadka_rychla": {
+        "start": "2018-05-13",
+        "prilet": "2018-11-29",
+        "let_dni": 200,
+        "C3_km2_s2": 7.8,
+        "vinf_prilet_km_s": 2.97,
+        "dv_odlet_LEO_km_s": 3.53,
+        "dv_zachyt_mars_km_s": 1.056,
+        "vstup_mars_km_s": 5.76,
+        "Ls_prilet": 297.0
+      },
+      "okno_posadky_start_od_do": [
+        "2018-04-14",
+        "2018-06-14"
+      ],
+      "okno_posadky_sirka_dni": 62,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2018-05-13",
+          "prilet": "2018-11-29",
+          "let_dni": 200,
+          "C3_km2_s2": 7.8,
+          "vinf_prilet_km_s": 2.97,
+          "dv_odlet_LEO_km_s": 3.53,
+          "dv_zachyt_mars_km_s": 1.056,
+          "vstup_mars_km_s": 5.76,
+          "Ls_prilet": 297.0
+        },
+        "zpet": {
+          "start": "2020-06-06",
+          "prilet": "2020-12-15",
+          "let_dni": 192,
+          "vinf_odlet_mars_km_s": 3.38,
+          "dv_odlet_mars_km_s": 1.284,
+          "vstup_zeme_km_s": 11.55
+        },
+        "pobyt_dni": 555,
+        "let_celkem_dni": 392,
+        "mise_celkem_dni": 947,
+        "dv_celkem_km_s": 5.871,
+        "davka_mSv": 866.0,
+        "davka_podil_limitu": 1.44
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2018-01-17",
+          "prilet": "2018-05-23",
+          "let_dni": 126,
+          "C3_km2_s2": 188.72,
+          "vinf_prilet_km_s": 18.1,
+          "dv_odlet_LEO_km_s": 9.834,
+          "dv_zachyt_mars_km_s": 14.109,
+          "vstup_mars_km_s": 18.76,
+          "Ls_prilet": 180.2
+        },
+        "zpet": {
+          "start": "2018-06-22",
+          "prilet": "2018-11-03",
+          "let_dni": 134,
+          "vinf_odlet_mars_km_s": 6.18,
+          "dv_odlet_mars_km_s": 3.228,
+          "vstup_zeme_km_s": 12.0
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 260,
+        "mise_celkem_dni": 290,
+        "dv_celkem_km_s": 27.171,
+        "davka_mSv": 405.0,
+        "davka_podil_limitu": 0.68
+      }
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2020-07-19",
+        "prilet": "2021-01-27",
+        "let_dni": 192,
+        "C3_km2_s2": 13.09,
+        "vinf_prilet_km_s": 2.87,
+        "dv_odlet_LEO_km_s": 3.764,
+        "dv_zachyt_mars_km_s": 1.008,
+        "vstup_mars_km_s": 5.71,
+        "Ls_prilet": 354.2
+      },
+      "posadka_rychla": {
+        "start": "2020-07-26",
+        "prilet": "2021-02-11",
+        "let_dni": 200,
+        "C3_km2_s2": 13.67,
+        "vinf_prilet_km_s": 2.64,
+        "dv_odlet_LEO_km_s": 3.789,
+        "dv_zachyt_mars_km_s": 0.892,
+        "vstup_mars_km_s": 5.6,
+        "Ls_prilet": 1.8
+      },
+      "okno_posadky_start_od_do": [
+        "2020-06-22",
+        "2020-08-24"
+      ],
+      "okno_posadky_sirka_dni": 64,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2020-07-26",
+          "prilet": "2021-02-11",
+          "let_dni": 200,
+          "C3_km2_s2": 13.67,
+          "vinf_prilet_km_s": 2.64,
+          "dv_odlet_LEO_km_s": 3.789,
+          "dv_zachyt_mars_km_s": 0.892,
+          "vstup_mars_km_s": 5.6,
+          "Ls_prilet": 1.8
+        },
+        "zpet": {
+          "start": "2022-07-21",
+          "prilet": "2023-02-10",
+          "let_dni": 204,
+          "vinf_odlet_mars_km_s": 3.84,
+          "dv_odlet_mars_km_s": 1.559,
+          "vstup_zeme_km_s": 11.85
+        },
+        "pobyt_dni": 525,
+        "let_celkem_dni": 404,
+        "mise_celkem_dni": 929,
+        "dv_celkem_km_s": 6.24,
+        "davka_mSv": 868.0,
+        "davka_podil_limitu": 1.45
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2020-03-21",
+          "prilet": "2020-08-12",
+          "let_dni": 144,
+          "C3_km2_s2": 125.21,
+          "vinf_prilet_km_s": 11.58,
+          "dv_odlet_LEO_km_s": 7.914,
+          "dv_zachyt_mars_km_s": 7.921,
+          "vstup_mars_km_s": 12.58,
+          "Ls_prilet": 256.6
+        },
+        "zpet": {
+          "start": "2020-09-11",
+          "prilet": "2021-02-02",
+          "let_dni": 144,
+          "vinf_odlet_mars_km_s": 8.59,
+          "dv_odlet_mars_km_s": 5.235,
+          "vstup_zeme_km_s": 11.99
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 288,
+        "mise_celkem_dni": 318,
+        "dv_celkem_km_s": 21.071,
+        "davka_mSv": 447.0,
+        "davka_podil_limitu": 0.74
+      }
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2022-09-17",
+        "prilet": "2023-10-10",
+        "let_dni": 388,
+        "C3_km2_s2": 13.83,
+        "vinf_prilet_km_s": 3.17,
+        "dv_odlet_LEO_km_s": 3.796,
+        "dv_zachyt_mars_km_s": 1.165,
+        "vstup_mars_km_s": 5.87,
+        "Ls_prilet": 130.8
+      },
+      "posadka_rychla": {
+        "start": "2022-09-22",
+        "prilet": "2023-04-10",
+        "let_dni": 200,
+        "C3_km2_s2": 21.4,
+        "vinf_prilet_km_s": 3.32,
+        "dv_odlet_LEO_km_s": 4.122,
+        "dv_zachyt_mars_km_s": 1.249,
+        "vstup_mars_km_s": 5.95,
+        "Ls_prilet": 48.8
+      },
+      "okno_posadky_start_od_do": [
+        "2022-08-28",
+        "2022-10-13"
+      ],
+      "okno_posadky_sirka_dni": 47,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2022-09-22",
+          "prilet": "2023-04-10",
+          "let_dni": 200,
+          "C3_km2_s2": 21.4,
+          "vinf_prilet_km_s": 3.32,
+          "dv_odlet_LEO_km_s": 4.122,
+          "dv_zachyt_mars_km_s": 1.249,
+          "vstup_mars_km_s": 5.95,
+          "Ls_prilet": 48.8
+        },
+        "zpet": {
+          "start": "2024-08-31",
+          "prilet": "2025-03-29",
+          "let_dni": 210,
+          "vinf_odlet_mars_km_s": 3.84,
+          "dv_odlet_mars_km_s": 1.556,
+          "vstup_zeme_km_s": 11.99
+        },
+        "pobyt_dni": 509,
+        "let_celkem_dni": 410,
+        "mise_celkem_dni": 919,
+        "dv_celkem_km_s": 6.927,
+        "davka_mSv": 870.0,
+        "davka_podil_limitu": 1.45
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2022-05-20",
+          "prilet": "2022-09-25",
+          "let_dni": 128,
+          "C3_km2_s2": 233.3,
+          "vinf_prilet_km_s": 14.45,
+          "dv_odlet_LEO_km_s": 11.064,
+          "dv_zachyt_mars_km_s": 10.617,
+          "vstup_mars_km_s": 15.27,
+          "Ls_prilet": 310.0
+        },
+        "zpet": {
+          "start": "2022-10-25",
+          "prilet": "2023-03-24",
+          "let_dni": 150,
+          "vinf_odlet_mars_km_s": 9.99,
+          "dv_odlet_mars_km_s": 6.477,
+          "vstup_zeme_km_s": 12.0
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 278,
+        "mise_celkem_dni": 308,
+        "dv_celkem_km_s": 28.158,
+        "davka_mSv": 432.0,
+        "davka_podil_limitu": 0.72
+      }
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2024-10-05",
+        "prilet": "2025-09-14",
+        "let_dni": 344,
+        "C3_km2_s2": 11.11,
+        "vinf_prilet_km_s": 2.53,
+        "dv_odlet_LEO_km_s": 3.677,
+        "dv_zachyt_mars_km_s": 0.841,
+        "vstup_mars_km_s": 5.55,
+        "Ls_prilet": 139.6
+      },
+      "posadka_rychla": {
+        "start": "2024-10-31",
+        "prilet": "2025-05-19",
+        "let_dni": 200,
+        "C3_km2_s2": 23.93,
+        "vinf_prilet_km_s": 4.24,
+        "dv_odlet_LEO_km_s": 4.229,
+        "dv_zachyt_mars_km_s": 1.81,
+        "vstup_mars_km_s": 6.5,
+        "Ls_prilet": 85.2
+      },
+      "okno_posadky_start_od_do": [
+        "2024-10-10",
+        "2024-11-20"
+      ],
+      "okno_posadky_sirka_dni": 42,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2024-10-31",
+          "prilet": "2025-05-19",
+          "let_dni": 200,
+          "C3_km2_s2": 23.93,
+          "vinf_prilet_km_s": 4.24,
+          "dv_odlet_LEO_km_s": 4.229,
+          "dv_zachyt_mars_km_s": 1.81,
+          "vstup_mars_km_s": 6.5,
+          "Ls_prilet": 85.2
+        },
+        "zpet": {
+          "start": "2026-10-14",
+          "prilet": "2027-05-12",
+          "let_dni": 210,
+          "vinf_odlet_mars_km_s": 4.29,
+          "dv_odlet_mars_km_s": 1.847,
+          "vstup_zeme_km_s": 11.98
+        },
+        "pobyt_dni": 513,
+        "let_celkem_dni": 410,
+        "mise_celkem_dni": 923,
+        "dv_celkem_km_s": 7.886,
+        "davka_mSv": 872.0,
+        "davka_podil_limitu": 1.45
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2024-06-07",
+          "prilet": "2024-10-17",
+          "let_dni": 132,
+          "C3_km2_s2": 380.1,
+          "vinf_prilet_km_s": 17.25,
+          "dv_odlet_LEO_km_s": 14.641,
+          "dv_zachyt_mars_km_s": 13.288,
+          "vstup_mars_km_s": 17.94,
+          "Ls_prilet": 346.5
+        },
+        "zpet": {
+          "start": "2024-11-16",
+          "prilet": "2025-05-03",
+          "let_dni": 168,
+          "vinf_odlet_mars_km_s": 9.05,
+          "dv_odlet_mars_km_s": 5.636,
+          "vstup_zeme_km_s": 11.99
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 300,
+        "mise_celkem_dni": 330,
+        "dv_celkem_km_s": 33.565,
+        "davka_mSv": 465.0,
+        "davka_podil_limitu": 0.78
+      }
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2026-10-31",
+        "prilet": "2027-08-21",
+        "let_dni": 294,
+        "C3_km2_s2": 9.18,
+        "vinf_prilet_km_s": 2.7,
+        "dv_odlet_LEO_km_s": 3.592,
+        "dv_zachyt_mars_km_s": 0.921,
+        "vstup_mars_km_s": 5.63,
+        "Ls_prilet": 149.1
+      },
+      "posadka_rychla": {
+        "start": "2026-12-06",
+        "prilet": "2027-06-24",
+        "let_dni": 200,
+        "C3_km2_s2": 23.08,
+        "vinf_prilet_km_s": 4.63,
+        "dv_odlet_LEO_km_s": 4.193,
+        "dv_zachyt_mars_km_s": 2.074,
+        "vstup_mars_km_s": 6.77,
+        "Ls_prilet": 120.8
+      },
+      "okno_posadky_start_od_do": [
+        "2026-11-15",
+        "2026-12-26"
+      ],
+      "okno_posadky_sirka_dni": 42,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2026-12-06",
+          "prilet": "2027-06-24",
+          "let_dni": 200,
+          "C3_km2_s2": 23.08,
+          "vinf_prilet_km_s": 4.63,
+          "dv_odlet_LEO_km_s": 4.193,
+          "dv_zachyt_mars_km_s": 2.074,
+          "vstup_mars_km_s": 6.77,
+          "Ls_prilet": 120.8
+        },
+        "zpet": {
+          "start": "2028-11-20",
+          "prilet": "2029-06-18",
+          "let_dni": 210,
+          "vinf_odlet_mars_km_s": 4.12,
+          "dv_odlet_mars_km_s": 1.733,
+          "vstup_zeme_km_s": 12.0
+        },
+        "pobyt_dni": 515,
+        "let_celkem_dni": 410,
+        "mise_celkem_dni": 925,
+        "dv_celkem_km_s": 8.0,
+        "davka_mSv": 872.0,
+        "davka_podil_limitu": 1.45
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2026-07-11",
+          "prilet": "2026-11-06",
+          "let_dni": 118,
+          "C3_km2_s2": 668.68,
+          "vinf_prilet_km_s": 23.89,
+          "dv_odlet_LEO_km_s": 20.372,
+          "dv_zachyt_mars_km_s": 19.746,
+          "vstup_mars_km_s": 24.39,
+          "Ls_prilet": 17.8
+        },
+        "zpet": {
+          "start": "2026-12-06",
+          "prilet": "2027-06-04",
+          "let_dni": 180,
+          "vinf_odlet_mars_km_s": 7.7,
+          "dv_odlet_mars_km_s": 4.473,
+          "vstup_zeme_km_s": 12.0
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 298,
+        "mise_celkem_dni": 328,
+        "dv_celkem_km_s": 44.591,
+        "davka_mSv": 462.0,
+        "davka_podil_limitu": 0.77
+      }
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2028-11-29",
+        "prilet": "2029-10-09",
+        "let_dni": 314,
+        "C3_km2_s2": 9.0,
+        "vinf_prilet_km_s": 3.14,
+        "dv_odlet_LEO_km_s": 3.584,
+        "dv_zachyt_mars_km_s": 1.148,
+        "vstup_mars_km_s": 5.85,
+        "Ls_prilet": 200.6
+      },
+      "posadka_rychla": {
+        "start": "2029-01-10",
+        "prilet": "2029-07-29",
+        "let_dni": 200,
+        "C3_km2_s2": 19.23,
+        "vinf_prilet_km_s": 4.47,
+        "dv_odlet_LEO_km_s": 4.029,
+        "dv_zachyt_mars_km_s": 1.969,
+        "vstup_mars_km_s": 6.66,
+        "Ls_prilet": 160.1
+      },
+      "okno_posadky_start_od_do": [
+        "2028-12-19",
+        "2029-01-30"
+      ],
+      "okno_posadky_sirka_dni": 43,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2029-01-10",
+          "prilet": "2029-07-29",
+          "let_dni": 200,
+          "C3_km2_s2": 19.23,
+          "vinf_prilet_km_s": 4.47,
+          "dv_odlet_LEO_km_s": 4.029,
+          "dv_zachyt_mars_km_s": 1.969,
+          "vstup_mars_km_s": 6.66,
+          "Ls_prilet": 160.1
+        },
+        "zpet": {
+          "start": "2030-12-24",
+          "prilet": "2031-07-22",
+          "let_dni": 210,
+          "vinf_odlet_mars_km_s": 3.13,
+          "dv_odlet_mars_km_s": 1.143,
+          "vstup_zeme_km_s": 11.99
+        },
+        "pobyt_dni": 513,
+        "let_celkem_dni": 410,
+        "mise_celkem_dni": 923,
+        "dv_celkem_km_s": 7.141,
+        "davka_mSv": 872.0,
+        "davka_podil_limitu": 1.45
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2028-08-01",
+          "prilet": "2028-11-29",
+          "let_dni": 120,
+          "C3_km2_s2": 833.25,
+          "vinf_prilet_km_s": 26.34,
+          "dv_odlet_LEO_km_s": 23.167,
+          "dv_zachyt_mars_km_s": 22.151,
+          "vstup_mars_km_s": 26.8,
+          "Ls_prilet": 48.4
+        },
+        "zpet": {
+          "start": "2028-12-29",
+          "prilet": "2029-07-05",
+          "let_dni": 188,
+          "vinf_odlet_mars_km_s": 6.16,
+          "dv_odlet_mars_km_s": 3.214,
+          "vstup_zeme_km_s": 12.0
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 308,
+        "mise_celkem_dni": 338,
+        "dv_celkem_km_s": 48.533,
+        "davka_mSv": 477.0,
+        "davka_podil_limitu": 0.8
+      }
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2031-02-23",
+        "prilet": "2032-01-09",
+        "let_dni": 320,
+        "C3_km2_s2": 8.17,
+        "vinf_prilet_km_s": 5.53,
+        "dv_odlet_LEO_km_s": 3.547,
+        "dv_zachyt_mars_km_s": 2.725,
+        "vstup_mars_km_s": 7.41,
+        "Ls_prilet": 284.9
+      },
+      "posadka_rychla": {
+        "start": "2031-02-20",
+        "prilet": "2031-09-08",
+        "let_dni": 200,
+        "C3_km2_s2": 13.95,
+        "vinf_prilet_km_s": 4.0,
+        "dv_odlet_LEO_km_s": 3.802,
+        "dv_zachyt_mars_km_s": 1.659,
+        "vstup_mars_km_s": 6.35,
+        "Ls_prilet": 207.8
+      },
+      "okno_posadky_start_od_do": [
+        "2031-01-28",
+        "2031-03-16"
+      ],
+      "okno_posadky_sirka_dni": 48,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2031-02-20",
+          "prilet": "2031-09-08",
+          "let_dni": 200,
+          "C3_km2_s2": 13.95,
+          "vinf_prilet_km_s": 4.0,
+          "dv_odlet_LEO_km_s": 3.802,
+          "dv_zachyt_mars_km_s": 1.659,
+          "vstup_mars_km_s": 6.35,
+          "Ls_prilet": 207.8
+        },
+        "zpet": {
+          "start": "2033-02-02",
+          "prilet": "2033-08-31",
+          "let_dni": 210,
+          "vinf_odlet_mars_km_s": 2.4,
+          "dv_odlet_mars_km_s": 0.784,
+          "vstup_zeme_km_s": 11.84
+        },
+        "pobyt_dni": 513,
+        "let_celkem_dni": 410,
+        "mise_celkem_dni": 923,
+        "dv_celkem_km_s": 6.245,
+        "davka_mSv": 872.0,
+        "davka_podil_limitu": 1.45
+      },
+      "mise_kratky_pobyt_bez_veneri": null
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2033-04-29",
+        "prilet": "2034-01-28",
+        "let_dni": 274,
+        "C3_km2_s2": 7.71,
+        "vinf_prilet_km_s": 4.38,
+        "dv_odlet_LEO_km_s": 3.526,
+        "dv_zachyt_mars_km_s": 1.904,
+        "vstup_mars_km_s": 6.6,
+        "Ls_prilet": 322.2
+      },
+      "posadka_rychla": {
+        "start": "2033-04-18",
+        "prilet": "2033-11-04",
+        "let_dni": 200,
+        "C3_km2_s2": 9.15,
+        "vinf_prilet_km_s": 3.31,
+        "dv_odlet_LEO_km_s": 3.591,
+        "dv_zachyt_mars_km_s": 1.246,
+        "vstup_mars_km_s": 5.95,
+        "Ls_prilet": 271.2
+      },
+      "okno_posadky_start_od_do": [
+        "2033-03-22",
+        "2033-05-17"
+      ],
+      "okno_posadky_sirka_dni": 57,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2033-04-18",
+          "prilet": "2033-11-04",
+          "let_dni": 200,
+          "C3_km2_s2": 9.15,
+          "vinf_prilet_km_s": 3.31,
+          "dv_odlet_LEO_km_s": 3.591,
+          "dv_zachyt_mars_km_s": 1.246,
+          "vstup_mars_km_s": 5.95,
+          "Ls_prilet": 271.2
+        },
+        "zpet": {
+          "start": "2035-05-08",
+          "prilet": "2035-11-22",
+          "let_dni": 198,
+          "vinf_odlet_mars_km_s": 2.96,
+          "dv_odlet_mars_km_s": 1.053,
+          "vstup_zeme_km_s": 11.49
+        },
+        "pobyt_dni": 550,
+        "let_celkem_dni": 398,
+        "mise_celkem_dni": 948,
+        "dv_celkem_km_s": 5.889,
+        "davka_mSv": 872.0,
+        "davka_podil_limitu": 1.45
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2032-12-30",
+          "prilet": "2033-04-13",
+          "let_dni": 104,
+          "C3_km2_s2": 375.48,
+          "vinf_prilet_km_s": 25.4,
+          "dv_odlet_LEO_km_s": 14.537,
+          "dv_zachyt_mars_km_s": 21.227,
+          "vstup_mars_km_s": 25.87,
+          "Ls_prilet": 149.7
+        },
+        "zpet": {
+          "start": "2033-05-13",
+          "prilet": "2033-09-30",
+          "let_dni": 140,
+          "vinf_odlet_mars_km_s": 5.69,
+          "dv_odlet_mars_km_s": 2.844,
+          "vstup_zeme_km_s": 12.0
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 244,
+        "mise_celkem_dni": 274,
+        "dv_celkem_km_s": 38.608,
+        "davka_mSv": 381.0,
+        "davka_podil_limitu": 0.64
+      }
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2035-06-24",
+        "prilet": "2036-01-06",
+        "let_dni": 196,
+        "C3_km2_s2": 10.26,
+        "vinf_prilet_km_s": 2.68,
+        "dv_odlet_LEO_km_s": 3.64,
+        "dv_zachyt_mars_km_s": 0.914,
+        "vstup_mars_km_s": 5.62,
+        "Ls_prilet": 333.8
+      },
+      "posadka_rychla": {
+        "start": "2035-06-29",
+        "prilet": "2036-01-15",
+        "let_dni": 200,
+        "C3_km2_s2": 10.41,
+        "vinf_prilet_km_s": 2.63,
+        "dv_odlet_LEO_km_s": 3.646,
+        "dv_zachyt_mars_km_s": 0.888,
+        "vstup_mars_km_s": 5.59,
+        "Ls_prilet": 338.7
+      },
+      "okno_posadky_start_od_do": [
+        "2035-05-18",
+        "2035-07-30"
+      ],
+      "okno_posadky_sirka_dni": 74,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2035-06-29",
+          "prilet": "2036-01-15",
+          "let_dni": 200,
+          "C3_km2_s2": 10.41,
+          "vinf_prilet_km_s": 2.63,
+          "dv_odlet_LEO_km_s": 3.646,
+          "dv_zachyt_mars_km_s": 0.888,
+          "vstup_mars_km_s": 5.59,
+          "Ls_prilet": 338.7
+        },
+        "zpet": {
+          "start": "2037-07-08",
+          "prilet": "2038-01-20",
+          "let_dni": 196,
+          "vinf_odlet_mars_km_s": 3.78,
+          "dv_odlet_mars_km_s": 1.522,
+          "vstup_zeme_km_s": 11.74
+        },
+        "pobyt_dni": 540,
+        "let_celkem_dni": 396,
+        "mise_celkem_dni": 936,
+        "dv_celkem_km_s": 6.056,
+        "davka_mSv": 864.0,
+        "davka_podil_limitu": 1.44
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2035-02-24",
+          "prilet": "2035-07-20",
+          "let_dni": 146,
+          "C3_km2_s2": 114.74,
+          "vinf_prilet_km_s": 12.24,
+          "dv_odlet_LEO_km_s": 7.575,
+          "dv_zachyt_mars_km_s": 8.533,
+          "vstup_mars_km_s": 13.19,
+          "Ls_prilet": 230.7
+        },
+        "zpet": {
+          "start": "2035-08-19",
+          "prilet": "2035-12-25",
+          "let_dni": 128,
+          "vinf_odlet_mars_km_s": 8.16,
+          "dv_odlet_mars_km_s": 4.866,
+          "vstup_zeme_km_s": 12.0
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 274,
+        "mise_celkem_dni": 304,
+        "dv_celkem_km_s": 20.974,
+        "davka_mSv": 426.0,
+        "davka_podil_limitu": 0.71
+      }
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2037-09-08",
+        "prilet": "2038-10-11",
+        "let_dni": 398,
+        "C3_km2_s2": 14.76,
+        "vinf_prilet_km_s": 3.39,
+        "dv_odlet_LEO_km_s": 3.837,
+        "dv_zachyt_mars_km_s": 1.288,
+        "vstup_mars_km_s": 5.99,
+        "Ls_prilet": 123.3
+      },
+      "posadka_rychla": {
+        "start": "2037-09-03",
+        "prilet": "2038-03-22",
+        "let_dni": 200,
+        "C3_km2_s2": 19.03,
+        "vinf_prilet_km_s": 2.95,
+        "dv_odlet_LEO_km_s": 4.021,
+        "dv_zachyt_mars_km_s": 1.048,
+        "vstup_mars_km_s": 5.75,
+        "Ls_prilet": 32.7
+      },
+      "okno_posadky_start_od_do": [
+        "2037-08-07",
+        "2037-09-25"
+      ],
+      "okno_posadky_sirka_dni": 50,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2037-09-03",
+          "prilet": "2038-03-22",
+          "let_dni": 200,
+          "C3_km2_s2": 19.03,
+          "vinf_prilet_km_s": 2.95,
+          "dv_odlet_LEO_km_s": 4.021,
+          "dv_zachyt_mars_km_s": 1.048,
+          "vstup_mars_km_s": 5.75,
+          "Ls_prilet": 32.7
+        },
+        "zpet": {
+          "start": "2039-08-13",
+          "prilet": "2040-03-10",
+          "let_dni": 210,
+          "vinf_odlet_mars_km_s": 3.76,
+          "dv_odlet_mars_km_s": 1.506,
+          "vstup_zeme_km_s": 11.99
+        },
+        "pobyt_dni": 509,
+        "let_celkem_dni": 410,
+        "mise_celkem_dni": 919,
+        "dv_celkem_km_s": 6.575,
+        "davka_mSv": 870.0,
+        "davka_podil_limitu": 1.45
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2037-05-11",
+          "prilet": "2037-09-12",
+          "let_dni": 124,
+          "C3_km2_s2": 194.13,
+          "vinf_prilet_km_s": 14.02,
+          "dv_odlet_LEO_km_s": 9.988,
+          "dv_zachyt_mars_km_s": 10.208,
+          "vstup_mars_km_s": 14.87,
+          "Ls_prilet": 292.3
+        },
+        "zpet": {
+          "start": "2037-10-12",
+          "prilet": "2038-03-05",
+          "let_dni": 144,
+          "vinf_odlet_mars_km_s": 9.92,
+          "dv_odlet_mars_km_s": 6.409,
+          "vstup_zeme_km_s": 11.99
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 268,
+        "mise_celkem_dni": 298,
+        "dv_celkem_km_s": 26.605,
+        "davka_mSv": 417.0,
+        "davka_podil_limitu": 0.69
+      }
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2039-09-26",
+        "prilet": "2040-09-18",
+        "let_dni": 358,
+        "C3_km2_s2": 12.2,
+        "vinf_prilet_km_s": 2.66,
+        "dv_odlet_LEO_km_s": 3.725,
+        "dv_zachyt_mars_km_s": 0.901,
+        "vstup_mars_km_s": 5.61,
+        "Ls_prilet": 133.3
+      },
+      "posadka_rychla": {
+        "start": "2039-10-17",
+        "prilet": "2040-05-04",
+        "let_dni": 200,
+        "C3_km2_s2": 23.24,
+        "vinf_prilet_km_s": 3.93,
+        "dv_odlet_LEO_km_s": 4.2,
+        "dv_zachyt_mars_km_s": 1.616,
+        "vstup_mars_km_s": 6.31,
+        "Ls_prilet": 71.3
+      },
+      "okno_posadky_start_od_do": [
+        "2039-09-25",
+        "2039-11-06"
+      ],
+      "okno_posadky_sirka_dni": 43,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2039-10-17",
+          "prilet": "2040-05-04",
+          "let_dni": 200,
+          "C3_km2_s2": 23.24,
+          "vinf_prilet_km_s": 3.93,
+          "dv_odlet_LEO_km_s": 4.2,
+          "dv_zachyt_mars_km_s": 1.616,
+          "vstup_mars_km_s": 6.31,
+          "Ls_prilet": 71.3
+        },
+        "zpet": {
+          "start": "2041-09-28",
+          "prilet": "2042-04-26",
+          "let_dni": 210,
+          "vinf_odlet_mars_km_s": 4.15,
+          "dv_odlet_mars_km_s": 1.755,
+          "vstup_zeme_km_s": 11.97
+        },
+        "pobyt_dni": 512,
+        "let_celkem_dni": 410,
+        "mise_celkem_dni": 922,
+        "dv_celkem_km_s": 7.571,
+        "davka_mSv": 871.0,
+        "davka_podil_limitu": 1.45
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2039-05-29",
+          "prilet": "2039-10-12",
+          "let_dni": 136,
+          "C3_km2_s2": 288.91,
+          "vinf_prilet_km_s": 14.99,
+          "dv_odlet_LEO_km_s": 12.494,
+          "dv_zachyt_mars_km_s": 11.126,
+          "vstup_mars_km_s": 15.78,
+          "Ls_prilet": 334.4
+        },
+        "zpet": {
+          "start": "2039-11-11",
+          "prilet": "2040-04-11",
+          "let_dni": 152,
+          "vinf_odlet_mars_km_s": 9.97,
+          "dv_odlet_mars_km_s": 6.458,
+          "vstup_zeme_km_s": 11.99
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 288,
+        "mise_celkem_dni": 318,
+        "dv_celkem_km_s": 30.078,
+        "davka_mSv": 447.0,
+        "davka_podil_limitu": 0.74
+      }
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2041-10-21",
+        "prilet": "2042-09-02",
+        "let_dni": 316,
+        "C3_km2_s2": 9.76,
+        "vinf_prilet_km_s": 2.49,
+        "dv_odlet_LEO_km_s": 3.617,
+        "dv_zachyt_mars_km_s": 0.821,
+        "vstup_mars_km_s": 5.53,
+        "Ls_prilet": 146.7
+      },
+      "posadka_rychla": {
+        "start": "2041-11-22",
+        "prilet": "2042-06-10",
+        "let_dni": 200,
+        "C3_km2_s2": 23.61,
+        "vinf_prilet_km_s": 4.56,
+        "dv_odlet_LEO_km_s": 4.215,
+        "dv_zachyt_mars_km_s": 2.025,
+        "vstup_mars_km_s": 6.72,
+        "Ls_prilet": 106.7
+      },
+      "okno_posadky_start_od_do": [
+        "2041-11-02",
+        "2041-12-12"
+      ],
+      "okno_posadky_sirka_dni": 41,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2041-11-22",
+          "prilet": "2042-06-10",
+          "let_dni": 200,
+          "C3_km2_s2": 23.61,
+          "vinf_prilet_km_s": 4.56,
+          "dv_odlet_LEO_km_s": 4.215,
+          "dv_zachyt_mars_km_s": 2.025,
+          "vstup_mars_km_s": 6.72,
+          "Ls_prilet": 106.7
+        },
+        "zpet": {
+          "start": "2043-11-07",
+          "prilet": "2044-06-04",
+          "let_dni": 210,
+          "vinf_odlet_mars_km_s": 4.3,
+          "dv_odlet_mars_km_s": 1.855,
+          "vstup_zeme_km_s": 11.99
+        },
+        "pobyt_dni": 515,
+        "let_celkem_dni": 410,
+        "mise_celkem_dni": 925,
+        "dv_celkem_km_s": 8.096,
+        "davka_mSv": 872.0,
+        "davka_podil_limitu": 1.45
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2041-07-01",
+          "prilet": "2041-10-31",
+          "let_dni": 122,
+          "C3_km2_s2": 534.05,
+          "vinf_prilet_km_s": 21.28,
+          "dv_odlet_LEO_km_s": 17.859,
+          "dv_zachyt_mars_km_s": 17.198,
+          "vstup_mars_km_s": 21.85,
+          "Ls_prilet": 6.9
+        },
+        "zpet": {
+          "start": "2041-11-30",
+          "prilet": "2042-05-17",
+          "let_dni": 168,
+          "vinf_odlet_mars_km_s": 8.58,
+          "dv_odlet_mars_km_s": 5.227,
+          "vstup_zeme_km_s": 12.0
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 290,
+        "mise_celkem_dni": 320,
+        "dv_celkem_km_s": 40.284,
+        "davka_mSv": 450.0,
+        "davka_podil_limitu": 0.75
+      }
+    },
+    {
+      "naklad_min_energie": {
+        "start": "2043-11-24",
+        "prilet": "2044-07-21",
+        "let_dni": 240,
+        "C3_km2_s2": 9.03,
+        "vinf_prilet_km_s": 4.23,
+        "dv_odlet_LEO_km_s": 3.585,
+        "dv_zachyt_mars_km_s": 1.808,
+        "vstup_mars_km_s": 6.5,
+        "Ls_prilet": 147.3
+      },
+      "posadka_rychla": {
+        "start": "2043-12-28",
+        "prilet": "2044-07-15",
+        "let_dni": 200,
+        "C3_km2_s2": 21.25,
+        "vinf_prilet_km_s": 4.58,
+        "dv_odlet_LEO_km_s": 4.115,
+        "dv_zachyt_mars_km_s": 2.04,
+        "vstup_mars_km_s": 6.73,
+        "Ls_prilet": 144.2
+      },
+      "okno_posadky_start_od_do": [
+        "2043-12-06",
+        "2044-01-17"
+      ],
+      "okno_posadky_sirka_dni": 43,
+      "mise_dlouhy_pobyt": {
+        "tam": {
+          "start": "2043-12-28",
+          "prilet": "2044-07-15",
+          "let_dni": 200,
+          "C3_km2_s2": 21.25,
+          "vinf_prilet_km_s": 4.58,
+          "dv_odlet_LEO_km_s": 4.115,
+          "dv_zachyt_mars_km_s": 2.04,
+          "vstup_mars_km_s": 6.73,
+          "Ls_prilet": 144.2
+        },
+        "zpet": {
+          "start": "2045-12-11",
+          "prilet": "2046-07-09",
+          "let_dni": 210,
+          "vinf_odlet_mars_km_s": 3.58,
+          "dv_odlet_mars_km_s": 1.399,
+          "vstup_zeme_km_s": 12.0
+        },
+        "pobyt_dni": 514,
+        "let_celkem_dni": 410,
+        "mise_celkem_dni": 924,
+        "dv_celkem_km_s": 7.554,
+        "davka_mSv": 872.0,
+        "davka_podil_limitu": 1.45
+      },
+      "mise_kratky_pobyt_bez_veneri": {
+        "tam": {
+          "start": "2043-08-01",
+          "prilet": "2043-11-19",
+          "let_dni": 110,
+          "C3_km2_s2": 834.74,
+          "vinf_prilet_km_s": 27.77,
+          "dv_odlet_LEO_km_s": 23.192,
+          "dv_zachyt_mars_km_s": 23.559,
+          "vstup_mars_km_s": 28.2,
+          "Ls_prilet": 36.0
+        },
+        "zpet": {
+          "start": "2043-12-19",
+          "prilet": "2044-06-22",
+          "let_dni": 186,
+          "vinf_odlet_mars_km_s": 6.72,
+          "dv_odlet_mars_km_s": 3.661,
+          "vstup_zeme_km_s": 11.99
+        },
+        "pobyt_dni": 30,
+        "let_celkem_dni": 296,
+        "mise_celkem_dni": 326,
+        "dv_celkem_km_s": 50.411,
+        "davka_mSv": 459.0,
+        "davka_podil_limitu": 0.77
+      }
+    }
+  ],
+  "sverky": {
+    "DRA5_2037_tam": {
+      "start": "2037-08-27",
+      "prilet": "2038-02-17",
+      "let_dni": 174,
+      "C3_km2_s2": 18.46,
+      "vinf_prilet_km_s": 4.12,
+      "dv_odlet_LEO_km_s": 3.997,
+      "dv_zachyt_mars_km_s": 1.734,
+      "vstup_mars_km_s": 6.43,
+      "Ls_prilet": 17.4
+    },
+    "DRA5_2037_zpet": {
+      "start": "2039-08-10",
+      "prilet": "2040-02-27",
+      "let_dni": 201,
+      "vinf_odlet_mars_km_s": 3.85,
+      "dv_odlet_mars_km_s": 1.561,
+      "vstup_zeme_km_s": 12.43
+    },
+    "InSight_2018": {
+      "start": "2018-05-05",
+      "prilet": "2018-11-26",
+      "let_dni": 205,
+      "C3_km2_s2": 8.2,
+      "vinf_prilet_km_s": 2.98,
+      "dv_odlet_LEO_km_s": 3.548,
+      "dv_zachyt_mars_km_s": 1.063,
+      "vstup_mars_km_s": 5.77,
+      "Ls_prilet": 295.2
+    },
+    "Perseverance_2020": {
+      "start": "2020-07-30",
+      "prilet": "2021-02-18",
+      "let_dni": 203,
+      "C3_km2_s2": 14.46,
+      "vinf_prilet_km_s": 2.56,
+      "dv_odlet_LEO_km_s": 3.824,
+      "dv_zachyt_mars_km_s": 0.855,
+      "vstup_mars_km_s": 5.56,
+      "Ls_prilet": 5.2
+    }
+  }
+}

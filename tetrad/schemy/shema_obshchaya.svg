@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1315" role="img" aria-label="General diagram of the workbook: steps from A0 to D2 with the numbers of worksheet questions and the branches" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="sip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#4a5a73"/></marker></defs>
+<rect x="20" y="20" width="106" height="264" rx="8" fill="#1a56c4"/>
+<text x="73" y="152.0" font-size="18" font-weight="600" fill="#ffffff" text-anchor="middle" transform="rotate(-90 73 152.0)" dominant-baseline="middle">A. Start</text>
+<rect x="20" y="334" width="106" height="379" rx="8" fill="#1a56c4"/>
+<text x="73" y="523.5" font-size="18" font-weight="600" fill="#ffffff" text-anchor="middle" transform="rotate(-90 73 523.5)" dominant-baseline="middle">B. Causes</text>
+<rect x="20" y="835" width="106" height="168" rx="8" fill="#1a56c4"/>
+<text x="73" y="919.0" font-size="18" font-weight="600" fill="#ffffff" text-anchor="middle" transform="rotate(-90 73 919.0)" dominant-baseline="middle">C. Choice</text>
+<rect x="20" y="1053" width="106" height="187" rx="8" fill="#1a56c4"/>
+<text x="73" y="1146.5" font-size="18" font-weight="600" fill="#ffffff" text-anchor="middle" transform="rotate(-90 73 1146.5)" dominant-baseline="middle">D. Plan and check</text>
+<rect x="150" y="20" width="470" height="72" rx="8" fill="#eaf0fa" stroke="#1a56c4" stroke-width="1.5"/>
+<text x="166" y="47" font-size="17" font-weight="600" fill="#111111">A0. Frame of the task</text>
+<text x="166" y="69" font-size="14.5" fill="#111111">only if the statement of the task has an essential gap</text>
+<rect x="150" y="116" width="470" height="72" rx="8" fill="#eaf0fa" stroke="#1a56c4" stroke-width="1.5"/>
+<text x="166" y="143" font-size="17" font-weight="600" fill="#111111">A1. Original question and essential conditions</text>
+<text x="166" y="165" font-size="14.5" fill="#111111">worksheet: the fork in four fields, the line “Result”</text>
+<rect x="150" y="212" width="470" height="72" rx="8" fill="#eaf0fa" stroke="#1a56c4" stroke-width="1.5"/>
+<text x="166" y="239" font-size="17" font-weight="600" fill="#111111">A2. Usual move and expectation before prompts</text>
+<text x="166" y="261" font-size="14.5" fill="#111111">question 1; gates from the conditions of the task</text>
+<rect x="150" y="334" width="470" height="91" rx="8" fill="#eaf0fa" stroke="#1a56c4" stroke-width="1.5"/>
+<text x="166" y="361" font-size="17" font-weight="600" fill="#111111">B1. Where exactly the state changes</text>
+<text x="166" y="383" font-size="14.5" fill="#111111">worksheet question B1, question 1a: course of the event</text>
+<text x="166" y="402" font-size="14.5" fill="#111111">and the transition that rests on an assumption for now</text>
+<rect x="150" y="449" width="470" height="72" rx="8" fill="#eaf0fa" stroke="#1a56c4" stroke-width="1.5"/>
+<text x="166" y="476" font-size="17" font-weight="600" fill="#111111">B2. Sources of the information, and the versions</text>
+<text x="166" y="498" font-size="14.5" fill="#111111">questions 2 and 2a</text>
+<rect x="150" y="545" width="470" height="72" rx="8" fill="#eaf0fa" stroke="#1a56c4" stroke-width="1.5"/>
+<text x="166" y="572" font-size="17" font-weight="600" fill="#111111">B3. An exact question to the disputed link</text>
+<text x="166" y="594" font-size="14.5" fill="#111111">questions 3, 4 and 5; whom to ask</text>
+<rect x="150" y="641" width="470" height="72" rx="8" fill="#eaf0fa" stroke="#1a56c4" stroke-width="1.5"/>
+<text x="166" y="668" font-size="17" font-weight="600" fill="#111111">B4. The answer is back in the overall picture</text>
+<text x="166" y="690" font-size="14.5" fill="#111111">the same object, place, moment, units</text>
+<rect x="150" y="835" width="470" height="72" rx="8" fill="#eaf0fa" stroke="#1a56c4" stroke-width="1.5"/>
+<text x="166" y="862" font-size="17" font-weight="600" fill="#111111">C1. Which measures act, and on which cause</text>
+<text x="166" y="884" font-size="14.5" fill="#111111">question 6; “leave it as it is” is also an option</text>
+<rect x="150" y="931" width="470" height="72" rx="8" fill="#eaf0fa" stroke="#1a56c4" stroke-width="1.5"/>
+<text x="166" y="958" font-size="17" font-weight="600" fill="#111111">C2. Comparison and preliminary choice</text>
+<text x="166" y="980" font-size="14.5" fill="#111111">questions 7, 7a, 8 and 8a</text>
+<rect x="150" y="1053" width="470" height="72" rx="8" fill="#eaf0fa" stroke="#1a56c4" stroke-width="1.5"/>
+<text x="166" y="1080" font-size="17" font-weight="600" fill="#111111">D1. Who does it, by when, who can stop it</text>
+<text x="166" y="1102" font-size="14.5" fill="#111111">question 9; only for a permitted step</text>
+<rect x="150" y="1149" width="470" height="91" rx="8" fill="#eaf0fa" stroke="#1a56c4" stroke-width="1.5"/>
+<text x="166" y="1176" font-size="17" font-weight="600" fill="#111111">D2. Check against the original question</text>
+<text x="166" y="1198" font-size="14.5" fill="#111111">question 10, worksheet row D2*;</text>
+<text x="166" y="1217" font-size="14.5" fill="#111111">is everything counted, what is lost, is the aim reached</text>
+<path d="M385 92 V114" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<path d="M385 188 V210" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<path d="M385 284 V332" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<path d="M385 425 V447" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<path d="M385 521 V543" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<path d="M385 617 V639" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<path d="M385 907 V929" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<path d="M385 1003 V1051" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<path d="M385 1125 V1147" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<path d="M385 733 L560 773 L385 813 L210 773 Z" fill="#fff7e0" stroke="#b58100" stroke-width="1.5"/>
+<text x="385.0" y="778" font-size="17" font-weight="600" fill="#111111" text-anchor="middle">Is a measure being chosen?</text>
+<path d="M385 713 V731" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<path d="M385 813 V833" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<text x="395.0" y="829" font-size="15" font-weight="600" fill="#7a5600" text-anchor="start">yes</text>
+<path d="M560 773 H645 V1195 H622" fill="none" stroke="#1a56c4" stroke-width="2" marker-end="url(#sip)"/>
+<text x="572" y="765" font-size="15" font-weight="600" fill="#7a5600" text-anchor="start">no</text>
+<rect x="652" y="1010" width="328" height="60" rx="8" fill="#fff7e0" stroke="#b58100" stroke-width="1.2"/>
+<text x="668" y="1034" font-size="14.5" fill="#111111" text-anchor="start">No choice: answer 7a, 8 and 8a</text>
+<text x="668" y="1054" font-size="14.5" fill="#111111" text-anchor="start">and go straight to D2</text>
+<rect x="690" y="134" width="290" height="72" rx="8" fill="#ffffff" stroke="#7a8699" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="706" y="161" font-size="17" font-weight="600" fill="#111111">Gates from the task's conditions</text>
+<text x="706" y="183" font-size="14.5" fill="#111111">another person set the conditions</text>
+<path d="M620 230 H655 V170 H688" fill="none" stroke="#7a8699" stroke-width="1.5" marker-end="url(#sip)"/>
+<rect x="690" y="222" width="290" height="72" rx="8" fill="#ffffff" stroke="#7a8699" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="706" y="249" font-size="17" font-weight="600" fill="#111111">Dependence on a model (MDO)</text>
+<text x="706" y="271" font-size="14.5" fill="#111111">a rule seems mandatory</text>
+<path d="M620 258 H688" fill="none" stroke="#7a8699" stroke-width="1.5" marker-end="url(#sip)"/>
+<path d="M720 294 V318 H660 V348 H622" fill="none" stroke="#7a8699" stroke-width="1.5" marker-end="url(#sip)"/>
+<rect x="690" y="342" width="290" height="91" rx="8" fill="#ffffff" stroke="#7a8699" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="706" y="369" font-size="17" font-weight="600" fill="#111111">Branch 1a</text>
+<text x="706" y="391" font-size="14.5" fill="#111111">B1 gave more than one boundary, or</text>
+<text x="706" y="410" font-size="14.5" fill="#111111">an open question remains</text>
+<path d="M620 372 H688" fill="none" stroke="#7a8699" stroke-width="1.5" marker-end="url(#sip)"/>
+<path d="M690 405 H622" fill="none" stroke="#7a8699" stroke-width="1.5" marker-end="url(#sip)"/>
+<rect x="690" y="449" width="290" height="91" rx="8" fill="#ffffff" stroke="#7a8699" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="706" y="476" font-size="17" font-weight="600" fill="#111111">Going through the versions</text>
+<text x="706" y="498" font-size="14.5" fill="#111111">several participants act,</text>
+<text x="706" y="517" font-size="14.5" fill="#111111">each with their own aims; five steps</text>
+<path d="M620 474 H688" fill="none" stroke="#7a8699" stroke-width="1.5" marker-end="url(#sip)"/>
+<path d="M690 505 H622" fill="none" stroke="#7a8699" stroke-width="1.5" marker-end="url(#sip)"/>
+<rect x="690" y="900" width="290" height="91" rx="8" fill="#ffffff" stroke="#7a8699" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="706" y="927" font-size="17" font-weight="600" fill="#111111">Opponent</text>
+<text x="706" y="949" font-size="14.5" fill="#111111">the other side knows my method</text>
+<text x="706" y="968" font-size="14.5" fill="#111111">or may know it; five steps</text>
+<path d="M620 945 H688" fill="none" stroke="#7a8699" stroke-width="1.5" marker-end="url(#sip)"/>
+<path d="M690 975 H622" fill="none" stroke="#7a8699" stroke-width="1.5" marker-end="url(#sip)"/>
+<rect x="690" y="1149" width="290" height="91" rx="8" fill="#ffffff" stroke="#7a8699" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="706" y="1176" font-size="17" font-weight="600" fill="#111111">Traps and contribution</text>
+<text x="706" y="1198" font-size="14.5" fill="#111111">mark two or three traps;</text>
+<text x="706" y="1217" font-size="14.5" fill="#111111">what changes without the method</text>
+<path d="M620 1172 H688" fill="none" stroke="#7a8699" stroke-width="1.5" marker-end="url(#sip)"/>
+<path d="M690 1220 H622" fill="none" stroke="#7a8699" stroke-width="1.5" marker-end="url(#sip)"/>
+<text x="20" y="1278" font-size="14.5" fill="#111111" text-anchor="start">Returns from D2: a new cause leads to B, a new condition of choice to C, a failure of execution to D, a different task opens a new A.</text>
+<text x="20" y="1302" font-size="14.5" fill="#111111" text-anchor="start">The light blocks on the right are opened on their condition and return to the step. Traps and contribution are marked in every analysis.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplNTFkNTgwZS1iNzBmLTQ1OWYtODQzZi1jMDg3ZjliZjk0ZjMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHrd3DOItRVjzjajCcfeFa4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkZDBjYTUxNi02MzIyLTQzOTktYmE1ZS1kZTY4MDJiN2I3ZTlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNopqH0YziQX3laH5ZMFFxKBwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggsjpBw++9ZLXMfmPx8ywZppJ2wmUlvuMvIf9E22p+P1OkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBdLT9rcH7dKSytaBB0PbvwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILbiEQR8zTn3+CFYG0GHbD+YkWsCs5JKYh4h1hPaMY7tZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSrzZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmU1MWQ1ODBlLWI3MGYtNDU5Zi04NDNmLWMwODdmOWJmOTRmMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU4NDY0ODM5LWJkN2UtNGM1OS1iNDNhLWU2NDMyN2MwOWE1N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCyOkHD771ktcx+Y/HzLBmmknbCZSW+4y8h/0Tban4/U6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggnKIxERoF/eJmVSPUD/cTQEIC4+pZWrQxOvVZ3BvKIhuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggE/hRKVqUSRmrZPVrNmVNlfheDj6aPPrrG2pmN6ii7Dx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQN5/qLkU0bPaYtPLT3SGMFz770n+mpCFSR/rXmMDY2uQN+oAK4cFjCAV21wHulxGtfm8BMdhAfA9djVfOcm7W1E=</c2pa:manifest></metadata></svg>

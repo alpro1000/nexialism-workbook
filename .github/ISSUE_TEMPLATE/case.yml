@@ -1,0 +1,47 @@
+name: A case from practice
+description: The workbook helped, got in the way or said nothing
+title: "Case: "
+labels: ["case"]
+body:
+  - type: textarea
+    id: known
+    attributes:
+      label: What was known at the start, and which decision was at stake
+      description: Please leave out personal data and confidential documents.
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: Step, question, branch or form, and the version of the workbook
+      placeholder: B1, question 7a, v2.6.19
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: What happened
+      options:
+        - It helped
+        - It got in the way
+        - It said nothing where a question was needed
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What happened exactly, and what confirms it
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose to change, if anything
+  - type: input
+    id: name
+    attributes:
+      label: Name for the list of changes, or "do not name me"
+  - type: input
+    id: ai
+    attributes:
+      label: If AI took part, which model

@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="752pt" height="966pt" viewbox="0.00 0.00 751.51 965.92" role="img" aria-label="A–B. From the task to a link that can be checked" xmlns:c2pa="http://c2pa.org/manifest">
+<g id="discovery-graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 952.96)">
+<title>A–B. From the task to a link that can be checked</title>
+<polygon fill="white" stroke="transparent" points="-12.96,12.96 -12.96,-952.96 738.55,-952.96 738.55,12.96 -12.96,12.96"></polygon>
+<!-- s -->
+<g id="discovery-node1" class="node">
+<title>s</title>
+<polygon fill="#e4edf8" stroke="#487170" points="725.71,-940 358.67,-940 264.25,-904 631.29,-904 725.71,-940"></polygon>
+<text text-anchor="middle" x="494.98" y="-918.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">A. Task and initial information</text>
+</g>
+<!-- a -->
+<g id="discovery-node2" class="node">
+<title>a</title>
+<polygon fill="#eff6f5" stroke="#487170" points="652.48,-877 337.48,-877 337.48,-841 652.48,-841 652.48,-877"></polygon>
+<text text-anchor="middle" x="494.98" y="-862.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Define the level, the stage and the result.</text>
+<text text-anchor="middle" x="494.98" y="-848.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Write down the usual move before prompts</text>
+</g>
+<!-- s&#45;&gt;a -->
+<g id="discovery-edge1" class="edge">
+<title>s-&gt;a</title>
+<path fill="none" stroke="#476561" d="M494.98,-903.68C494.98,-897.71 494.98,-890.9 494.98,-884.46"></path>
+<polygon fill="#476561" stroke="#476561" points="497.5,-884.35 494.98,-877.15 492.46,-884.35 497.5,-884.35"></polygon>
+</g>
+<!-- b -->
+<g id="discovery-node3" class="node">
+<title>b</title>
+<polygon fill="#eff6f5" stroke="#487170" points="649.48,-814 340.48,-814 340.48,-778 649.48,-778 649.48,-814"></polygon>
+<text text-anchor="middle" x="494.98" y="-792.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Gates of the task and conditions of sufficiency</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="discovery-edge2" class="edge">
+<title>a-&gt;b</title>
+<path fill="none" stroke="#476561" d="M494.98,-840.68C494.98,-834.71 494.98,-827.9 494.98,-821.46"></path>
+<polygon fill="#476561" stroke="#476561" points="497.5,-821.35 494.98,-814.15 492.46,-821.35 497.5,-821.35"></polygon>
+</g>
+<!-- c -->
+<g id="discovery-node4" class="node">
+<title>c</title>
+<polygon fill="#eff6f5" stroke="#487170" points="670.98,-751 318.98,-751 318.98,-715 670.98,-715 670.98,-751"></polygon>
+<text text-anchor="middle" x="494.98" y="-736.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">1a, pass 1. What happens in sequence</text>
+<text text-anchor="middle" x="494.98" y="-722.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and what changes at the same time?</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="discovery-edge3" class="edge">
+<title>b-&gt;c</title>
+<path fill="none" stroke="#476561" d="M494.98,-777.68C494.98,-771.71 494.98,-764.9 494.98,-758.46"></path>
+<polygon fill="#476561" stroke="#476561" points="497.5,-758.35 494.98,-751.15 492.46,-758.35 497.5,-758.35"></polygon>
+</g>
+<!-- d -->
+<g id="discovery-node5" class="node">
+<title>d</title>
+<polygon fill="#eff6f5" stroke="#487170" points="646.98,-688 342.98,-688 342.98,-652 646.98,-652 646.98,-688"></polygon>
+<text text-anchor="middle" x="494.98" y="-673.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">2–3. Separate facts from assumptions.</text>
+<text text-anchor="middle" x="494.98" y="-659.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Single out the disputed transition</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="discovery-edge4" class="edge">
+<title>c-&gt;d</title>
+<path fill="none" stroke="#476561" d="M494.98,-714.68C494.98,-708.71 494.98,-701.9 494.98,-695.46"></path>
+<polygon fill="#476561" stroke="#476561" points="497.5,-695.35 494.98,-688.15 492.46,-695.35 497.5,-695.35"></polygon>
+</g>
+<!-- e -->
+<g id="discovery-node6" class="node">
+<title>e</title>
+<polygon fill="#fff0cb" stroke="#487170" points="494.98,-625 346.98,-589 494.98,-553 642.98,-589 494.98,-625"></polygon>
+<text text-anchor="middle" x="494.98" y="-592.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Are the facts or the standard</text>
+<text text-anchor="middle" x="494.98" y="-578.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">already sufficient?</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="discovery-edge5" class="edge">
+<title>d-&gt;e</title>
+<path fill="none" stroke="#476561" d="M494.98,-651.86C494.98,-646.13 494.98,-639.46 494.98,-632.66"></path>
+<polygon fill="#476561" stroke="#476561" points="497.5,-632.48 494.98,-625.28 492.46,-632.48 497.5,-632.48"></polygon>
+</g>
+<!-- f -->
+<g id="discovery-node7" class="node">
+<title>f</title>
+<polygon fill="#eff6f5" stroke="#487170" points="517.48,-516 224.48,-516 224.48,-480 517.48,-480 517.48,-516"></polygon>
+<text text-anchor="middle" x="370.98" y="-501.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">4–5. Compare the versions.</text>
+<text text-anchor="middle" x="370.98" y="-487.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Choose an observation that tells them apart</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="discovery-edge7" class="edge">
+<title>e-&gt;f</title>
+<path fill="none" stroke="#476561" d="M458.45,-561.78C440.12,-548.63 418.21,-532.9 400.9,-520.47"></path>
+<polygon fill="#476561" stroke="#476561" points="402.06,-518.21 394.74,-516.05 399.12,-522.3 402.06,-518.21"></polygon>
+<text text-anchor="middle" x="434.98" y="-532" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- x -->
+<g id="discovery-node13" class="node">
+<title>x</title>
+<ellipse fill="#d9eeea" stroke="#487170" cx="423.98" cy="-18" rx="232.41" ry="18"></ellipse>
+<text text-anchor="middle" x="423.98" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Pass the explanation to C or to the final check</text>
+</g>
+<!-- e&#45;&gt;x -->
+<g id="discovery-edge6" class="edge">
+<title>e-&gt;x</title>
+<path fill="none" stroke="#476561" d="M539.75,-563.82C561.49,-548.54 582.98,-526.49 582.98,-499 582.98,-499 582.98,-499 582.98,-80 582.98,-62.05 547.2,-47.4 509.58,-36.96"></path>
+<polygon fill="#476561" stroke="#476561" points="510.16,-34.51 502.55,-35.06 508.84,-39.37 510.16,-34.51"></polygon>
+<text text-anchor="middle" x="589.98" y="-297" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- g -->
+<g id="discovery-node8" class="node">
+<title>g</title>
+<polygon fill="#eff6f5" stroke="#487170" points="440.48,-453 141.48,-453 141.48,-417 440.48,-417 440.48,-453"></polygon>
+<text text-anchor="middle" x="290.98" y="-438.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">1a, pass 2. State an exact question.</text>
+<text text-anchor="middle" x="290.98" y="-424.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Choose a method and who will do it</text>
+</g>
+<!-- f&#45;&gt;g -->
+<g id="discovery-edge8" class="edge">
+<title>f-&gt;g</title>
+<path fill="none" stroke="#476561" d="M348.27,-479.68C339.24,-472.8 328.76,-464.81 319.25,-457.55"></path>
+<polygon fill="#476561" stroke="#476561" points="320.72,-455.51 313.47,-453.15 317.67,-459.52 320.72,-455.51"></polygon>
+</g>
+<!-- h -->
+<g id="discovery-node9" class="node">
+<title>h</title>
+<polygon fill="#fff0cb" stroke="#487170" points="290.98,-390 98.98,-354 290.98,-318 482.98,-354 290.98,-390"></polygon>
+<text text-anchor="middle" x="290.98" y="-357.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Is evidence available</text>
+<text text-anchor="middle" x="290.98" y="-343.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">within this stage?</text>
+</g>
+<!-- g&#45;&gt;h -->
+<g id="discovery-edge9" class="edge">
+<title>g-&gt;h</title>
+<path fill="none" stroke="#476561" d="M290.98,-416.86C290.98,-411.13 290.98,-404.46 290.98,-397.66"></path>
+<polygon fill="#476561" stroke="#476561" points="293.5,-397.48 290.98,-390.28 288.46,-397.48 293.5,-397.48"></polygon>
+</g>
+<!-- i -->
+<g id="discovery-node10" class="node">
+<title>i</title>
+<polygon fill="#e4edf8" stroke="#487170" points="514.96,-281 115.71,-281 13,-245 412.25,-245 514.96,-281"></polygon>
+<text text-anchor="middle" x="263.98" y="-259.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Get the answer, the source and the conditions</text>
+</g>
+<!-- h&#45;&gt;i -->
+<g id="discovery-edge10" class="edge">
+<title>h-&gt;i</title>
+<path fill="none" stroke="#476561" d="M280.93,-319.86C277.77,-309.46 274.35,-298.18 271.41,-288.49"></path>
+<polygon fill="#476561" stroke="#476561" points="273.77,-287.6 269.27,-281.44 268.95,-289.06 273.77,-287.6"></polygon>
+<text text-anchor="middle" x="281.98" y="-297" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- k -->
+<g id="discovery-node12" class="node">
+<title>k</title>
+<polygon fill="#eff6f5" stroke="#487170" points="553.48,-99 294.48,-99 294.48,-63 553.48,-63 553.48,-99"></polygon>
+<text text-anchor="middle" x="423.98" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Record the gap, a provisional result</text>
+<text text-anchor="middle" x="423.98" y="-70.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">and the consequence for the decision</text>
+</g>
+<!-- h&#45;&gt;k -->
+<g id="discovery-edge11" class="edge">
+<title>h-&gt;k</title>
+<path fill="none" stroke="#476561" d="M385.31,-335.64C442.2,-323.04 506.89,-304.17 523.98,-281 534.87,-266.24 553.9,-158.91 517.98,-112 515.69,-109.01 513.1,-106.32 510.29,-103.88"></path>
+<polygon fill="#476561" stroke="#476561" points="511.45,-101.61 504.2,-99.25 508.4,-105.62 511.45,-101.61"></polygon>
+<text text-anchor="middle" x="546.98" y="-224" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No</text>
+</g>
+<!-- j -->
+<g id="discovery-node11" class="node">
+<title>j</title>
+<polygon fill="#fff0cb" stroke="#487170" points="261.98,-208 110.98,-172 261.98,-136 412.98,-172 261.98,-208"></polygon>
+<text text-anchor="middle" x="261.98" y="-175.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">Does the answer</text>
+<text text-anchor="middle" x="261.98" y="-161.6" font-family="DejaVu Sans" font-size="13.00" fill="#183d3c">fit our question?</text>
+</g>
+<!-- i&#45;&gt;j -->
+<g id="discovery-edge12" class="edge">
+<title>i-&gt;j</title>
+<path fill="none" stroke="#476561" d="M263.59,-244.84C263.41,-236.47 263.17,-225.98 262.94,-215.64"></path>
+<polygon fill="#476561" stroke="#476561" points="265.45,-215.3 262.77,-208.16 260.41,-215.41 265.45,-215.3"></polygon>
+</g>
+<!-- j&#45;&gt;g -->
+<g id="discovery-edge14" class="edge">
+<title>j-&gt;g</title>
+<path fill="none" stroke="#476561" d="M141.13,-179.33C63.68,-189.61 -18.48,-215.68 3.98,-281 23.95,-339.1 36.98,-357.29 88.98,-390 105.9,-400.64 125.01,-408.74 144.57,-414.89"></path>
+<polygon fill="#476561" stroke="#476561" points="143.88,-417.31 151.5,-416.98 145.34,-412.49 143.88,-417.31"></polygon>
+<text text-anchor="middle" x="85.98" y="-297" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No, can be clarified</text>
+</g>
+<!-- j&#45;&gt;k -->
+<g id="discovery-edge15" class="edge">
+<title>j-&gt;k</title>
+<path fill="none" stroke="#476561" d="M306.68,-146.44C331.76,-132.66 362.7,-115.67 386.5,-102.59"></path>
+<polygon fill="#476561" stroke="#476561" points="387.92,-104.69 393.02,-99.01 385.49,-100.27 387.92,-104.69"></polygon>
+<text text-anchor="middle" x="439.98" y="-115" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">No, it cannot</text>
+</g>
+<!-- j&#45;&gt;x -->
+<g id="discovery-edge13" class="edge">
+<title>j-&gt;x</title>
+<path fill="none" stroke="#476561" d="M255.56,-137.12C253.15,-113.76 254.27,-83.37 270.98,-63 280.16,-51.81 291.99,-43.35 304.99,-36.99"></path>
+<polygon fill="#476561" stroke="#476561" points="306.39,-39.12 311.9,-33.84 304.3,-34.53 306.39,-39.12"></polygon>
+<text text-anchor="middle" x="277.98" y="-78.5" font-family="DejaVu Sans" font-size="10.00" fill="#37514f">Yes</text>
+</g>
+<!-- k&#45;&gt;x -->
+<g id="discovery-edge16" class="edge">
+<title>k-&gt;x</title>
+<path fill="none" stroke="#476561" d="M423.98,-62.68C423.98,-56.71 423.98,-49.9 423.98,-43.46"></path>
+<polygon fill="#476561" stroke="#476561" points="426.5,-43.35 423.98,-36.15 421.46,-43.35 426.5,-43.35"></polygon>
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmMmQ5ZGMzYi1iMjgyLTQzMzQtYTdiNy1lY2U0NTRmNDMwMzIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMBNmQhnU5SDqiOWrVCjwxYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowMDA4ODJkNS1hM2I3LTQ2Y2MtYWUxYi1lMzlmN2Y4NTM5YjlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoRnTknfo+3AplogUZb3tk8AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggyUQh6MdT1Rzq33oV7gPO2G69NTYye8Kq1IdogqkrisKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJ3lT4xzXIgB3W+6jUlQ0E8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKnQm/PEPIG+kK9vu75xx1WhHV31uiRcHdJdQWTYkQEbZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTCdZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmYyZDlkYzNiLWIyODItNDMzNC1hN2I3LWVjZTQ1NGY0MzAzMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVkMDlmMzY2LWQwZmEtNDhiMi05ZTRiLTAxZTA3MzljMWQ5YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDJRCHox1PVHOrfehXuA87Ybr01NjJ7wqrUh2iCqSuKwqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggYrbS7YE1rV2MT3+3FPwoEqfBG+S+PnTLMhSftKdz6keiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg+stMg+gcGr5oNkIOhUWsbOpn83dhoD1W4NMF1YOT9IF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDAELIO6m7jNb+3vP2Y1EbKJ5b+BLi26dfqRHsEFrFvHVd5KuuWQYD74b748V1DsObbBT2yJBhrM/SQ/ag5iFKo=</c2pa:manifest></metadata></svg>

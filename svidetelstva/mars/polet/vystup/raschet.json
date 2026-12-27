@@ -1,0 +1,73 @@
+{
+ "mise": {
+  "2031": {
+   "start": "2031-02-20",
+   "prilet": "2031-09-08",
+   "vzlet": "2033-02-02",
+   "zeme": "2033-08-31"
+  },
+  "2033": {
+   "start": "2033-04-18",
+   "prilet": "2033-11-04",
+   "vzlet": "2035-05-08",
+   "zeme": "2035-11-22"
+  },
+  "2035": {
+   "start": "2035-06-29",
+   "prilet": "2036-01-15",
+   "vzlet": "2037-07-08",
+   "zeme": "2038-01-20"
+  }
+ },
+ "let_tam": 200,
+ "pobyt": 550,
+ "let_zpet": 198,
+ "celkem": 948,
+ "davka_mSv": 872.0,
+ "davka_podil": 1.4533333333333334,
+ "dv_celkem": 5413,
+ "podil_paliva_rovnice": 0.7841683618014563,
+ "podil_paliva_zdroj": 0.7668997668997669,
+ "bez_kysliku_t": 17.2,
+ "nizka_orbita_t": 23.7,
+ "mezi_priletem_a_startem": 588,
+ "prace_dni": 480,
+ "kg_h_25": 2.170138888888889,
+ "kg_h_31": 2.6909722222222223,
+ "krat_moxie": 180.8449074074074,
+ "krat_celkem": 204918.03278688525,
+ "cryofill_kg": 74.88,
+ "cekani_do_vzletu": 750,
+ "ztraty": [
+  {
+   "procent": 0.0,
+   "k_odletu_t": 24.99999999999987,
+   "vzlet_bez_vyroby_t": 25.0,
+   "dorabeni_kg_h": 0.0
+  },
+  {
+   "procent": 0.05,
+   "k_odletu_t": 22.220066797006474,
+   "vzlet_bez_vyroby_t": 17.180620673937533,
+   "dorabeni_kg_h": 0.5208333333333334
+  },
+  {
+   "procent": 0.1,
+   "k_odletu_t": 19.84290792951996,
+   "vzlet_bez_vyroby_t": 11.804733258922656,
+   "dorabeni_kg_h": 1.0416666666666667
+  },
+  {
+   "procent": 0.2,
+   "k_odletu_t": 16.047918103447916,
+   "vzlet_bez_vyroby_t": 5.569881738593261,
+   "dorabeni_kg_h": 2.0833333333333335
+  }
+ ],
+ "nto_palivo_t": 30.033,
+ "nto_start_t": 36.827,
+ "nto_nad_limit_t": 11.826999999999998,
+ "zkouska_vzlet": "2033-04-18",
+ "prah_ztrat_procent": 0.20833333333333337,
+ "druhy_naklad_dni": 602
+}

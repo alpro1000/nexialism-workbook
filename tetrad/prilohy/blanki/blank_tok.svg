@@ -1,0 +1,60 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1100' height='700' viewBox='0 0 1100 700'>
+<title>Form for a decision sheet with a flow</title>
+<defs><marker id='h' markerWidth='10' markerHeight='8' refX='9' refY='4' orient='auto'><path d='M0,0 L10,4 L0,8 z' fill='#333'/></marker></defs>
+<rect width='1100' height='700' fill='#ffffff'/>
+<text x='30' y='34' font-family='Arial, Helvetica, sans-serif' font-size='20' font-weight='bold'>Form: decision sheet with a flow (form 6)</text>
+<text x='30' y='56' font-family='Arial, Helvetica, sans-serif' font-size='13' fill='#444'>Form from TASK 33, not tested on cases. Do not use more than 15 nodes: the sheet becomes unreadable.</text>
+<text x='30' y='92' font-family='Arial, Helvetica, sans-serif' font-size='14' font-weight='bold'>Decision:</text>
+<line x1='280' y1='94' x2='1070' y2='94' stroke='#999'/>
+<text x='30' y='120' font-family='Arial, Helvetica, sans-serif' font-size='14' font-weight='bold'>The fork and what switches it:</text>
+<line x1='280' y1='122' x2='1070' y2='122' stroke='#999'/>
+<text x='30' y='148' font-family='Arial, Helvetica, sans-serif' font-size='14' font-weight='bold'>First step and who does it:</text>
+<line x1='280' y1='150' x2='1070' y2='150' stroke='#999'/>
+<text x='120' y='200' font-family='Arial, Helvetica, sans-serif' font-size='14' font-weight='bold' text-anchor='middle'>Information</text>
+<text x='120' y='218' font-family='Arial, Helvetica, sans-serif' font-size='11' fill='#666' text-anchor='middle'>kind: record / measurement / standard / estimate / words</text>
+<rect x='30' y='235' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<rect x='30' y='315' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<rect x='30' y='395' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<line x1='212' y1='343' x2='243' y2='343' stroke='#333' stroke-width='1.5' marker-end='url(#h)'/>
+<text x='335' y='200' font-family='Arial, Helvetica, sans-serif' font-size='14' font-weight='bold' text-anchor='middle'>Rules</text>
+<text x='335' y='218' font-family='Arial, Helvetica, sans-serif' font-size='11' fill='#666' text-anchor='middle'>document, clause, what it requires</text>
+<rect x='245' y='235' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<rect x='245' y='315' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<rect x='245' y='395' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<line x1='427' y1='343' x2='458' y2='343' stroke='#333' stroke-width='1.5' marker-end='url(#h)'/>
+<text x='550' y='200' font-family='Arial, Helvetica, sans-serif' font-size='14' font-weight='bold' text-anchor='middle'>Fork</text>
+<text x='550' y='218' font-family='Arial, Helvetica, sans-serif' font-size='11' fill='#666' text-anchor='middle'>the unknown that switches it</text>
+<rect x='460' y='235' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<polygon points='550,315 640,343 550,371 460,343' fill='#fff' stroke='#333'/>
+<rect x='460' y='395' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<line x1='642' y1='343' x2='673' y2='343' stroke='#333' stroke-width='1.5' marker-end='url(#h)'/>
+<text x='765' y='200' font-family='Arial, Helvetica, sans-serif' font-size='14' font-weight='bold' text-anchor='middle'>Options</text>
+<text x='765' y='218' font-family='Arial, Helvetica, sans-serif' font-size='11' fill='#666' text-anchor='middle'>what it gives, price, can it be undone</text>
+<rect x='675' y='235' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<rect x='675' y='315' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<rect x='675' y='395' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<line x1='857' y1='343' x2='888' y2='343' stroke='#333' stroke-width='1.5' marker-end='url(#h)'/>
+<text x='980' y='200' font-family='Arial, Helvetica, sans-serif' font-size='14' font-weight='bold' text-anchor='middle'>Steps</text>
+<text x='980' y='218' font-family='Arial, Helvetica, sans-serif' font-size='11' fill='#666' text-anchor='middle'>who does it, the sign to stop</text>
+<rect x='890' y='235' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<rect x='890' y='315' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<rect x='890' y='395' width='180' height='56' rx='6' fill='#fff' stroke='#333'/>
+<text x='30' y='500' font-family='Arial, Helvetica, sans-serif' font-size='12' fill='#444'>Label at the arrow: "follows", "rules out", "requires", "switches". Draw the main chain in bold.</text>
+<text x='30' y='532' font-family='Arial, Helvetica, sans-serif' font-size='14' font-weight='bold'>An unknown that changes the choice</text>
+<text x='36' y='560' font-family='Arial, Helvetica, sans-serif' font-size='12' font-weight='bold'>what is unknown</text>
+<text x='296' y='560' font-family='Arial, Helvetica, sans-serif' font-size='12' font-weight='bold'>which option it changes</text>
+<text x='526' y='560' font-family='Arial, Helvetica, sans-serif' font-size='12' font-weight='bold'>what it costs to find out</text>
+<text x='726' y='560' font-family='Arial, Helvetica, sans-serif' font-size='12' font-weight='bold'>who will get it</text>
+<text x='906' y='560' font-family='Arial, Helvetica, sans-serif' font-size='12' font-weight='bold'>by when</text>
+<line x1='30' y1='568' x2='1070' y2='568' stroke='#bbb'/>
+<line x1='30' y1='594' x2='1070' y2='594' stroke='#bbb'/>
+<line x1='30' y1='620' x2='1070' y2='620' stroke='#bbb'/>
+<line x1='30' y1='646' x2='1070' y2='646' stroke='#bbb'/>
+<line x1='30' y1='672' x2='1070' y2='672' stroke='#bbb'/>
+<line x1='30' y1='544' x2='30' y2='672' stroke='#bbb'/>
+<line x1='290' y1='544' x2='290' y2='672' stroke='#bbb'/>
+<line x1='520' y1='544' x2='520' y2='672' stroke='#bbb'/>
+<line x1='720' y1='544' x2='720' y2='672' stroke='#bbb'/>
+<line x1='900' y1='544' x2='900' y2='672' stroke='#bbb'/>
+<line x1='1070' y1='544' x2='1070' y2='672' stroke='#bbb'/>
+</svg>

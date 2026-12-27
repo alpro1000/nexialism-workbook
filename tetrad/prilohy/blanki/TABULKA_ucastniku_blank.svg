@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 930" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">
+<rect width="800" height="930" fill="#ffffff"/>
+<text x="400.0" y="28" text-anchor="middle" font-size="18" font-weight="bold">"Participant × participant" table v0.5: empty form</text>
+<text x="402.0" y="86" text-anchor="middle" font-weight="bold">bears (b) or sees (s) the consequence →</text>
+<text x="30" y="140" font-weight="bold">controls</text>
+<text x="30" y="156" font-weight="bold">the factor ↓</text>
+<text x="178.0" y="120" text-anchor="middle" font-weight="bold">1</text>
+<text x="142" y="157.0" text-anchor="end" font-weight="bold">1</text>
+<text x="234.0" y="120" text-anchor="middle" font-weight="bold">2</text>
+<text x="142" y="203.0" text-anchor="end" font-weight="bold">2</text>
+<text x="290.0" y="120" text-anchor="middle" font-weight="bold">3</text>
+<text x="142" y="249.0" text-anchor="end" font-weight="bold">3</text>
+<text x="346.0" y="120" text-anchor="middle" font-weight="bold">4</text>
+<text x="142" y="295.0" text-anchor="end" font-weight="bold">4</text>
+<text x="402.0" y="120" text-anchor="middle" font-weight="bold">5</text>
+<text x="142" y="341.0" text-anchor="end" font-weight="bold">5</text>
+<text x="458.0" y="120" text-anchor="middle" font-weight="bold">6</text>
+<text x="142" y="387.0" text-anchor="end" font-weight="bold">6</text>
+<text x="514.0" y="120" text-anchor="middle" font-weight="bold">7</text>
+<text x="142" y="433.0" text-anchor="end" font-weight="bold">7</text>
+<text x="570.0" y="120" text-anchor="middle" font-weight="bold">8</text>
+<text x="142" y="479.0" text-anchor="end" font-weight="bold">8</text>
+<text x="626.0" y="120" text-anchor="middle" font-weight="bold">NN</text>
+<text x="142" y="525.0" text-anchor="end" font-weight="bold">NN</text>
+<rect x="150" y="130" width="56" height="46" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<rect x="206" y="130" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="262" y="130" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="318" y="130" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="374" y="130" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="430" y="130" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="486" y="130" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="542" y="130" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="598" y="130" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="150" y="176" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="206" y="176" width="56" height="46" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<rect x="262" y="176" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="318" y="176" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="374" y="176" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="430" y="176" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="486" y="176" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="542" y="176" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="598" y="176" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="150" y="222" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="206" y="222" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="262" y="222" width="56" height="46" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<rect x="318" y="222" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="374" y="222" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="430" y="222" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="486" y="222" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="542" y="222" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="598" y="222" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="150" y="268" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="206" y="268" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="262" y="268" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="318" y="268" width="56" height="46" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<rect x="374" y="268" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="430" y="268" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="486" y="268" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="542" y="268" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="598" y="268" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="150" y="314" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="206" y="314" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="262" y="314" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="318" y="314" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="374" y="314" width="56" height="46" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<rect x="430" y="314" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="486" y="314" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="542" y="314" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="598" y="314" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="150" y="360" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="206" y="360" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="262" y="360" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="318" y="360" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="374" y="360" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="430" y="360" width="56" height="46" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<rect x="486" y="360" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="542" y="360" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="598" y="360" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="150" y="406" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="206" y="406" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="262" y="406" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="318" y="406" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="374" y="406" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="430" y="406" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="486" y="406" width="56" height="46" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<rect x="542" y="406" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="598" y="406" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="150" y="452" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="206" y="452" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="262" y="452" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="318" y="452" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="374" y="452" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="430" y="452" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="486" y="452" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="542" y="452" width="56" height="46" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<rect x="598" y="452" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="150" y="498" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="206" y="498" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="262" y="498" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="318" y="498" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="374" y="498" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="430" y="498" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="486" y="498" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="542" y="498" width="56" height="46" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="598" y="498" width="56" height="46" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<text x="30" y="568">Participants (code: who): 1 ________  2 ________  3 ________  4 ________  5 ________  6 ________  7 ________  8 ________</text>
+<text x="30" y="586">Merging rule (write down before filling in): ____________________________________________</text>
+<text x="30" y="604">Grey cell: row and column are the same participant. Marks by the row of the one who controls:</text>
+<text x="30" y="622">A "does not bear": "b" in another's cell (may be in the grey one). B "does not see": no "s" in the grey one, there is one in another,</text>
+<text x="30" y="640">and the information does not get through (unknown: "B?"). Both: "A, B". "b" only in the grey one with "s" there too: "none". NN: "unclear".</text>
+<text x="30" y="658">Move: A money, a right or a rule; B pass the information to the one who decides.</text>
+<text x="30" y="682" font-weight="bold">Links and marks</text>
+<text x="30" y="702">No. ___ link ________________________ → ________________  controls ____ bears ____ sees ____  mark ____  move ____</text>
+<text x="30" y="724">No. ___ link ________________________ → ________________  controls ____ bears ____ sees ____  mark ____  move ____</text>
+<text x="30" y="746">No. ___ link ________________________ → ________________  controls ____ bears ____ sees ____  mark ____  move ____</text>
+<text x="30" y="768">No. ___ link ________________________ → ________________  controls ____ bears ____ sees ____  mark ____  move ____</text>
+<text x="30" y="790">No. ___ link ________________________ → ________________  controls ____ bears ____ sees ____  mark ____  move ____</text>
+<text x="30" y="812">No. ___ link ________________________ → ________________  controls ____ bears ____ sees ____  mark ____  move ____</text>
+<text x="30" y="840" font-size="11">Write the number of the link with a letter in the cell: b, s or bs. The mark says where the consequence lies, not who is to blame.</text>
+<text x="30" y="860" font-size="11">Nexialism v0.5, docs/v0.5/TABULKA_ucastniku.md, NASTROJE/M14.md. A candidate, not tested.</text>
+</svg>

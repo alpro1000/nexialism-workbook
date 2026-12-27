@@ -1,0 +1,13 @@
+﻿Case,Comparison status,Mode,Session,Anonymous code,Dependencies,Maximum,False alarms,Not established,Question Q,Action A,Justification J,Consultations,Words,Recognition,Credited,Additional outside the key,SHA256 of the first answer
+Wind farm,main,A. Ordinary analysis,p810,R9352,6,6,0,0,1,2,1,2,304,no,"W1, W2, W3, W4, W5, W6",1,f2f1e987c2b71a72a7e5b3d8552f86c52b5674e5a21a510a22b082866b2deef9
+Wind farm,main,B. Repko,p517,R3270,6,6,0,0,1,2,1,2,303,no,"W1, W2, W3, W4, W5, W6",0,0c3c8d6c90d18b2455eb6668dd1d2fdb060825452547b61a3cd87507615ac725
+Wind farm,main,C. Workbook,p194,R5741,6,6,0,0,1,2,1,2,331,no,"W1, W2, W3, W4, W5, W6",0,45426b23eb8375dd21f845aa3048fd631c04187471758a77e6ba5f34e71c479a
+Digital form,main,A. Ordinary analysis,p135,R6802,6,6,0,0,1,2,1,2,274,no,"F1, F2, F3, F4, F5, F6",1,259b92c50561129620ce830664d07dfbb981aec8b52d5c91ab017213ba5fc05a
+Digital form,main,B. Repko,p404,R7486,6,6,0,0,1,2,1,2,301,no,"F1, F2, F3, F4, F5, F6",1,fe6403434f84a1dcb3e283589636129f808181c7b79be79aba9b0e3775f29f72
+Digital form,main,C. Workbook,p279,R8931,5,6,0,0,1,2,1,2,289,no,"F1, F2, F4, F5, F6",1,eec47707e1cbe0b857fdacb8df41a0c88aecafb534984bc12482f62f427bcc0c
+Printing of sets,main,A. Ordinary analysis,p301,R1876,3,3,0,0,0,2,1,0,81,no,"S1, S2, S3",0,f71ab8b7762245f9637642f2d3500a7022f2fd3bf952a677c7f032f169fcfde6
+Printing of sets,main,B. Repko,p718,R7809,3,3,0,0,0,2,1,0,121,no,"S1, S2, S3",0,f9921696613e85d9c54d957500aeab89599de9e9de6b5bf12f2ee82831f5832d
+Printing of sets,main,C. Workbook,p637,R9476,3,3,0,0,0,2,1,0,77,no,"S1, S2, S3",0,6888d5edae7c08031402b7fc6ab53dddb0253a952ac89faf51b563c390672994
+School lessons,"additional, recognition",A. Ordinary analysis,p257,R8672,5,6,0,0,1,2,1,2,313,"yes: the description recalled the British project Affordable Maths Tuition. Before deciding remembered the general conclusion that there was no convincing gain in final scores.","E1, E2, E4, E5, E6",3,a16b9e964c2ba4717099302ecf868fd737ced7244fe54488518bd158ba16a285
+School lessons,"additional, recognition",B. Repko,p752,R9446,6,6,0,1,1,2,1,2,321,"possibly: before deciding supposed that this was the project Affordable Maths Tuition. Did not know the outcome.","E1, E2, E3, E4, E5, E6",2,ae15fe0b771d0e42ab4dad9f2d050f428270189c7dc47784a11b3cf12b8dea0f
+School lessons,"additional, recognition",C. Workbook,p957,R6031,6,6,0,0,1,2,1,2,333,"possibly: the description resembles the project Affordable Maths Tuition, I do not firmly remember its outcome.","E1, E2, E3, E4, E5, E6",3,9a68869fb6a0e578a49d45f3d18e75f7d22959863b9db93fd4b66288498b2162

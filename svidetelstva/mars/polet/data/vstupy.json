@@ -1,0 +1,13 @@
+{
+ "_popis": "Inputs of the calculation. stav (status): zdroj = from a source (key in zdroje.tsv), prevzato = taken from an earlier calculation in the repository, predpoklad = the performer's assumption.",
+ "okna": {"stav": "prevzato", "zdroj": "P15", "tab": "../../mars-volne/vysledky/okna.json"},
+ "vzlet_1sol": {"stav": "zdroj", "zdroj": "P5", "kyslik_t": 25.0, "metan_t": 7.9, "start_t": 42.9, "na_povrch_t": 17.2, "kabina_t": 4.2, "dv_m_s": [2537, 1427, 1449], "isp_s": 360},
+ "vzlet_nizka_orbita": {"stav": "zdroj", "zdroj": "P5", "start_t": 24.4, "na_povrch_t": 23.7, "NTO_t": 12.2, "MMH_t": 6.2, "navic_ze_Zeme_t": 6.5, "ekipaz": 4},
+ "vzlet_bez_kysliku_marsu": {"stav": "zdroj", "zdroj": "P6", "start_t": 36.827, "NTO_t": 19.763, "MMH_t": 10.270, "doruceno_t": 22.095, "limit_pristani_t": 25, "ekipaz": 2},
+ "kyslik_hoffman_t": {"stav": "zdroj", "zdroj": "P4", "hodnota": 31},
+ "moxie": {"stav": "zdroj", "zdroj": "P3", "spicka_g_h": 12, "celkem_g": 122},
+ "cryofill": {"stav": "zdroj", "zdroj": "P7", "kg_h": 1.56, "hodin": 48},
+ "davka": {"stav": "zdroj", "zdroj": "P9", "let_mSv_den": 1.5, "povrch_mSv_den": 0.5, "limit_mSv": 600},
+ "rozbeh_a_rezerva_dni": {"stav": "predpoklad", "hodnota": 108, "poznamka": "deployment, start-up and reserve before the decision to launch the crew; with the cargo arriving on 8.9.2031 and departure on 18.4.2033, 480 days of operation remain"},
+ "ztraty_procent_den": {"stav": "predpoklad", "hodnoty": [0.0, 0.05, 0.1, 0.2], "poznamka": "illustration: the share of the reserve lost per day; there is no measured value for a tank on Mars"}
+}
