@@ -4,7 +4,7 @@ An order of work for a problem that needs knowledge from several fields. The wor
 
 This repository holds the complete workbook in English as separate files, with the records of its tests. An AI agent can open only the file it needs, and an outside reader can check every statement, link and calculation.
 
-**Author:** Oleksandr Prokopov, independent author, ORCID [0009-0006-2378-0937](https://orcid.org/0009-0006-2378-0937). **Contact:** alpro1000@gmail.com. **Version:** v2.6.19, 24 December 2026. **Licence:** [CC BY-SA 4.0](LICENSE.txt). **Original:** Russian, [DOI 10.5281/zenodo.25640111](https://doi.org/10.5281/zenodo.25640111).
+**Author:** Oleksandr Prokopov, independent author, ORCID [0009-0006-2378-0937](https://orcid.org/0009-0006-2378-0937). **Contact:** alpro1000@gmail.com. **Version:** v2.6.19, 24 December 2026. **Licence:** [CC BY-SA 4.0](LICENSE.txt). **DOI of this English edition:** [10.5281/zenodo.25688522](https://doi.org/10.5281/zenodo.25688522). **Original:** Russian, [DOI 10.5281/zenodo.25640111](https://doi.org/10.5281/zenodo.25640111).
 
 ## Where to start
 
@@ -119,6 +119,8 @@ The word "nexialism" comes from A. E. van Vogt's novel *The Voyage of the Space 
 
 ## How to cite
 
-Prokopov, O. (2026). *Nexialism. The Coordinator's Workbook* (v2.6.19). Zenodo. https://doi.org/10.5281/zenodo.25640111
+Prokopov, O. (2026). *Nexialism. The Coordinator's Workbook, v2.6.19 (English edition)*. Zenodo. https://doi.org/10.5281/zenodo.25688522
 
-Related works: [article in English](https://doi.org/10.5281/zenodo.25640188); [handbook with diagrams and the flight to Mars, in five languages](https://doi.org/10.5281/zenodo.25640279).
+The Zenodo record holds a ZIP of these files and the workbook as one PDF book. The ZIP was made before the record had its DOI, so its README and CITATION.cff name only the Russian original.
+
+Related works: [Russian original of the workbook](https://doi.org/10.5281/zenodo.25640111); [article in English](https://doi.org/10.5281/zenodo.25640188); [handbook with diagrams and the flight to Mars, in five languages](https://doi.org/10.5281/zenodo.25640279).
